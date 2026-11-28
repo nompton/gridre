@@ -267,6 +267,7 @@ export default function PlatformPage() {
               <div className="flex flex-wrap gap-3">
                 <a href="/contact" className="rounded-full bg-black px-5 py-3 text-sm font-medium text-white hover:opacity-90">get a proposal</a>
                 <a href="/manage" className="rounded-full border border-black/15 px-5 py-3 text-sm font-medium hover:border-black/30">property management</a>
+                <a href="/platform/associations" className="rounded-full border border-black/15 px-5 py-3 text-sm font-medium hover:border-black/30">for HOAs &amp; associations</a>
               </div>
             </div>
           </div>
