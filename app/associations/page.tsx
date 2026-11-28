@@ -230,11 +230,11 @@ export default function AssociationsPage() {
                 </div>
                 <div className="mt-4 text-xl font-semibold tracking-tight md:text-2xl">Financial transparency your board can log into.</div>
                 <p className="mt-3 text-sm leading-7 text-white/80">
-                  <span className="font-semibold text-white">Atlas</span> is <GridWord />&apos;s own brokerage software. Reconciled association accounting, a clear audit trail, and statements your board and owners can pull up any time.
+                  <span className="font-semibold text-white">Atlas</span> is <GridWord />&apos;s own brokerage software. Dues billing and online payment, association accounting and reserve studies, meetings, elections, and violation notices, with a portal for every homeowner.
                 </p>
               </div>
               <div className="flex flex-wrap gap-3">
-                <a href="/platform" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">explore the platform</a>
+                <a href="/platform/associations" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">see the HOA platform</a>
                 <a href="/contact" className="rounded-full border border-white/40 bg-white/5 px-5 py-3 text-sm font-medium text-white hover:bg-white/15">talk to us</a>
               </div>
             </div>
