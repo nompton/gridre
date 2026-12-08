@@ -6,11 +6,11 @@ import GridWord from "@/components/GridWord";
 export const metadata = {
   title: "Jenks Property Management",
   description:
-    "Property management in Jenks, OK by GRID Real Estate. Jenks's acclaimed school district draws quality, long-term renters — ideal for investors. GRID manages Jenks rentals with professional photography, Matterport 3D, tenant screening, and full service. Call (405) 310-1221.",
+    "Property management in Jenks, OK by GRID Real Estate. Jenks's river access and walkable main street draw steady, long-term renter demand. GRID manages Jenks rentals with professional photography, Matterport 3D, tenant screening, and full service. Call (405) 310-1221.",
   alternates: { canonical: "https://thegridre.com/jenks" },
   openGraph: {
     title: "Jenks Property Management — GRID Real Estate",
-    description: "Full-service property management in Jenks, Oklahoma. Top-rated school district, strong renter demand, and professional marketing for Jenks investment properties.",
+    description: "Full-service property management in Jenks, Oklahoma. Strong renter demand, and professional marketing for Jenks investment properties.",
     url: "https://thegridre.com/jenks",
   },
 };
@@ -39,7 +39,7 @@ const faqSchema = {
     { "@type": "Question", name: "What types of properties do you manage in Jenks?", acceptedAnswer: { "@type": "Answer", text: "We manage single-family homes, small multifamily properties, and growing investor portfolios throughout Jenks and the surrounding Tulsa metro." } },
     { "@type": "Question", name: "How do you market vacancies in Jenks?", acceptedAnswer: { "@type": "Answer", text: "Every Jenks vacancy gets professional photography, a Matterport 3D virtual tour, drone coverage, targeted Instagram and Facebook campaigns, and syndication across 100+ rental platforms." } },
     { "@type": "Question", name: "Do you manage Jenks properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with out-of-state owners who invest in the Jenks and Tulsa metro market. We provide local oversight, monthly reporting, and handle everything on the ground." } },
-    { "@type": "Question", name: "Why is Jenks a good market for rental investors?", acceptedAnswer: { "@type": "Answer", text: "Jenks is a Tulsa-metro community known for its top-rated school district, walkable main street, and river access. That intentional demand draws quality, long-term renters and creates stable tenancies with lower turnover." } },
+    { "@type": "Question", name: "Why is Jenks a good market for rental investors?", acceptedAnswer: { "@type": "Answer", text: "Jenks is a Tulsa-metro community known for its walkable main street and river access. That steady demand draws long-term renters and creates stable tenancies with lower turnover." } },
   ],
 };
 
@@ -70,7 +70,7 @@ export default function JenksPage() {
               <div className="text-sm font-medium text-white/80">Property Management — Jenks, OK</div>
               <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Jenks property management with premier marketing.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
-                Jenks is a tight-knit community with excellent schools, river access, and steady demand from families and professionals who want quality over quantity. <GridWord /> manages Jenks rentals with professional photography, Matterport 3D, drone coverage, and targeted campaigns on every listing.
+                Jenks has river access, a walkable main street, and steady demand from renters who want well-kept homes. <GridWord /> manages Jenks rentals with professional photography, Matterport 3D, drone coverage, and targeted campaigns on every listing.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
@@ -83,8 +83,8 @@ export default function JenksPage() {
 
       <Section title="Why Jenks owners choose GRID" kicker="The difference">
         <div className="grid gap-4 md:grid-cols-2">
-          <Card title="Jenks tenants are selective">
-            Renters who choose Jenks are typically looking for a specific experience — good schools, a walkable main street, and a neighborhood feel. <GridWord /> presents properties at a level that attracts exactly that tenant.
+          <Card title="Presentation matters in Jenks">
+            Jenks rentals compete on how they show — well-kept homes near the river and a walkable main street. <GridWord /> presents properties at a level that stands out.
           </Card>
           <Card title="premier marketing on every vacancy">
             Professional photography, Matterport 3D tours, drone coverage, Instagram and Facebook campaigns, and syndication to 100+ rental platforms. Every vacancy, no exceptions.
@@ -105,7 +105,7 @@ export default function JenksPage() {
               <div className="text-sm font-medium text-black/60">Jenks rental market</div>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">A community people choose on purpose.</h2>
               <p className="mt-4 text-sm leading-7 text-black/75">
-                Jenks draws tenants who specifically want what it offers — a top school district, a real main street, and a neighborhood with character. That kind of intentional demand creates stable, long-term tenancies and lower turnover for property owners.
+                Jenks offers what renters search for — a real main street, river access, and established neighborhoods. That steady demand creates stable, long-term tenancies and lower turnover for property owners.
               </p>
               <p className="mt-4 text-sm leading-7 text-black/75">
                 <GridWord /> manages Jenks properties with the discipline serious investors expect. Proactive maintenance, clear communication, and marketing that finds the right tenant quickly.

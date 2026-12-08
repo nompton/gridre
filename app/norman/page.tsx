@@ -33,7 +33,7 @@ const faqSchema = {
   mainEntity: [
     { "@type": "Question", name: "How much does property management cost in Norman, OK?", acceptedAnswer: { "@type": "Answer", text: "GRID Real Estate offers straightforward property management pricing with no hidden fees or surprise maintenance markups. Norman is our home market — contact us for a custom proposal based on your property or portfolio." } },
     { "@type": "Question", name: "Do you manage rentals near the University of Oklahoma?", acceptedAnswer: { "@type": "Answer", text: "Yes. We manage rental properties throughout Norman including near OU campus, Campus Corner, and surrounding neighborhoods. The university creates consistent, year-round rental demand." } },
-    { "@type": "Question", name: "Is Norman a good rental investment market?", acceptedAnswer: { "@type": "Answer", text: "Norman is one of Oklahoma's most stable rental markets, anchored by the University of Oklahoma. Strong tenant demand, diverse renter types (students, faculty, professionals, families), and consistent cash flow make it a reliable long-term investment." } },
+    { "@type": "Question", name: "Is Norman a good rental investment market?", acceptedAnswer: { "@type": "Answer", text: "Norman is one of Oklahoma's most stable rental markets, anchored by the University of Oklahoma. Strong tenant demand near campus and across the city, and consistent cash flow make it a reliable long-term investment." } },
     { "@type": "Question", name: "Do you manage condos in Norman?", acceptedAnswer: { "@type": "Answer", text: "Yes. We manage Norman condos and have deep expertise in Norman's condo market. We also built NormanOKCondos.com — a dedicated Norman condo directory covering every major complex in the city." } },
     { "@type": "Question", name: "Do you manage Norman properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with many out-of-state investors who own Norman rentals. GRID provides local oversight, clear monthly reporting, and full management so you can own here confidently without being here." } },
   ],
@@ -81,10 +81,10 @@ export default function NormanPage() {
       <Section title="Why Norman owners choose GRID" kicker="The difference">
         <div className="grid gap-4 md:grid-cols-2">
           <Card title="local knowledge, not just a license">
-            Norman is our home market. We know which neighborhoods rent fast, which tenants OU attracts, and what maintenance looks like in older Campus Corner stock versus newer east-side builds. That local context changes how we manage.
+            Norman is our home market. We know which neighborhoods rent fast, how the OU school year shapes leasing, and what maintenance looks like in older Campus Corner stock versus newer east-side builds. That local context changes how we manage.
           </Card>
           <Card title="thorough tenant screening">
-            Norman's renter mix — students, faculty, university staff, professionals — means applicant quality varies widely. We run full credit, criminal, and income verification on every applicant and match the tenant to the property type.
+            Norman draws a wide range of applicants, especially around campus. We run full credit, criminal, and income verification on every applicant and apply the same written criteria to everyone.
           </Card>
           <Card title="professional marketing on every vacancy">
             Every Norman vacancy gets professional photography, a Matterport 3D tour, drone coverage, and syndication across 100+ platforms. Vacancies fill faster because we present properties better than anyone in this market.
@@ -175,7 +175,7 @@ export default function NormanPage() {
             {[
               { q: "How much does property management cost in Norman, OK?", a: "GRID Real Estate offers straightforward property management pricing with no hidden fees or surprise maintenance markups. Norman is our home market — contact us for a custom proposal based on your property or portfolio." },
               { q: "Do you manage rentals near the University of Oklahoma?", a: "Yes. We manage rental properties throughout Norman including near OU campus, Campus Corner, and surrounding neighborhoods. The university creates consistent, year-round rental demand." },
-              { q: "Is Norman a good rental investment market?", a: "Norman is one of Oklahoma's most stable rental markets, anchored by the University of Oklahoma. Strong tenant demand, diverse renter types (students, faculty, professionals, families), and consistent cash flow make it a reliable long-term investment." },
+              { q: "Is Norman a good rental investment market?", a: "Norman is one of Oklahoma's most stable rental markets, anchored by the University of Oklahoma. Strong tenant demand near campus and across the city, and consistent cash flow make it a reliable long-term investment." },
               { q: "Do you manage condos in Norman?", a: "Yes. We manage Norman condos and have deep expertise in Norman's condo market. We also built NormanOKCondos.com — a dedicated Norman condo directory covering every major complex in the city." },
               { q: "Do you manage Norman properties for out-of-state investors?", a: "Yes. We work with many out-of-state investors who own Norman rentals. GRID provides local oversight, clear monthly reporting, and full management so you can own here confidently without being here." },
             ].map((item) => (

@@ -6,7 +6,7 @@ import GridWord from "@/components/GridWord";
 export const metadata = {
   title: "Bixby Property Management",
   description:
-    "Property management in Bixby, OK by GRID Real Estate. Bixby's top-rated schools and rapid growth attract quality long-term tenants. We market, screen, and manage Bixby rentals with full-service professional management. Call (405) 310-1221.",
+    "Property management in Bixby, OK by GRID Real Estate. Bixby's rapid growth and newer housing attract long-term tenants. We market, screen, and manage Bixby rentals with full-service professional management. Call (405) 310-1221.",
   alternates: { canonical: "https://thegridre.com/bixby" },
   openGraph: {
     title: "Bixby Property Management — GRID Real Estate",
@@ -39,7 +39,7 @@ const faqSchema = {
     { "@type": "Question", name: "What types of properties do you manage in Bixby?", acceptedAnswer: { "@type": "Answer", text: "We manage single-family rentals, small multifamily properties, and investor portfolios across Bixby and the surrounding Tulsa metro." } },
     { "@type": "Question", name: "How do you market vacancies in Bixby?", acceptedAnswer: { "@type": "Answer", text: "Every Bixby vacancy gets professional photography, a Matterport 3D virtual tour, drone coverage, targeted Instagram and Facebook campaigns, and syndication across 100+ rental platforms." } },
     { "@type": "Question", name: "Do you manage Bixby properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with out-of-state owners who invest in the Bixby and Tulsa metro market. We provide local oversight, monthly reporting, and handle everything on the ground." } },
-    { "@type": "Question", name: "What makes the Bixby rental market attractive?", acceptedAnswer: { "@type": "Answer", text: "Bixby is one of Oklahoma's fastest-growing communities, with top-rated schools, a strong family demographic, and proximity to Tulsa's major employers. That demand makes it one of the most in-demand suburban rental submarkets in the metro." } },
+    { "@type": "Question", name: "What makes the Bixby rental market attractive?", acceptedAnswer: { "@type": "Answer", text: "Bixby is one of Oklahoma's fastest-growing communities, with new residential development and proximity to Tulsa's major employers. That demand makes it one of the most in-demand suburban rental submarkets in the metro." } },
   ],
 };
 
@@ -70,7 +70,7 @@ export default function BixbyPage() {
               <div className="text-sm font-medium text-white/80">Property Management — Bixby, OK</div>
               <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Bixby property management with premier marketing.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
-                Bixby has been one of Oklahoma's fastest-growing communities for a reason — top-rated schools, a strong family demographic, and a location that delivers both suburban feel and city access. <GridWord /> manages Bixby rentals with professional photography, Matterport 3D, drone coverage, and targeted campaigns on every listing.
+                Bixby has been one of Oklahoma's fastest-growing communities for a reason — new residential development and a location with suburban space and quick city access. <GridWord /> manages Bixby rentals with professional photography, Matterport 3D, drone coverage, and targeted campaigns on every listing.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
@@ -84,7 +84,7 @@ export default function BixbyPage() {
       <Section title="Why Bixby owners choose GRID" kicker="The difference">
         <div className="grid gap-4 md:grid-cols-2">
           <Card title="Bixby tenants expect quality">
-            Families relocating for Bixby's schools and amenities want well-maintained, well-presented homes. <GridWord /> delivers that standard and markets your property at a level that attracts it.
+            Renters relocating to Bixby expect well-maintained, well-presented homes. <GridWord /> delivers that standard and markets your property at a level that attracts it.
           </Card>
           <Card title="premier marketing on every vacancy">
             Professional photography, Matterport 3D tours, drone coverage, Instagram and Facebook campaigns, and syndication to 100+ rental platforms. Every vacancy, no exceptions.
@@ -105,7 +105,7 @@ export default function BixbyPage() {
               <div className="text-sm font-medium text-black/60">Bixby rental market</div>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">One of Tulsa's strongest suburban rental markets.</h2>
               <p className="mt-4 text-sm leading-7 text-black/75">
-                Bixby's growth isn't slowing down. Continued residential development, a strong school district, and proximity to Tulsa's major employers make it one of the most in-demand rental submarkets in the metro. Properties here hold their value and attract long-term tenants.
+                Bixby's growth isn't slowing down. Continued residential development and proximity to Tulsa's major employers make it one of the most in-demand rental submarkets in the metro. Properties here hold their value and attract long-term tenants.
               </p>
               <p className="mt-4 text-sm leading-7 text-black/75">
                 <GridWord /> manages Bixby properties with the discipline serious investors expect. Proactive maintenance, clear communication, and marketing that fills vacancies fast.

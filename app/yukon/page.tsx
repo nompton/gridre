@@ -70,7 +70,7 @@ export default function YukonPage() {
               <div className="text-sm font-medium text-white/80">Property Management — Yukon, OK</div>
               <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Yukon property management. Premier marketing included.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
-                Yukon is growing fast — and with that growth comes real rental demand from families and professionals moving to the west metro. <GridWord /> manages Yukon properties with professional photography, Matterport 3D tours, drone coverage, and social media campaigns on every listing. No extra charge.
+                Yukon is growing fast — and with that growth comes real rental demand from people moving to the west metro. <GridWord /> manages Yukon properties with professional photography, Matterport 3D tours, drone coverage, and social media campaigns on every listing. No extra charge.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>

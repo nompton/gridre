@@ -51,9 +51,9 @@ const breadcrumbSchema = {
 
 const cities = [
   { name: "Tulsa", href: "/tulsa", desc: "Core city rentals, diverse neighborhoods, strong urban demand." },
-  { name: "Bixby", href: "/bixby", desc: "One of Oklahoma's fastest-growing suburbs. Top schools, strong family demand." },
+  { name: "Bixby", href: "/bixby", desc: "One of Oklahoma's fastest-growing suburbs. New subdivisions, close to Tulsa employers." },
   { name: "Broken Arrow", href: "/broken-arrow", desc: "Tulsa's largest suburb. Deep rental pool and consistent demand." },
-  { name: "Jenks", href: "/jenks", desc: "River access, excellent schools, and a tight-knit community." },
+  { name: "Jenks", href: "/jenks", desc: "River access and a walkable main street." },
   { name: "Owasso", href: "/owasso", desc: "North Tulsa's fastest-growing city. New development and high demand." },
   { name: "Sand Springs", href: "/sand-springs", desc: "Established west Tulsa neighborhoods with strong long-term tenant base." },
 ];
@@ -106,7 +106,7 @@ export default function TulsaMetroPage() {
               <div className="text-sm font-medium text-black/60">Tulsa Metro rental market</div>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">A market built for long-term owners.</h2>
               <p className="mt-4 text-sm leading-7 text-black/75">
-                The Tulsa Metro offers a range of rental submarkets — urban core properties in Tulsa, high-growth suburbs like Bixby and Owasso, and established family communities in Broken Arrow and Jenks. Each has its own demand profile, and <GridWord /> knows them all.
+                The Tulsa Metro offers a range of rental submarkets — urban core properties in Tulsa, high-growth suburbs like Bixby and Owasso, and established suburbs like Broken Arrow and Jenks. Each has its own demand profile, and <GridWord /> knows them all.
               </p>
               <p className="mt-4 text-sm leading-7 text-black/75">
                 We manage every property the same way — professional marketing, thorough tenant screening, and clear owner reporting. Whether you own one home or a growing portfolio, it gets the same disciplined management.

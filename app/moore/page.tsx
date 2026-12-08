@@ -38,9 +38,9 @@ const faqSchema = {
   mainEntity: [
     { "@type": "Question", name: "How much does property management cost in Moore?", acceptedAnswer: { "@type": "Answer", text: "GRID Real Estate offers straightforward property management pricing with no hidden fees or surprise maintenance markups. Contact us for a clear, custom proposal based on your Moore property or growing portfolio." } },
     { "@type": "Question", name: "What types of properties do you manage in Moore?", acceptedAnswer: { "@type": "Answer", text: "We manage single-family rentals and growing investor portfolios across Moore, handling everything from marketing and tenant placement to rent collection, maintenance coordination, and monthly reporting." } },
-    { "@type": "Question", name: "How do you market vacancies in Moore?", acceptedAnswer: { "@type": "Answer", text: "Every Moore vacancy gets professional photography, a Matterport 3D virtual tour, drone coverage, targeted social media campaigns, and syndication across 100+ rental platforms so your property reaches Moore's deep pool of quality renters." } },
+    { "@type": "Question", name: "How do you market vacancies in Moore?", acceptedAnswer: { "@type": "Answer", text: "Every Moore vacancy gets professional photography, a Matterport 3D virtual tour, drone coverage, targeted social media campaigns, and syndication across 100+ rental platforms so your property reaches Moore's deep renter pool." } },
     { "@type": "Question", name: "Do you manage Moore properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with out-of-state owners who invest in the Moore market. We provide local oversight, thorough tenant screening, and clean monthly reporting so you don't need to be here." } },
-    { "@type": "Question", name: "Why is Moore a strong rental market?", acceptedAnswer: { "@type": "Answer", text: "Moore sits in the south OKC corridor with deep, steady renter demand from families, professionals, and workers tied to the metro. Vacancies fill fast when a property is marketed and presented professionally." } },
+    { "@type": "Question", name: "Why is Moore a strong rental market?", acceptedAnswer: { "@type": "Answer", text: "Moore sits in the south OKC corridor with deep, steady renter demand tied to jobs across the metro. Vacancies fill fast when a property is marketed and presented professionally." } },
   ],
 };
 
@@ -71,7 +71,7 @@ export default function MoorePage() {
               <div className="text-sm font-medium text-white/80">Property Management — Moore, OK</div>
               <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Moore property management. Professionally done.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
-                Moore has a deep pool of quality renters — families, professionals, and workers tied to the south OKC corridor. <GridWord /> manages Moore rentals with professional photography, Matterport 3D tours, drone coverage, targeted social media, and syndication across 100+ platforms.
+                Moore has a deep pool of renters tied to jobs along the south OKC corridor. <GridWord /> manages Moore rentals with professional photography, Matterport 3D tours, drone coverage, targeted social media, and syndication across 100+ platforms.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>

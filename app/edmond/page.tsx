@@ -22,7 +22,7 @@ const faqSchema = {
   mainEntity: [
     { "@type": "Question", name: "How much does property management cost in Edmond, OK?", acceptedAnswer: { "@type": "Answer", text: "GRID Real Estate offers straightforward property management pricing with no hidden fees or surprise maintenance markups. Contact us for a custom proposal based on your Edmond property or portfolio." } },
     { "@type": "Question", name: "Do you manage rental properties in Edmond?", acceptedAnswer: { "@type": "Answer", text: "Yes. We manage single-family homes, small multifamily properties, and investor portfolios in Edmond and across the OKC Metro." } },
-    { "@type": "Question", name: "Why is Edmond a good rental investment market?", acceptedAnswer: { "@type": "Answer", text: "Edmond has consistently strong rental demand driven by top-rated schools, a growing professional population, and proximity to Oklahoma City. Quality tenants actively seek Edmond rentals." } },
+    { "@type": "Question", name: "Why is Edmond a good rental investment market?", acceptedAnswer: { "@type": "Answer", text: "Edmond has consistently strong rental demand driven by strong employment, the University of Central Oklahoma, and proximity to Oklahoma City. Well-kept Edmond rentals lease quickly." } },
     { "@type": "Question", name: "Do you manage Edmond properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. Many of our Edmond owners are out-of-state investors. We provide local oversight, monthly reporting, and full management so you can own here confidently without being here." } },
   ],
 };
@@ -96,7 +96,7 @@ export default function EdmondPage() {
               <div className="text-sm font-medium text-black/60">Edmond rental market</div>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">One of the OKC Metro's strongest markets.</h2>
               <p className="mt-4 text-sm leading-7 text-black/75">
-                Edmond benefits from top-rated schools, strong employment, and consistent demand from families and professionals who want quality rental housing. Properties managed well — and marketed well — hold their value and attract long-term tenants.
+                Edmond benefits from strong employment and consistent demand for quality rental housing. Properties managed well — and marketed well — hold their value and attract long-term tenants.
               </p>
               <p className="mt-4 text-sm leading-7 text-black/75">
                 <GridWord /> manages Edmond properties with the discipline serious investors expect. Proactive maintenance, clear communication, and professional marketing that fills vacancies fast.
@@ -127,7 +127,7 @@ export default function EdmondPage() {
             {[
               { q: "How much does property management cost in Edmond, OK?", a: "GRID Real Estate offers straightforward property management pricing with no hidden fees or surprise maintenance markups. Contact us for a custom proposal based on your Edmond property or portfolio." },
               { q: "Do you manage rental properties in Edmond?", a: "Yes. We manage single-family homes, small multifamily properties, and investor portfolios in Edmond and across the OKC Metro." },
-              { q: "Why is Edmond a good rental investment market?", a: "Edmond has consistently strong rental demand driven by top-rated schools, a growing professional population, and proximity to Oklahoma City. Quality tenants actively seek Edmond rentals." },
+              { q: "Why is Edmond a good rental investment market?", a: "Edmond has consistently strong rental demand driven by strong employment, the University of Central Oklahoma, and proximity to Oklahoma City. Well-kept Edmond rentals lease quickly." },
               { q: "Do you manage Edmond properties for out-of-state investors?", a: "Yes. Many of our Edmond owners are out-of-state investors. We provide local oversight, monthly reporting, and full management so you can own here confidently without being here." },
             ].map((item) => (
               <details key={item.q} className="group py-5">
