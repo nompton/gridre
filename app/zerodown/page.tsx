@@ -12,10 +12,12 @@ const [sending,setSending] = useState(false)
 const [index,setIndex] = useState(0)
 
 const photos = [
-"/listings/808-cockrel/front.jpg",
-"/listings/808-cockrel/living.jpg",
-"/listings/808-cockrel/kitchen.jpg",
-"/listings/808-cockrel/backyard.jpg"
+// Example-home photos already in /public/images (the 808 Cockrel set was never
+// added to the repo, so every slide 404'd).
+"/images/listing-exterior.jpg",
+"/images/listing-living.jpg",
+"/images/listing-kitchen.jpg",
+"/images/listing-backpatio.jpg"
 ]
 
 async function submitLead(e:any){
@@ -118,7 +120,7 @@ padding:"20px"
 
 <Image
 src={photos[index]}
-alt="808 N Cockrel Norman"
+alt={["Home exterior","Living room","Kitchen","Back patio"][index]}
 width={900}
 height={600}
 style={{width:"100%",height:"auto",borderRadius:"8px"}}
