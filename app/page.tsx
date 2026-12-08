@@ -3,6 +3,7 @@ import Section from "@/components/Section";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 import MarketSnapshot from "@/components/MarketSnapshot";
+import { getBrokerage, type Brokerage } from "@/lib/brokerage";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com" },
@@ -15,23 +16,26 @@ export const metadata = {
   },
 };
 
-const localBusinessSchema = {
+// Name, phone and office address come from Atlas at build time (lib/brokerage.ts).
+const localBusinessSchema = (b: Brokerage) => ({
   "@context": "https://schema.org",
   "@type": ["RealEstateAgent", "LocalBusiness"],
   "@id": "https://thegridre.com/#business",
   name: "GRID Real Estate",
+  legalName: b.name,
   description: "Premier property management, HOA and association management, and investor real estate services across the Oklahoma City and Tulsa Metro areas.",
   url: "https://thegridre.com",
   logo: "https://thegridre.com/brand/grid_logo.png",
   image: "https://thegridre.com/brand/grid_logo.png",
   priceRange: "$$",
-  telephone: "+14053101221",
+  telephone: b.phoneE164,
+  email: b.email,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "1263 S Eastern Ave Ste B",
-    addressLocality: "Moore",
-    addressRegion: "OK",
-    postalCode: "73160",
+    streetAddress: b.street,
+    addressLocality: b.city,
+    addressRegion: b.state,
+    postalCode: b.zip,
     addressCountry: "US",
   },
   geo: {
@@ -69,7 +73,7 @@ const localBusinessSchema = {
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Buy & Sell Real Estate", url: "https://thegridre.com/buy-sell" } },
     ],
   },
-};
+});
 
 const websiteSchema = {
   "@context": "https://schema.org",
@@ -81,10 +85,11 @@ const websiteSchema = {
   publisher: { "@id": "https://thegridre.com/#business" },
 };
 
-export default function HomePage() {
+export default async function HomePage() {
+  const brokerage = await getBrokerage();
   return (
     <div>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema(brokerage)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
       {/* Hero grows to fit content on mobile (min-h, not fixed h) so the wordmark
           never hugs the nav and the buttons never spill past the hero edge. */}

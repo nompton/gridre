@@ -1,6 +1,7 @@
 import Section from "@/components/Section";
 import ContactForm from "@/components/ContactForm";
 import GridWord from "@/components/GridWord";
+import { getBrokerage } from "@/lib/brokerage";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/contact" },
@@ -8,7 +9,9 @@ export const metadata = {
   description: "Get in touch with GRID Real Estate. Property management, association management, investor services, and listings in Norman, Oklahoma.",
 };
 
-export default function ContactPage() {
+export default async function ContactPage() {
+  // Phone, email and office address come from Atlas at build time.
+  const b = await getBrokerage();
   return (
     <div>
       <Section as="h1" kicker="Contact" title="Let's talk">
@@ -24,16 +27,16 @@ export default function ContactPage() {
               <div className="text-sm font-semibold tracking-tight">Contact details</div>
               <div className="mt-5 text-sm">
                 <div className="text-black/60">phone</div>
-                <a className="font-medium underline underline-offset-4 hover:text-black/70 transition" href="tel:4053101221">(405) 310-1221</a>
+                <a className="font-medium underline underline-offset-4 hover:text-black/70 transition" href={`tel:${b.phoneDigits}`}>{b.phone}</a>
               </div>
               <div className="mt-4 text-sm">
                 <div className="text-black/60">email</div>
-                <a className="font-medium underline underline-offset-4 hover:text-black/70 transition" href="mailto:info@thegridre.com">info@thegridre.com</a>
+                <a className="font-medium underline underline-offset-4 hover:text-black/70 transition" href={`mailto:${b.email}`}>{b.email}</a>
               </div>
               <div className="mt-4 text-sm">
                 <div className="text-black/60">address</div>
-                <div className="mt-1">1263 S Eastern Ave Ste B</div>
-                <div>Moore, OK 73160</div>
+                <div className="mt-1">{b.street}</div>
+                <div>{b.city}, {b.state} {b.zip}</div>
               </div>
             </div>
             <div className="rounded-2xl border border-black/10 p-6">

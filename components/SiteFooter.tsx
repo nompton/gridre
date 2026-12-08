@@ -1,18 +1,23 @@
-export default function SiteFooter() {
+import { getBrokerage } from "@/lib/brokerage";
+
+// Name, office address, phone and OREC license come from Atlas at build time.
+export default async function SiteFooter() {
+  const b = await getBrokerage();
   return (
     <footer className="border-t border-black/10 py-10 text-sm text-black/60">
       <div className="mx-auto max-w-6xl px-4">
         <div className="mb-8 grid gap-8 md:grid-cols-3">
           <div>
-            <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">GRID Real Estate LLC</div>
+            <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">{b.name}</div>
             <address className="not-italic space-y-1 text-sm text-black/60">
-              <div>1263 S Eastern Ave Ste B</div>
-              <div>Moore, OK 73160</div>
+              <div>{b.street}</div>
+              <div>{b.city}, {b.state} {b.zip}</div>
               <div className="mt-2">
-                <a href="tel:4053101221" className="hover:text-black transition">(405) 310-1221</a>
+                <a href={`tel:${b.phoneDigits}`} className="hover:text-black transition">{b.phone}</a>
                 <span className="mx-2 text-black/30">·</span>
-                <a href="sms:+14053101221" className="hover:text-black transition">Text us</a>
+                <a href={`sms:${b.phoneE164}`} className="hover:text-black transition">Text us</a>
               </div>
+              {b.orecLicense && <div className="text-xs text-black/45">OREC license #{b.orecLicense}</div>}
             </address>
           </div>
           <div>
@@ -51,7 +56,7 @@ export default function SiteFooter() {
           </div>
         </div>
         <div className="border-t border-black/10 pt-6 space-y-1.5">
-          <div>© {new Date().getFullYear()} GRID Real Estate LLC — Oklahoma</div>
+          <div>© {new Date().getFullYear()} {b.name} — Oklahoma</div>
           <div><a href="/privacy" className="hover:text-black transition">privacy policy</a></div>
         </div>
       </div>
