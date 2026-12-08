@@ -18,14 +18,16 @@ export default function SiteNav() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-black/10 bg-white/90 backdrop-blur">
-      <div className="relative mx-auto flex max-w-7xl items-center justify-between gap-8 px-4 py-4">
+      <div className="relative mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 xl:gap-8">
         <Link href="/" className="flex shrink-0 items-center gap-3">
           <Image src="/brand/grid_icon.png" alt="GRID Real Estate" width={34} height={34} className="rounded-sm" />
         </Link>
         {/* Primary nav takes the middle (flex-1 + centered), so it never crowds the
             logo on the left or the contact/CTA cluster on the right — the gap that
-            used to collapse at xl and run "About" into "Text us". */}
-        <nav className="hidden flex-1 items-center justify-center gap-7 lg:flex">
+            used to collapse at xl and run "About" into "Text us". Gaps are tighter at
+            lg (1024–1279px) so the full row fits without pushing "get a proposal"
+            off the right edge. */}
+        <nav className="hidden flex-1 items-center justify-center gap-5 lg:flex xl:gap-7">
           {links.map((l) => (
             <Link key={l.href} href={l.href} className="whitespace-nowrap text-sm text-black/70 hover:text-black transition-colors">{l.label}</Link>
           ))}

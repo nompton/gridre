@@ -167,14 +167,9 @@ color:"white",
 padding:"50px 20px"
 }}>
 
-<div style={{
-maxWidth:"1100px",
-margin:"auto",
-display:"grid",
-gridTemplateColumns:"1fr 1fr",
-gap:"40px",
-alignItems:"center"
-}}>
+{/* Stacks on phones; two equal columns from md up. minmax(0,1fr) lets the
+    columns shrink below their content so nothing hangs off a narrow screen. */}
+<div className="mx-auto grid max-w-[1100px] grid-cols-1 items-center gap-10 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
 
 <div>
 

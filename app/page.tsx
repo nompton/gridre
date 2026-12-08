@@ -71,10 +71,21 @@ const localBusinessSchema = {
   },
 };
 
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://thegridre.com/#website",
+  name: "GRID Real Estate",
+  url: "https://thegridre.com",
+  inLanguage: "en-US",
+  publisher: { "@id": "https://thegridre.com/#business" },
+};
+
 export default function HomePage() {
   return (
     <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
       {/* Hero grows to fit content on mobile (min-h, not fixed h) so the wordmark
           never hugs the nav and the buttons never spill past the hero edge. */}
       <section className="relative flex min-h-[560px] items-center overflow-hidden">
