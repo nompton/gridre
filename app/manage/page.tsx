@@ -270,7 +270,7 @@ export default async function ManagePage() {
             <div className="text-sm font-medium text-black/60">Where we manage</div>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">OKC Metro and Tulsa Metro.</h2>
             <p className="mt-3 max-w-2xl text-sm leading-7 text-black/70">
-              GRID manages rental properties across both major Oklahoma metros. Based in Norman — our home market — with full-service coverage across OKC and Tulsa.
+              GRID manages rental properties across both major Oklahoma metros. Our office is in Moore, with full-service coverage across OKC and Tulsa.
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2">

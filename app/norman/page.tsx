@@ -12,7 +12,7 @@ export const metadata = {
   alternates: { canonical: "https://thegridre.com/norman" },
   openGraph: {
     title: "Norman Property Management — GRID Real Estate",
-    description: "Full-service rental property management in Norman, Oklahoma. GRID is headquartered in Norman — this is our home market. Professional marketing, tenant screening, and investor-focused management.",
+    description: "Full-service rental property management in Norman, Oklahoma. Norman is our home market. Professional marketing, tenant screening, and investor-focused management.",
     url: "https://thegridre.com/norman",
   },
 };
@@ -68,7 +68,7 @@ export default function NormanPage() {
               <div className="text-sm font-medium text-white/80">Property Management — Norman, OK</div>
               <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Norman property management. This is our home market.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
-                <GridWord /> is headquartered in Norman. We know this market at a level no out-of-town property manager can match. Single-family rentals, condos, small multifamily — we manage them all with professional photography, Matterport 3D, drone coverage, and a management practice built on real operating experience.
+                Our office is just up I-35 in Moore, and <GridWord /> knows Norman at a level no out-of-town property manager can match. Single-family rentals, condos, small multifamily — we manage them all with professional photography, Matterport 3D, drone coverage, and a management practice built on real operating experience.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>

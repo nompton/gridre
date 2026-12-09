@@ -5,10 +5,10 @@ import GridWord from "@/components/GridWord";
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/about" },
   title: { absolute: "About GRID Real Estate | Norman, OK Property Management Brokerage" },
-  description: "GRID Real Estate is Norman, Oklahoma's investor-focused brokerage — a licensed Oklahoma real estate company with deep compliance experience, disciplined trust accounting, and hands-on local market expertise.",
+  description: "GRID Real Estate is an investor-focused brokerage based in Moore, Oklahoma — a licensed Oklahoma real estate company with deep compliance experience, disciplined trust accounting, and hands-on local market expertise.",
   openGraph: {
-    title: "About GRID Real Estate | Norman, OK",
-    description: "Norman's investor-focused brokerage, built on real compliance experience and hands-on property management expertise.",
+    title: "About GRID Real Estate | Moore, OK",
+    description: "GRID is an Oklahoma investor-focused brokerage based in Moore, built on real compliance experience and hands-on property management expertise.",
     url: "https://thegridre.com/about",
   },
 };
@@ -26,9 +26,9 @@ export default function AboutPage() {
           <div className="mx-auto w-full max-w-6xl px-4">
             <div className="max-w-2xl text-white">
               <div className="text-sm font-medium text-white/80">About</div>
-              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">built in Norman. backed by experience.</h1>
+              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">built in Oklahoma. backed by experience.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
-                <GridWord /> is Norman's investor-focused brokerage, built on real operating experience, regulatory depth, and a genuine commitment to this city's future.
+                <GridWord /> is an investor-focused brokerage based in Moore, built on real operating experience, regulatory depth, and a genuine commitment to the communities we serve.
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-3">
                 <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get in touch</a>
@@ -43,7 +43,7 @@ export default function AboutPage() {
         <div className="grid gap-10 md:grid-cols-2 md:items-start">
           <div className="max-w-prose space-y-5 text-sm leading-7 text-black/75">
             <p>
-              <GridWord /> Real Estate is a Norman-based brokerage focused on property management, association management, and investor services. We're built specifically for owners, investors, and communities who need professional, accountable management.
+              <GridWord /> Real Estate is a Moore-based brokerage focused on property management, association management, and investor services. We're built specifically for owners, investors, and communities who need professional, accountable management.
             </p>
             <p>
               <GridWord /> is a licensed Oklahoma brokerage with deep, hands-on experience leasing, operating, and managing rental property. That operational foundation shapes how we work — every property gets the same discipline, whether it's a single home or a growing portfolio.

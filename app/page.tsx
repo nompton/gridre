@@ -257,7 +257,7 @@ export default async function HomePage() {
             <div className="text-sm font-medium text-black/60">Service area</div>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">Property management across Oklahoma.</h2>
             <p className="mt-3 max-w-2xl text-sm leading-7 text-black/70">
-              <GridWord /> manages rental properties across the OKC and Tulsa metros. Headquartered in Norman — our home market — with deep coverage across both major metro areas.
+              <GridWord /> manages rental properties across the OKC and Tulsa metros. Our office is in Moore, with deep coverage across both major metro areas.
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2">
