@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Section from "@/components/Section";
+import BuySellAsks from "@/components/BuySellAsks";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 
@@ -32,13 +33,19 @@ export default function BuySellPage() {
                 Whether you're buying your next investment property or selling one you've held for years, <GridWord /> brings real market knowledge, strategic marketing, and clean execution to every transaction.
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-3">
-                <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">talk about buying or selling</a>
+                <a href="#buy-sell" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">home value or new listings</a>
                 <a href="tel:4053101221" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">call (405) 310-1221</a>
               </div>
             </div>
           </div>
         </div>
       </section>
+
+      <BuySellAsks
+        kicker="Start here"
+        title="See your home's value or get new listings"
+        blurb="Selling: enter your address for an instant estimate from recent recorded sales. Buying: tell us where and we'll send new listings as they hit the market. A GRID agent follows up within one business day."
+      />
 
       <Section title="Buying in Norman" kicker="Buyer representation">
         <div className="grid gap-8 md:grid-cols-2 md:items-center">

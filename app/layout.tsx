@@ -1,6 +1,9 @@
 import "./globals.css";
 import SiteNav from "@/components/SiteNav";
 import SiteFooter from "@/components/SiteFooter";
+import MobileActionBar from "@/components/MobileActionBar";
+import LeadNudge from "@/components/LeadNudge";
+import { getBrokerage } from "@/lib/brokerage";
 
 import { Montserrat } from "next/font/google";
 
@@ -36,11 +39,13 @@ export const metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  // Call/Text numbers for the phone bar come from Atlas at build time.
+  const b = await getBrokerage();
   return (
     <html lang="en" className={montserrat.variable}>
       <body
@@ -49,6 +54,8 @@ export default function RootLayout({
         <SiteNav />
         <main>{children}</main>
         <SiteFooter />
+        <MobileActionBar phone={b.phone} phoneDigits={b.phoneDigits} />
+        <LeadNudge />
       </body>
     </html>
   );

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Section from "@/components/Section";
+import BuySellAsks from "@/components/BuySellAsks";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 import MarketSnapshot from "@/components/MarketSnapshot";
@@ -71,12 +72,12 @@ export default function OklahomaCityPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <section className="relative border-b border-black/10">
-        <div className="relative h-[480px] w-full">
+        <div className="absolute inset-0 overflow-hidden">
           <Image src="/images/okc-rental-townhome.jpg" alt="Oklahoma City rental property — GRID Real Estate property management" fill priority className="object-cover" />
           <div className="absolute inset-0 bg-black/45" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
         </div>
-        <div className="absolute inset-0 flex items-center">
+        <div className="relative flex min-h-[480px] items-center py-14">
           <div className="mx-auto w-full max-w-6xl px-4">
             <div className="max-w-2xl text-white">
               <div className="text-sm font-medium text-white/80">Property Management — Oklahoma City, OK</div>
@@ -86,7 +87,8 @@ export default function OklahomaCityPage() {
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
-                <a href="tel:4053101221" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">call (405) 310-1221</a>
+                <a href="#home-value" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">what&apos;s my home worth?</a>
+                <a href="tel:4053101221" className="hidden rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20 lg:inline-block">call (405) 310-1221</a>
               </div>
             </div>
           </div>
@@ -173,6 +175,8 @@ export default function OklahomaCityPage() {
           </div>
         </div>
       </section>
+
+      <BuySellAsks city="Oklahoma City" />
 
       <section className="py-16">
         <div className="mx-auto max-w-6xl px-4">

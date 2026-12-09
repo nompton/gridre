@@ -3,12 +3,14 @@ import Section from "@/components/Section";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 import MarketSnapshot from "@/components/MarketSnapshot";
+import HeroValueBar from "@/components/HeroValueBar";
+import BuySellAsks from "@/components/BuySellAsks";
 import { getBrokerage, type Brokerage } from "@/lib/brokerage";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com" },
   title: "Oklahoma Property Management — OKC & Tulsa Metro",
-  description: "Premier property management across the Oklahoma City and Tulsa Metro areas. Professional photography, Matterport 3D, social media marketing, and full-service leasing. Call (405) 310-1221.",
+  description: "Buy, sell, and manage real estate across the Oklahoma City and Tulsa Metro areas. Instant home value estimates, new-listing alerts, and full-service property management. Call (405) 310-1221.",
   openGraph: {
     title: "Oklahoma Property Management — OKC & Tulsa Metro | GRID Real Estate",
     description: "Premier property management across the Oklahoma City and Tulsa Metro areas. Professional photography, Matterport 3D, social media marketing, and full-service leasing.",
@@ -104,14 +106,18 @@ export default async function HomePage() {
             <div className="mb-5">
               <Image src="/brand/grid_logo_white.png" alt="GRID Real Estate" width={240} height={70} priority className="h-auto w-44 drop-shadow-lg sm:w-60" />
             </div>
-            <h1 className="text-3xl font-semibold tracking-tight drop-shadow-md sm:text-4xl md:text-5xl">Oklahoma's premier property management brokerage — OKC and Tulsa Metro</h1>
+            <h1 className="text-3xl font-semibold tracking-tight drop-shadow-md sm:text-4xl md:text-5xl">Buy, sell, and manage Oklahoma real estate — OKC and Tulsa Metro</h1>
             <p className="mt-5 max-w-xl text-white/90 text-sm leading-7 drop-shadow-sm">
-              <GridWord /> serves property owners, investors, and associations across both the Oklahoma City and Tulsa Metro areas with professional management, premier marketing, and clear, accountable reporting.
+              See what your home could sell for today, get new listings as they hit the market, or hand <GridWord /> your rentals and associations to manage.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <a href="/manage" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">property management</a>
-              <a href="/associations" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">association management</a>
-              <a href="/invest" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">investor services</a>
+            <div className="mt-7">
+              <HeroValueBar />
+              <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-white">
+                <a href="#buy" className="underline underline-offset-4 hover:text-white/80">buying? get new listings →</a>
+                <a href="/manage" className="underline underline-offset-4 hover:text-white/80">property management</a>
+                <a href="/associations" className="underline underline-offset-4 hover:text-white/80">associations</a>
+                <a href="/invest" className="underline underline-offset-4 hover:text-white/80">investors</a>
+              </div>
             </div>
           </div>
         </div>
@@ -136,6 +142,11 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+      <BuySellAsks
+        kicker="Buying or selling"
+        title="What's your home worth? What's for sale?"
+        blurb="Get an instant estimate for your home from recent recorded sales, or new listings across the OKC and Tulsa metros as they hit the market. A GRID agent follows up within one business day."
+      />
       {/* INVESTOR FLOW SECTION */}
       <section className="py-16">
         <div className="mx-auto max-w-6xl px-4">

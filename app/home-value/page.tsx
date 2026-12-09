@@ -1,5 +1,7 @@
 import Section from "@/components/Section";
-import HomeValueForm from "@/components/HomeValueForm";
+import HomeValueAsk from "@/components/HomeValueAsk";
+import BuyerAsk from "@/components/BuyerAsk";
+import { getBrokerage } from "@/lib/brokerage";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/home-value" },
@@ -8,19 +10,19 @@ export const metadata = {
     "Find out what your Norman-area home is worth. Request a free, no-obligation home valuation from GRID Real Estate and we'll follow up with what it's worth in today's market.",
 };
 
-export default function HomeValuePage() {
+export default async function HomeValuePage() {
+  const b = await getBrokerage();
   return (
     <div>
       <Section as="h1" kicker="Home value" title="What's your home worth?">
         <div className="grid gap-10 md:grid-cols-2">
           <div>
             <p className="text-sm text-black/75 mb-6">
-              Curious what your home would sell for today? Tell us the address
-              and a little about it, and a GRID agent will prepare a
-              no-obligation valuation based on real comparable sales in your
-              neighborhood — not an automated guess.
+              Enter your address for an instant estimate from recent recorded
+              sales. Then a GRID agent can prepare a full, no-obligation
+              valuation that accounts for your home&apos;s updates and condition.
             </p>
-            <HomeValueForm />
+            <HomeValueAsk heading="Get your instant estimate" phone={b.phone} phoneDigits={b.phoneDigits} autoFromQuery />
           </div>
           <div className="space-y-4">
             <div className="rounded-2xl border border-black/10 p-6">
@@ -54,15 +56,28 @@ export default function HomeValuePage() {
                 <div className="text-black/60">phone</div>
                 <a
                   className="font-medium underline underline-offset-4 hover:text-black/70 transition"
-                  href="tel:4053101221"
+                  href={`tel:${b.phoneDigits}`}
                 >
-                  (405) 310-1221
+                  {b.phone}
                 </a>
               </div>
             </div>
           </div>
         </div>
       </Section>
+      <section id="buy" className="scroll-mt-24 border-t border-black/10 bg-black/[0.02] py-14">
+        <div className="mx-auto grid max-w-6xl gap-8 px-4 md:grid-cols-2 md:items-start">
+          <div>
+            <div className="text-sm font-medium text-black/60">Buying next?</div>
+            <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">Selling one home and buying the next?</h2>
+            <p className="mt-3 text-sm leading-7 text-black/70">
+              Tell us where you&apos;d like to be and we&apos;ll send new listings as they hit the market, and plan the
+              timing of your sale and purchase together.
+            </p>
+          </div>
+          <BuyerAsk heading="Get new listings" phone={b.phone} phoneDigits={b.phoneDigits} />
+        </div>
+      </section>
     </div>
   );
 }
