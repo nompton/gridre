@@ -90,7 +90,7 @@ export default function NormanPage() {
             Norman draws a wide range of applicants, especially around campus. We run full credit, criminal, and income verification on every applicant and apply the same written criteria to everyone.
           </Card>
           <Card title="professional marketing on every vacancy">
-            Every Norman vacancy gets professional photography, a Matterport 3D tour, drone coverage, and syndication across 100+ platforms. Vacancies fill faster because we present properties better than anyone in this market.
+            Every Norman vacancy gets professional photography, a Matterport 3D tour, drone coverage, and syndication across 100+ platforms. Well-presented homes get more qualified applicants, and vacancies fill faster.
           </Card>
           <Card title="compliance you can trust">
             <GridWord />&apos;s management practice is built on deep regulatory and compliance experience. Trust accounts and documentation handled to the professional standard most managers never reach.

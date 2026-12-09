@@ -228,10 +228,10 @@ export default async function HomePage() {
               <div className="text-sm font-medium text-black/60">About GRID</div>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">Built for Oklahoma. OKC and Tulsa Metro.</h2>
               <p className="mt-5 text-sm leading-7 text-black/75">
-                <GridWord /> is Oklahoma's premier property management brokerage. Our background spans brokerage compliance, disciplined trust accounting, and years of hands-on property management across the OKC and Tulsa markets.
+                <GridWord /> is a licensed Oklahoma brokerage focused on property management. Our background spans brokerage compliance, disciplined trust accounting, and years of hands-on property management across the OKC and Tulsa markets.
               </p>
               <p className="mt-4 text-sm leading-7 text-black/75">
-                We manage every property with real discipline — and we market them better than anyone in either metro. Professional photography, Matterport 3D, drone, and social media campaigns are standard on every listing.
+                We manage every property with real discipline — and market them to a higher standard. Professional photography, Matterport 3D, drone, and social media campaigns are standard on every listing.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <a href="/about" className="rounded-full border border-black/15 px-4 py-2 text-sm hover:border-black/30">about GRID</a>

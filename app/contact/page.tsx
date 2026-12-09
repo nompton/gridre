@@ -6,7 +6,7 @@ import { getBrokerage } from "@/lib/brokerage";
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/contact" },
   title: "Contact",
-  description: "Get in touch with GRID Real Estate. Property management, association management, investor services, and listings in Norman, Oklahoma.",
+  description: "Get in touch with GRID Real Estate. Property management, association management, investor services, buying and selling across the Oklahoma City and Tulsa metros.",
 };
 
 export default async function ContactPage() {
@@ -18,8 +18,22 @@ export default async function ContactPage() {
         <div className="grid gap-10 md:grid-cols-2">
           <div>
             <p className="text-sm text-black/75 mb-6">
-              Whether you're interested in property management, association management, investing in Norman, or buying and selling, send a message and we'll follow up promptly.
+              Whether you're interested in property management, association management, investing, or buying and selling anywhere in the OKC and Tulsa metros, send a message and we'll follow up promptly.
             </p>
+            <div className="mb-8 grid gap-2 sm:grid-cols-3">
+              <a href="/manage#analysis" className="rounded-2xl border border-black/10 p-4 text-sm hover:border-black/30 transition">
+                <div className="font-medium">Own a rental?</div>
+                <div className="mt-1 text-black/60">Free rental analysis →</div>
+              </a>
+              <a href="/home-value" className="rounded-2xl border border-black/10 p-4 text-sm hover:border-black/30 transition">
+                <div className="font-medium">Thinking of selling?</div>
+                <div className="mt-1 text-black/60">See what it's worth →</div>
+              </a>
+              <a href="https://rentokc.com" className="rounded-2xl border border-black/10 p-4 text-sm hover:border-black/30 transition">
+                <div className="font-medium">Looking to rent?</div>
+                <div className="mt-1 text-black/60">Homes for rent ↗</div>
+              </a>
+            </div>
             <ContactForm />
           </div>
           <div className="space-y-4">
@@ -56,7 +70,7 @@ export default async function ContactPage() {
                 </li>
                 <li className="flex gap-3">
                   <span className="shrink-0 text-black/30">+</span>
-                  Listing and selling properties in Norman
+                  Listing and selling homes across both metros
                 </li>
                 <li className="flex gap-3">
                   <span className="shrink-0 text-black/30">+</span>
@@ -64,7 +78,7 @@ export default async function ContactPage() {
                 </li>
                 <li className="flex gap-3">
                   <span className="shrink-0 text-black/30">+</span>
-                  General questions about the Norman market
+                  General questions about the Oklahoma market
                 </li>
               </ul>
             </div>
