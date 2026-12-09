@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Section from "@/components/Section";
 import BuySellAsks from "@/components/BuySellAsks";
+import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 
@@ -80,7 +81,7 @@ export default function TulsaMetroPage() {
                 The Tulsa Metro is one of Oklahoma's strongest and most diverse rental markets — from core Tulsa neighborhoods to fast-growing suburbs like Bixby, Broken Arrow, and Owasso. <GridWord /> manages Tulsa Metro rentals with professional photography, Matterport 3D, drone coverage, and targeted campaigns on every listing.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
+                <a href="#analysis" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
                 <a href="#home-value" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">what&apos;s my home worth?</a>
                 <a href="tel:4053101221" className="hidden rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20 lg:inline-block">call (405) 310-1221</a>
               </div>
@@ -131,21 +132,7 @@ export default function TulsaMetroPage() {
 
       <BuySellAsks city="Tulsa metro" />
 
-      <section className="py-16">
-        <div className="mx-auto max-w-6xl px-4">
-          <div className="rounded-3xl border border-black/10 bg-black p-10 text-white md:p-12">
-            <div className="text-sm font-medium text-white/75">Tulsa Metro property owners</div>
-            <div className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">Let's talk about your Tulsa Metro rental.</div>
-            <div className="mt-3 max-w-xl text-sm leading-7 text-white/80">
-              Whether you own one property or a portfolio across the Tulsa Metro, <GridWord /> can put together a straightforward management proposal.
-            </div>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">request a proposal</a>
-              <a href="tel:4053101221" className="rounded-full border border-white/35 px-5 py-3 text-sm font-medium text-white hover:border-white/60">call (405) 310-1221</a>
-            </div>
-          </div>
-        </div>
-      </section>
+      <OwnerAnalysis city="Tulsa metro" />
     </div>
   );
 }

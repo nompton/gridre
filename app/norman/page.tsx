@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Section from "@/components/Section";
 import BuySellAsks from "@/components/BuySellAsks";
+import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 import MarketSnapshot from "@/components/MarketSnapshot";
@@ -71,7 +72,7 @@ export default function NormanPage() {
                 Our office is just up I-35 in Moore, and <GridWord /> knows Norman at a level no out-of-town property manager can match. Single-family rentals, condos, small multifamily — we manage them all with professional photography, Matterport 3D, drone coverage, and a management practice built on real operating experience.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
+                <a href="#analysis" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
                 <a href="#home-value" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">what&apos;s my home worth?</a>
                 <a href="tel:4053101221" className="hidden rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20 lg:inline-block">call (405) 310-1221</a>
               </div>
@@ -127,7 +128,7 @@ export default function NormanPage() {
                 >
                   explore NormanOKCondos.com
                 </a>
-                <a href="/contact" className="rounded-full border border-black/15 px-5 py-3 text-sm font-medium hover:border-black/30">
+                <a href="#analysis" className="rounded-full border border-black/15 px-5 py-3 text-sm font-medium hover:border-black/30">
                   get a condo proposal
                 </a>
               </div>
@@ -195,21 +196,7 @@ export default function NormanPage() {
 
       <BuySellAsks city="Norman" />
 
-      <section className="py-16">
-        <div className="mx-auto max-w-6xl px-4">
-          <div className="rounded-3xl border border-black/10 bg-black p-10 text-white md:p-12">
-            <div className="text-sm font-medium text-white/75">Norman property owners</div>
-            <div className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">Let&apos;s talk about your Norman rental.</div>
-            <div className="mt-3 max-w-xl text-sm leading-7 text-white/80">
-              One property or a growing portfolio — <GridWord /> will put together a clear, straightforward management proposal. Norman is our home. We&apos;re invested in this market the same way you are.
-            </div>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">request a proposal</a>
-              <a href="tel:4053101221" className="rounded-full border border-white/35 px-5 py-3 text-sm font-medium text-white hover:border-white/60">call (405) 310-1221</a>
-            </div>
-          </div>
-        </div>
-      </section>
+      <OwnerAnalysis city="Norman" />
     </div>
   );
 }
