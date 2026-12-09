@@ -7,6 +7,8 @@
 // also_selling) are read by Atlas when present and ignored otherwise, so the
 // same details are also written into `message` for staff to read today.
 
+import { trackLead, trackEstimate } from "./track";
+
 export const LEAD_ENDPOINT = "https://portal.thegridre.com/api/public/contact/submit";
 export const ESTIMATE_ENDPOINT = "https://portal.thegridre.com/api/public/home-value/estimate";
 export const SITE = "thegridre.com";
@@ -47,11 +49,7 @@ export async function sendLead(fields: LeadFields): Promise<void> {
   try {
     localStorage.setItem(SENT_KEY, String(Date.now()));
   } catch {}
-  try {
-    const w = window as any;
-    if (typeof w.fbq === "function") w.fbq("track", "Lead", { content_name: fields.form_type || "contact" });
-    if (typeof w.gtag === "function") w.gtag("event", "generate_lead", { form_type: fields.form_type || "contact" });
-  } catch {}
+  trackLead(String(fields.form_type || "contact"));
 }
 
 export function leadSentRecently(days = 30): boolean {
@@ -88,7 +86,10 @@ export async function fetchEstimate(address: string): Promise<Estimate | null> {
     });
     if (!res.ok) return null;
     const d = await res.json();
-    if (d?.ok && d.matched && d.estimate?.mid) return d.estimate as Estimate;
+    if (d?.ok && d.matched && d.estimate?.mid) {
+      trackEstimate();
+      return d.estimate as Estimate;
+    }
   } catch {}
   return null;
 }

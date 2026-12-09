@@ -1,5 +1,7 @@
 "use client";
 
+import { trackLead } from "@/lib/track";
+
 import { useMemo, useState } from "react";
 import Turnstile from "@/components/Turnstile";
 
@@ -75,6 +77,7 @@ export default function ContactForm() {
       }
 
       // ✅ Success
+      trackLead("contact");
       setState("success");
 
       // ✅ Reset safely

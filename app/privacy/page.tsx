@@ -55,8 +55,22 @@ export default function PrivacyPage() {
 
       <Section title="5. Cookies & Tracking">
         <p>
-          We may use cookies or similar technologies to improve performance and user
-          experience. You can disable cookies in your browser settings.
+          This site uses cookies and similar technologies, including analytics and
+          advertising tools from Google (Google Analytics) and Meta (the Meta pixel),
+          to count visits, see which pages bring people to contact us, and measure
+          how our ads perform.
+        </p>
+        <p className="mt-3">
+          To opt out, you can block or clear cookies in your browser settings,
+          install the{" "}
+          <a className="underline" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">
+            Google Analytics opt-out browser add-on
+          </a>
+          , and change your{" "}
+          <a className="underline" href="https://www.facebook.com/adpreferences" target="_blank" rel="noopener noreferrer">
+            Meta ad preferences
+          </a>
+          .
         </p>
       </Section>
 

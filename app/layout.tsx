@@ -3,6 +3,7 @@ import SiteNav from "@/components/SiteNav";
 import SiteFooter from "@/components/SiteFooter";
 import MobileActionBar from "@/components/MobileActionBar";
 import LeadNudge from "@/components/LeadNudge";
+import Analytics from "@/components/Analytics";
 import { getBrokerage } from "@/lib/brokerage";
 
 import { Montserrat } from "next/font/google";
@@ -56,6 +57,7 @@ export default async function RootLayout({
         <SiteFooter />
         <MobileActionBar phone={b.phone} phoneDigits={b.phoneDigits} />
         <LeadNudge />
+        <Analytics />
       </body>
     </html>
   );

@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react"
 import Image from "next/image"
 import Script from "next/script"
+import { trackLead } from "@/lib/track"
 import Turnstile from "@/components/Turnstile"
 
 const photos = Array.from({ length: 35 }, (_, i) => `/open-house/apex/${i + 1}.jpg`)
@@ -76,12 +77,12 @@ export default function OpenHouseApexPage() {
       }
 
       if (typeof window !== "undefined" && (window as any).fbq) {
-        ;(window as any).fbq("track", "Lead")
         ;(window as any).fbq("track", "SubmitApplication", {
           content_name: "3844 Apex Court Open House Form",
         })
       }
 
+      trackLead("open_house")
       form.reset()
       setFormSubmitted(true)
     } catch (error) {
@@ -104,7 +105,7 @@ export default function OpenHouseApexPage() {
           s.parentNode.insertBefore(t,s)}(window, document,'script',
           'https://connect.facebook.net/en_US/fbevents.js');
           fbq('init', '819073804558751');
-          fbq('track', 'PageView');
+          fbq('trackSingle', '819073804558751', 'PageView');
           fbq('track', 'ViewContent', {
             content_name: '3844 Apex Court',
             content_category: 'Open House'

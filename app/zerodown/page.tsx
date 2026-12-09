@@ -2,6 +2,7 @@
 
 import Image from "next/image"
 import Script from "next/script"
+import { trackLead } from "@/lib/track"
 import { useState } from "react"
 import Turnstile from "@/components/Turnstile"
 
@@ -51,9 +52,7 @@ cf_turnstile_response: formData.get("cf-turnstile-response"),
 )
 if(!res.ok) throw new Error(`Submit failed with status ${res.status}`)
 
-if((window as any).fbq){
-(window as any).fbq('track','Lead')
-}
+trackLead('zerodown')
 
 setSubmitted(true)
 } catch(err){
@@ -88,7 +87,7 @@ s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1258776576443528');
-fbq('track', 'PageView');
+fbq('trackSingle', '1258776576443528', 'PageView');
 `}
 </Script>
 
