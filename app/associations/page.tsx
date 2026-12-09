@@ -2,6 +2,8 @@ import Image from "next/image";
 import Section from "@/components/Section";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
+import BoardProposalAsk from "@/components/BoardProposalAsk";
+import { getBrokerage } from "@/lib/brokerage";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/associations" },
@@ -99,7 +101,8 @@ const faqs = [
   },
 ];
 
-export default function AssociationsPage() {
+export default async function AssociationsPage() {
+  const b = await getBrokerage();
   return (
     <div>
       {/* HERO */}
@@ -120,7 +123,7 @@ export default function AssociationsPage() {
                 <GridWord /> manages HOAs, condo associations, and mixed-use communities in Norman with financial discipline, clear communication, and real accountability to boards and owners.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
-                <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">talk to us about your association</a>
+                <a href="#proposal" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">talk to us about your association</a>
                 <a href="tel:4053101221" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">call (405) 310-1221</a>
               </div>
             </div>
@@ -198,7 +201,7 @@ export default function AssociationsPage() {
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-3">
-                <a href="/contact" className="rounded-full bg-black px-5 py-3 text-sm font-medium text-white hover:opacity-90">contact us</a>
+                <a href="#proposal" className="rounded-full bg-black px-5 py-3 text-sm font-medium text-white hover:opacity-90">contact us</a>
                 <a href="/manage" className="rounded-full border border-black/15 px-5 py-3 text-sm font-medium hover:border-black/30">property management</a>
               </div>
             </div>
@@ -235,7 +238,7 @@ export default function AssociationsPage() {
               </div>
               <div className="flex flex-wrap gap-3">
                 <a href="/platform/associations" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">see the HOA platform</a>
-                <a href="/contact" className="rounded-full border border-white/40 bg-white/5 px-5 py-3 text-sm font-medium text-white hover:bg-white/15">talk to us</a>
+                <a href="#proposal" className="rounded-full border border-white/40 bg-white/5 px-5 py-3 text-sm font-medium text-white hover:bg-white/15">talk to us</a>
               </div>
             </div>
           </div>
@@ -265,18 +268,23 @@ export default function AssociationsPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="py-16">
+      <section id="proposal" className="scroll-mt-24 py-16">
         <div className="mx-auto max-w-6xl px-4">
-          <div className="rounded-3xl border border-black/10 bg-black p-10 text-white md:p-12">
-            <div className="text-sm font-medium text-white/75">Is your association ready for better management?</div>
-            <div className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">Let's talk about your community.</div>
-            <div className="mt-3 max-w-xl text-sm leading-7 text-white/80">
-              Whether you're an HOA board looking for a change or a developer setting up new community management, we're ready to help.
-            </div>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get in touch</a>
-              <a href="tel:4053101221" className="rounded-full border border-white/35 px-5 py-3 text-sm font-medium text-white hover:border-white/60">call (405) 310-1221</a>
+          <div className="rounded-3xl border border-black/10 bg-black p-8 text-white md:p-12">
+            <div className="grid gap-8 md:grid-cols-2 md:items-center">
+              <div>
+                <div className="text-sm font-medium text-white/75">Is your association ready for better management?</div>
+                <div className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">Let&apos;s talk about your community.</div>
+                <div className="mt-3 max-w-md text-sm leading-7 text-white/80">
+                  Whether you&apos;re an HOA board looking for a change or a developer setting up new community management, tell us a little about the community and we&apos;ll follow up within one business day with a proposal. No obligation.
+                </div>
+                <div className="mt-7 flex flex-wrap gap-3">
+                  <a href={`tel:${b.phoneDigits}`} className="rounded-full border border-white/35 px-5 py-3 text-sm font-medium text-white hover:border-white/60">call {b.phone}</a>
+                </div>
+              </div>
+              <div className="rounded-2xl bg-white p-6 text-black">
+                <BoardProposalAsk phone={b.phone} phoneDigits={b.phoneDigits} />
+              </div>
             </div>
           </div>
         </div>
