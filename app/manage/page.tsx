@@ -2,7 +2,8 @@ import Image from "next/image";
 import Section from "@/components/Section";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
-import ContactForm from "@/components/ContactForm";
+import RentalAnalysisAsk from "@/components/RentalAnalysisAsk";
+import { getBrokerage } from "@/lib/brokerage";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/manage" },
@@ -96,7 +97,8 @@ const faqs = [
   },
 ];
 
-export default function ManagePage() {
+export default async function ManagePage() {
+  const b = await getBrokerage();
   return (
     <div>
       <section className="relative border-b border-black/10">
@@ -114,7 +116,7 @@ export default function ManagePage() {
                 <GridWord /> handles the day-to-day so you can focus on the next acquisition. Professional management with clean books, reliable tenants, and zero surprises.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
-                <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
+                <a href="#analysis" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">free rental analysis</a>
                 <a href="tel:4053101221" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">call (405) 310-1221</a>
               </div>
             </div>
@@ -342,14 +344,14 @@ export default function ManagePage() {
                 <div className="text-sm font-medium text-white/75">Free rental analysis</div>
                 <div className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">What could your rental earn?</div>
                 <div className="mt-3 max-w-md text-sm leading-7 text-white/80">
-                  Tell us about your property or portfolio and we&apos;ll send a straightforward management proposal and a rent estimate — no obligation.
+                  Tell us about your rental and a GRID manager will send a rent estimate and a straightforward management proposal within one business day. No obligation.
                 </div>
                 <div className="mt-7 flex flex-wrap gap-3">
                   <a href="tel:4053101221" className="rounded-full border border-white/35 px-5 py-3 text-sm font-medium text-white hover:border-white/60">call (405) 310-1221</a>
                 </div>
               </div>
               <div className="rounded-2xl bg-white p-6 text-black">
-                <ContactForm />
+                <RentalAnalysisAsk phone={b.phone} phoneDigits={b.phoneDigits} />
               </div>
             </div>
           </div>

@@ -29,7 +29,8 @@ export default async function SiteFooter() {
               <div><a href="/buy-sell" className="hover:text-black transition">Buy &amp; Sell</a></div>
               <div><a href="/home-value" className="hover:text-black transition">Home Valuation</a></div>
               <div><a href="/platform" className="hover:text-black transition">Platform</a></div>
-              <div><a href="https://normanokcommercial.com" target="_blank" rel="noopener noreferrer" className="hover:text-black transition">Commercial Listings ↗</a></div>
+              <div><a href="https://rentokc.com" target="_blank" rel="noopener noreferrer" className="hover:text-black transition">Homes for Rent ↗</a></div>
+              <div><a href="https://normancommercial.com" target="_blank" rel="noopener noreferrer" className="hover:text-black transition">Commercial Listings ↗</a></div>
             </div>
           </div>
           <div>
