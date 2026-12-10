@@ -9,7 +9,7 @@ import MarketSnapshot from "@/components/MarketSnapshot";
 export const metadata = {
   title: "Mustang Property Management",
   description:
-    "Property management in Mustang, OK for homeowners and investor landlords. GRID handles leasing, tenant screening, maintenance coordination, and owner reporting — with drone coverage and Matterport 3D on every vacancy. Call (405) 310-1221.",
+    "Mustang, OK property management: leasing, screening, maintenance, and owner reporting, with drone and Matterport 3D on every vacancy. (405) 310-1221.",
   alternates: { canonical: "https://thegridre.com/mustang" },
   openGraph: {
     title: "Mustang Property Management — GRID Real Estate",

@@ -9,7 +9,7 @@ import MarketSnapshot from "@/components/MarketSnapshot";
 export const metadata = {
   title: "Moore Property Management",
   description:
-    "Property management in Moore, OK by GRID Real Estate. Moore's strong south OKC renter demand means vacancies fill fast when marketed right. We offer professional photography, Matterport 3D, tenant screening, and full-service management. Call (405) 310-1221.",
+    "Moore, OK property management from GRID: pro photography, Matterport 3D, tenant screening, and full-service management. Call (405) 310-1221.",
   alternates: { canonical: "https://thegridre.com/moore" },
   openGraph: {
     title: "Moore Property Management — GRID Real Estate",

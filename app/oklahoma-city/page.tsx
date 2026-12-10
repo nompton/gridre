@@ -9,7 +9,7 @@ import MarketSnapshot from "@/components/MarketSnapshot";
 export const metadata = {
   title: "Oklahoma City Property Management",
   description:
-    "Property management in Oklahoma City by GRID Real Estate — Oklahoma's investor-focused brokerage. We handle OKC rentals with professional photography, Matterport 3D, tenant screening, maintenance, and clean owner reporting. Call (405) 310-1221.",
+    "Oklahoma City property management from GRID: pro photography, Matterport 3D, tenant screening, maintenance, and owner reporting. Call (405) 310-1221.",
   alternates: { canonical: "https://thegridre.com/oklahoma-city" },
   openGraph: {
     title: "Oklahoma City Property Management — GRID Real Estate",

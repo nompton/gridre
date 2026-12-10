@@ -9,7 +9,7 @@ import MarketSnapshot from "@/components/MarketSnapshot";
 export const metadata = {
   title: "Norman Property Management",
   description:
-    "Property management in Norman, OK by GRID Real Estate — Norman is our home market. Tenant screening, rent collection, Matterport 3D, drone coverage, and full-service management for Norman landlords and investors. Call (405) 310-1221.",
+    "Norman, OK property management from GRID, our home market. Tenant screening, rent collection, Matterport 3D, and full service. Call (405) 310-1221.",
   alternates: { canonical: "https://thegridre.com/norman" },
   openGraph: {
     title: "Norman Property Management — GRID Real Estate",

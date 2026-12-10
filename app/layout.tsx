@@ -24,7 +24,7 @@ export const metadata = {
     template: "%s | GRID Real Estate",
   },
   description:
-    "Oklahoma's investor-focused real estate brokerage. Full-service property management, HOA and association management, and investor services across the OKC and Tulsa metros.",
+    "Oklahoma's investor-focused real estate brokerage: property management, HOA management, and investor services across the OKC and Tulsa metros.",
   metadataBase: new URL("https://thegridre.com"),
   openGraph: {
     siteName: "GRID Real Estate",

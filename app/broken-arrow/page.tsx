@@ -8,7 +8,7 @@ import GridWord from "@/components/GridWord";
 export const metadata = {
   title: "Broken Arrow Property Management",
   description:
-    "Property management in Broken Arrow, OK by GRID Real Estate. One of Oklahoma's fastest-growing cities, Broken Arrow's strong renter base and steady employment make it a premier investment market. Full-service management with professional marketing. Call (405) 310-1221.",
+    "Broken Arrow, OK property management from GRID: full-service management and professional marketing in a fast-growing city. Call (405) 310-1221.",
   alternates: { canonical: "https://thegridre.com/broken-arrow" },
   openGraph: {
     title: "Broken Arrow Property Management — GRID Real Estate",

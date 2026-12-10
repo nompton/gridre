@@ -8,7 +8,7 @@ import { getBrokerage } from "@/lib/brokerage";
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/associations" },
   title: "HOA & Association Management in Norman & the OKC Metro",
-  description: "Professional HOA and condo association management in Norman and across the OKC metro. Financial reporting, covenant enforcement, vendor coordination, and board support. Call (405) 310-1221.",
+  description: "HOA and condo association management in Norman and the OKC metro: financial reporting, covenant enforcement, vendors, and board support. (405) 310-1221.",
   openGraph: {
     title: "HOA & Association Management in Norman & the OKC Metro | GRID Real Estate",
     description: "Full-service HOA management for Norman and OKC metro communities. Budget oversight, CC&R enforcement, owner communication, and board support from a local, Moore-based company.",

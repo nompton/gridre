@@ -11,7 +11,7 @@ export const metadata = {
   alternates: { canonical: "https://thegridre.com/platform/associations" },
   title: { absolute: "HOA Management Software — Dues, Accounting, Meetings & Violations | GRID on Atlas" },
   description:
-    "How GRID runs homeowners associations on Atlas: automatic dues billing and online payment with autopay, per-home ledgers, budgets and reserve studies, meetings, secret-ballot elections, violation notices, and a portal for every homeowner. Call (405) 310-1221.",
+    "How GRID runs HOAs on Atlas: dues billing with autopay, per-home ledgers, reserve studies, meetings, elections, violations, and a homeowner portal.",
   openGraph: {
     title: "Atlas for Associations | GRID Real Estate",
     description:

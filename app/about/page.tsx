@@ -5,7 +5,7 @@ import GridWord from "@/components/GridWord";
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/about" },
   title: { absolute: "About GRID Real Estate | Oklahoma Property Management Brokerage" },
-  description: "GRID Real Estate is an investor-focused brokerage based in Moore, Oklahoma — a licensed Oklahoma real estate company with deep compliance experience, disciplined trust accounting, and hands-on local market expertise.",
+  description: "GRID Real Estate is an investor-focused, licensed Oklahoma brokerage based in Moore, with disciplined trust accounting and hands-on local expertise.",
   openGraph: {
     title: "About GRID Real Estate | Moore, OK",
     description: "GRID is an Oklahoma investor-focused brokerage based in Moore, built on real compliance experience and hands-on property management expertise.",

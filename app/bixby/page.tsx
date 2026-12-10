@@ -9,7 +9,7 @@ import MarketSnapshot from "@/components/MarketSnapshot";
 export const metadata = {
   title: "Bixby Property Management",
   description:
-    "Property management in Bixby, OK by GRID Real Estate. Bixby's rapid growth and newer housing attract long-term tenants. We market, screen, and manage Bixby rentals with full-service professional management. Call (405) 310-1221.",
+    "Bixby, OK property management from GRID: professional marketing, tenant screening, and full-service management for Bixby rentals. Call (405) 310-1221.",
   alternates: { canonical: "https://thegridre.com/bixby" },
   openGraph: {
     title: "Bixby Property Management — GRID Real Estate",

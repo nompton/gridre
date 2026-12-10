@@ -10,7 +10,7 @@ export const metadata = {
   alternates: { canonical: "https://thegridre.com/tulsa-metro" },
   title: "Tulsa Metro Property Management",
   description:
-    "Professional property management across the Tulsa Metro — Tulsa, Bixby, Broken Arrow, Jenks, Owasso, and Sand Springs. GRID delivers premier marketing and full-service management for Tulsa area rental properties.",
+    "Property management across the Tulsa metro: Tulsa, Bixby, Broken Arrow, Jenks, Owasso, and Sand Springs. Professional marketing and full service.",
 };
 
 const serviceSchema = {

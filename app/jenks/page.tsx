@@ -9,7 +9,7 @@ import MarketSnapshot from "@/components/MarketSnapshot";
 export const metadata = {
   title: "Jenks Property Management",
   description:
-    "Property management in Jenks, OK by GRID Real Estate. Jenks's river access and walkable main street draw steady, long-term renter demand. GRID manages Jenks rentals with professional photography, Matterport 3D, tenant screening, and full service. Call (405) 310-1221.",
+    "Jenks, OK property management from GRID: pro photography, Matterport 3D, tenant screening, and full-service management. Call (405) 310-1221.",
   alternates: { canonical: "https://thegridre.com/jenks" },
   openGraph: {
     title: "Jenks Property Management — GRID Real Estate",

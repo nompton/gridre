@@ -5,7 +5,7 @@ export const metadata = {
   alternates: { canonical: "https://thegridre.com/platform" },
   title: { absolute: "The Atlas Platform — GRID Owner Portal & Trust Accounting" },
   description:
-    "GRID Real Estate runs on Atlas — the first-of-its-kind, end-to-end real estate platform. Atlas Verified trust accounting and security deposits, per-tenant ledgers, owner payouts, and live statements on any device. Call (405) 310-1221.",
+    "GRID runs on Atlas: Atlas Verified trust accounting, per-tenant ledgers, owner payouts, and live statements on any device. Call (405) 310-1221.",
   openGraph: {
     title: "The Atlas Platform | GRID Real Estate",
     description:

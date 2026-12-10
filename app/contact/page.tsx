@@ -6,7 +6,7 @@ import { getBrokerage } from "@/lib/brokerage";
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/contact" },
   title: "Contact",
-  description: "Get in touch with GRID Real Estate. Property management, association management, investor services, buying and selling across the Oklahoma City and Tulsa metros.",
+  description: "Contact GRID Real Estate for property management, HOA management, investor services, or buying and selling in the OKC and Tulsa metros.",
 };
 
 export default async function ContactPage() {

@@ -9,7 +9,7 @@ import MarketSnapshot from "@/components/MarketSnapshot";
 export const metadata = {
   title: "Owasso Property Management",
   description:
-    "Property management in Owasso, OK by GRID Real Estate. Owasso's consistent growth and newer housing stock make it one of Tulsa Metro's most reliable rental markets. GRID handles marketing, screening, maintenance, and reporting. Call (405) 310-1221.",
+    "Owasso, OK property management from GRID: marketing, tenant screening, maintenance, and owner reporting in the Tulsa metro. Call (405) 310-1221.",
   alternates: { canonical: "https://thegridre.com/owasso" },
   openGraph: {
     title: "Owasso Property Management — GRID Real Estate",

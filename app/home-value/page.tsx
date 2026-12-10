@@ -7,7 +7,7 @@ export const metadata = {
   alternates: { canonical: "https://thegridre.com/home-value" },
   title: "What's Your Home Worth?",
   description:
-    "Find out what your Oklahoma home is worth, across the OKC and Tulsa metros. Request a free, no-obligation home valuation from GRID Real Estate and we'll follow up with what it's worth in today's market.",
+    "Find out what your Oklahoma home is worth. A free, no-obligation home valuation across the OKC and Tulsa metros from GRID Real Estate.",
 };
 
 export default async function HomeValuePage() {

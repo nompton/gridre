@@ -5,7 +5,7 @@ export const metadata = {
   alternates: { canonical: "https://thegridre.com/tools" },
   title: "Free Real Estate Investor Calculators — OKC & Tulsa",
   description:
-    "Free real estate investing calculators from GRID Real Estate: rental proforma, rehab underwriting, mortgage scenarios, and a buyer/seller net sheet. Run the numbers on any Oklahoma deal — no sign-up required.",
+    "Free investor calculators: rental proforma, rehab underwriting, mortgage scenarios, and a buyer/seller net sheet. Run any Oklahoma deal, no sign-up.",
   openGraph: {
     title: "Free Real Estate Investor Calculators",
     description:

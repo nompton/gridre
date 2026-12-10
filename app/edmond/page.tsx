@@ -9,7 +9,7 @@ import MarketSnapshot from "@/components/MarketSnapshot";
 export const metadata = {
   title: "Edmond Property Management",
   description:
-    "Property management in Edmond, OK for landlords and investors who want it done right. GRID offers tenant screening, rent collection, professional photography, Matterport 3D tours, and clean owner reporting. Call (405) 310-1221.",
+    "Edmond, OK property management: tenant screening, rent collection, pro photography, Matterport 3D tours, and owner reporting. Call (405) 310-1221.",
   alternates: { canonical: "https://thegridre.com/edmond" },
   openGraph: {
     title: "Edmond Property Management — GRID Real Estate",
