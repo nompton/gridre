@@ -2,6 +2,8 @@ import Image from "next/image";
 import Section from "@/components/Section";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
+import InvestorAsk from "@/components/InvestorAsk";
+import { getBrokerage } from "@/lib/brokerage";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/invest" },
@@ -23,7 +25,8 @@ const investorServices = [
   { title: "Disposition & Selling", body: "When it's time to sell, we bring the full GRID marketing stack. Professional photography, Matterport, and investor-to-investor positioning." },
 ];
 
-export default function InvestPage() {
+export default async function InvestPage() {
+  const b = await getBrokerage();
   return (
     <div>
       {/* HERO */}
@@ -44,7 +47,7 @@ export default function InvestPage() {
                 <GridWord /> is built for investors. We understand returns, tenant demand, long-term value, and the OKC Metro neighborhoods shaping the next decade.
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-3">
-                <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">talk investing</a>
+                <a href="#talk" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">talk investing</a>
                 <a href="/manage" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">property management</a>
               </div>
             </div>
@@ -127,7 +130,7 @@ export default function InvestPage() {
               ))}
             </div>
             <div className="flex flex-wrap gap-3 pt-2">
-              <a href="/contact" className="rounded-full bg-black px-5 py-3 text-sm font-medium text-white hover:opacity-90">talk about investing in OKC</a>
+              <a href="#talk" className="rounded-full bg-black px-5 py-3 text-sm font-medium text-white hover:opacity-90">talk about investing in OKC</a>
             </div>
           </div>
 
@@ -170,18 +173,24 @@ export default function InvestPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="py-16">
+      <section id="talk" className="scroll-mt-24 py-16">
         <div className="mx-auto max-w-6xl px-4">
-          <div className="rounded-3xl border border-black/10 bg-black p-10 text-white md:p-12">
-            <div className="text-sm font-medium text-white/75">Ready to invest in Norman?</div>
-            <div className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">Let's talk about your goals.</div>
-            <div className="mt-3 max-w-xl text-sm leading-7 text-white/80">
-              Whether you're evaluating your first OKC rental or expanding a portfolio, we'll have a real conversation about the numbers, the market, and the right move.
-            </div>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">talk investing</a>
-              <a href="/manage" className="rounded-full border border-white/35 px-5 py-3 text-sm font-medium text-white hover:border-white/60">property management</a>
+          <div className="rounded-3xl border border-black/10 bg-black p-8 text-white md:p-12">
+            <div className="grid gap-8 md:grid-cols-2 md:items-center">
+              <div>
+                <div className="text-sm font-medium text-white/75">Investing in Oklahoma?</div>
+                <div className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">Let&apos;s talk about your goals.</div>
+                <div className="mt-3 max-w-md text-sm leading-7 text-white/80">
+                  Whether you&apos;re evaluating your first rental or expanding a portfolio, tell us what you&apos;re after and we&apos;ll follow up within one business day with a real conversation about the numbers, the market, and the right move.
+                </div>
+                <div className="mt-7 flex flex-wrap gap-3">
+                  <a href={`tel:${b.phoneDigits}`} className="rounded-full border border-white/35 px-5 py-3 text-sm font-medium text-white hover:border-white/60">call {b.phone}</a>
+                  <a href="/manage" className="rounded-full border border-white/35 px-5 py-3 text-sm font-medium text-white hover:border-white/60">property management</a>
+                </div>
+              </div>
+              <div className="rounded-2xl bg-white p-6 text-black">
+                <InvestorAsk phone={b.phone} phoneDigits={b.phoneDigits} />
+              </div>
             </div>
           </div>
         </div>
