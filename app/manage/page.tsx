@@ -27,53 +27,6 @@ const services = [
   { title: "Premier Listing Marketing", body: "Professional photography, Matterport 3D tours, drone coverage, social media campaigns, and syndication across 100+ rental platforms. Every listing, every time." },
 ];
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "How much does property management cost in Norman, OK?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "GRID Real Estate offers straightforward property management pricing with no hidden fees or surprise maintenance markups. Contact us for a custom proposal based on your property or portfolio.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Do you manage single-family rentals in Norman?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. We manage single-family homes, small multifamily properties, and investment portfolios of all sizes in Norman and the surrounding OKC Metro area.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "How do you screen tenants?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "We run full credit checks, background verification, and income confirmation on every applicant. We look for tenants who pay on time, treat the property well, and stay long-term.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Do you manage properties for out-of-state owners?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. We work with many out-of-state investors who own rental properties in Norman. We provide local oversight, clear monthly reporting, and handle everything so you don't have to be on-site.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What is included in GRID's property management service?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Our full-service management includes tenant screening and placement, rent collection and disbursement, maintenance coordination, lease management and renewals, monthly owner reporting, trust account management, and eviction coordination when needed.",
-      },
-    },
-  ],
-};
-
 const faqs = [
   {
     q: "How much does property management cost in Norman, OK?",
@@ -89,12 +42,31 @@ const faqs = [
   },
   {
     q: "Do you manage properties for out-of-state owners?",
-    a: "Yes. We work with many out-of-state investors who own rental properties in Norman. We provide local oversight, clear monthly reporting, and handle everything so you don't have to be on-site.",
+    a: "Yes. We work with out-of-state investors who own rental properties in Oklahoma. We provide local oversight, clear monthly reporting, and handle everything so you don't have to be on-site.",
+  },
+  {
+    q: "Can I switch to GRID from my current property manager?",
+    a: "Yes, and your tenants can stay in place. Check your current management agreement for its notice period, then we coordinate the handoff: the current leases, tenant contact details, security deposits held in trust, keys, and any open maintenance. Your tenants get a notice explaining where to pay rent from then on.",
   },
   {
     q: "What is included in GRID's property management service?",
     a: "Our full-service management includes tenant screening and placement, rent collection and disbursement, maintenance coordination, lease management and renewals, monthly owner reporting, trust account management, and eviction coordination when needed.",
   },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+
+// How an owner gets started, for a vacant home or one already rented (and
+// possibly managed by someone else today).
+const steps = [
+  { n: "01", title: "Free rental analysis", body: "Tell us about the property. A GRID manager sends a rent estimate and a straightforward management proposal within one business day." },
+  { n: "02", title: "Sign online", body: "Review and sign the management agreement from your phone or computer. Questions first? Call or text and talk it through." },
+  { n: "03", title: "We take over", body: "Vacant: photos, a 3D tour and a listing go up. Already rented: we bring over the lease, deposit and tenant details, and tell your tenants how to pay rent." },
+  { n: "04", title: "Rent and statements", body: "Rent is collected and disbursed to you, with monthly statements and every expense in your owner portal." },
 ];
 
 export default async function ManagePage() {
@@ -229,13 +201,13 @@ export default async function ManagePage() {
               <div className="rounded-2xl border border-black/10 bg-white p-6">
                 <div className="text-sm font-semibold tracking-tight">Individual investors and landlords</div>
                 <p className="mt-3 text-sm leading-7 text-black/75">
-                  Whether you own one rental or a handful of properties in Norman, we provide the same professional management standard. No portfolio is too small to deserve proper management.
+                  Whether you own one rental or a handful of properties, we provide the same professional management standard. No portfolio is too small to deserve proper management.
                 </p>
               </div>
               <div className="rounded-2xl border border-black/10 bg-white p-6">
                 <div className="text-sm font-semibold tracking-tight">Out-of-state investors</div>
                 <p className="mt-3 text-sm leading-7 text-black/75">
-                  Norman is an attractive market for remote investors. Strong rental demand, a university anchor, and long-term growth. <GridWord /> gives you local eyes and hands so you can own here confidently without being here.
+                  Oklahoma is an attractive market for remote investors: steady rental demand, affordable prices, and long-term growth across both metros. <GridWord /> gives you local eyes and hands so you can own here confidently without being here.
                 </p>
               </div>
               <div className="rounded-2xl border border-black/10 bg-white p-6">
@@ -260,6 +232,30 @@ export default async function ManagePage() {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-14">
+        <div className="mx-auto max-w-6xl px-4">
+          <div className="mb-8">
+            <div className="text-sm font-medium text-black/60">Getting started</div>
+            <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">How it works.</h2>
+            <p className="mt-3 max-w-2xl text-sm leading-7 text-black/70">
+              Vacant, rented, or managed by someone else today, getting started is simple, and your tenants can stay right where they are.
+            </p>
+          </div>
+          <ol className="grid gap-4 md:grid-cols-4">
+            {steps.map((st) => (
+              <li key={st.n} className="rounded-2xl border border-black/10 bg-white p-6">
+                <div className="text-xs font-semibold uppercase tracking-widest text-black/40">{st.n}</div>
+                <div className="mt-3 text-sm font-semibold tracking-tight">{st.title}</div>
+                <p className="mt-2 text-sm leading-6 text-black/70">{st.body}</p>
+              </li>
+            ))}
+          </ol>
+          <div className="mt-6">
+            <a href="#analysis" className="inline-block rounded-full bg-black px-5 py-3 text-sm font-medium text-white hover:opacity-90">start with a free rental analysis</a>
           </div>
         </div>
       </section>

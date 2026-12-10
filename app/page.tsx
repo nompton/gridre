@@ -5,6 +5,7 @@ import GridWord from "@/components/GridWord";
 import MarketSnapshot from "@/components/MarketSnapshot";
 import HeroValueBar from "@/components/HeroValueBar";
 import BuySellAsks from "@/components/BuySellAsks";
+import OwnerAnalysis from "@/components/OwnerAnalysis";
 import { getBrokerage, type Brokerage } from "@/lib/brokerage";
 
 export const metadata = {
@@ -114,7 +115,7 @@ export default async function HomePage() {
               <HeroValueBar />
               <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-white">
                 <a href="#buy" className="underline underline-offset-4 hover:text-white/80">buying? get new listings →</a>
-                <a href="/manage" className="underline underline-offset-4 hover:text-white/80">property management</a>
+                <a href="#analysis" className="underline underline-offset-4 hover:text-white/80">own a rental? free rental analysis →</a>
                 <a href="/associations" className="underline underline-offset-4 hover:text-white/80">associations</a>
                 <a href="/invest" className="underline underline-offset-4 hover:text-white/80">investors</a>
                 <a href="https://rentokc.com" className="underline underline-offset-4 hover:text-white/80">homes for rent</a>
@@ -148,6 +149,10 @@ export default async function HomePage() {
         title="What's your home worth? What's for sale?"
         blurb="Get an instant estimate for your home from recent recorded sales, or new listings across the OKC and Tulsa metros as they hit the market. A GRID agent follows up within one business day."
       />
+      {/* Rental owners are GRID's core client: their ask sits right after the
+          buyer/seller asks, not behind a link. */}
+      <OwnerAnalysis city="Oklahoma" />
+
       {/* INVESTOR FLOW SECTION */}
       <section className="py-16">
         <div className="mx-auto max-w-6xl px-4">
