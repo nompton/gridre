@@ -4,6 +4,7 @@ import BuySellAsks from "@/components/BuySellAsks";
 import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
+import MarketSnapshot from "@/components/MarketSnapshot";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/tulsa-metro" },
@@ -129,6 +130,14 @@ export default function TulsaMetroPage() {
           </div>
         </div>
       </section>
+
+      <Section title="Tulsa metro market snapshot" kicker="Live market data">
+        <MarketSnapshot
+          site="tulsa"
+          title="Tulsa metro home market — recorded sales"
+          blurb="Real recorded sales across the Tulsa metro, straight from the Atlas market-data feed. Useful context whether you're buying a rental or weighing what yours could do."
+        />
+      </Section>
 
       <BuySellAsks city="Tulsa metro" />
 

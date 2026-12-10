@@ -4,6 +4,7 @@ import BuySellAsks from "@/components/BuySellAsks";
 import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
+import MarketSnapshot from "@/components/MarketSnapshot";
 
 export const metadata = {
   title: "Bixby Property Management",
@@ -128,6 +129,14 @@ export default function BixbyPage() {
           </div>
         </div>
       </section>
+
+      <Section title="Bixby market snapshot" kicker="Live market data">
+        <MarketSnapshot
+          city="Bixby"
+          title="Bixby home market — recorded sales"
+          blurb="Real recorded sales across Bixby, straight from the Atlas market-data feed. Useful context whether you're buying a rental or weighing what yours could do."
+        />
+      </Section>
 
       <BuySellAsks city="Bixby" />
 

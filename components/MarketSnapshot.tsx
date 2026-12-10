@@ -57,9 +57,16 @@ function Sparkline({ points }: { points: Series[] }) {
   );
 }
 
+// The last three full calendar years plus this one. Without a floor the feed
+// pools every sale on record, and Tulsa County's records go back to the 1950s.
+const SINCE_YEAR = new Date().getFullYear() - 3;
+
 export default function MarketSnapshot({
   city,
-  site = "metro",
+  // "metro" in Atlas pools all four county stores, Tulsa included; with a city
+  // filter that's harmless, but the un-scoped OKC snapshot needs just the three
+  // OKC-metro counties.
+  site,
   title = "Local market snapshot",
   blurb,
 }: {
@@ -72,7 +79,13 @@ export default function MarketSnapshot({
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
-    const qs = new URLSearchParams({ site, homesOnly: "1", minPrice: "40000", group: "year" });
+    const qs = new URLSearchParams({
+      site: site || (city ? "metro" : "norman,oklahoma,canadian"),
+      homesOnly: "1",
+      minPrice: "40000",
+      group: "year",
+      from: `${SINCE_YEAR}-01-01`,
+    });
     if (city) qs.set("city", city);
     let live = true;
     fetch(`${API}/market?${qs.toString()}`)
@@ -93,12 +106,12 @@ export default function MarketSnapshot({
   const o = d?.overall;
   const trend = d?.series ? saneTrend(d.series) : [];
   const loading = !d;
-  const where = city || "the OKC metro";
+  const where = city || (site === "tulsa" ? "the Tulsa metro" : "the OKC metro");
 
   const stats: { label: string; value: string }[] = [
     { label: "Median sale price", value: money(o?.median) },
     { label: "Median price / sq ft", value: money(o?.medianPricePerSqft) },
-    { label: "Recorded sales", value: int(o?.count) },
+    { label: `Recorded sales since ${SINCE_YEAR}`, value: int(o?.count) },
   ];
 
   return (
@@ -140,7 +153,7 @@ export default function MarketSnapshot({
       )}
 
       <p className="mt-5 text-xs leading-5 text-black/45">
-        Recorded arm&apos;s-length sales across {where}, from public county records via the Atlas
+        Recorded arm&apos;s-length sales across {where} since {SINCE_YEAR}, from public county records via the Atlas
         market-data feed — updated automatically. A market snapshot, not an appraisal.
       </p>
     </div>
