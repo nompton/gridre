@@ -11,7 +11,7 @@ const KEY = "grid_nudge_seen_at";
 const WEEK = 7 * 864e5;
 // Management, association, investor and platform visitors have their own ask on
 // the page; a home-value prompt is the wrong question there.
-const SKIP = [/^\/manage/, /^\/associations/, /^\/invest/, /^\/platform/, /^\/home-value/, /^\/contact/, /^\/agent/, /^\/open-house/, /^\/zerodown/, /^\/tools/, /^\/privacy/];
+const SKIP = [/^\/manage/, /^\/associations/, /^\/invest/, /^\/platform/, /^\/home-value/, /^\/contact/, /^\/agent/, /^\/open-house/, /^\/tools/, /^\/privacy/];
 
 export default function LeadNudge() {
   const path = usePathname() || "/";
