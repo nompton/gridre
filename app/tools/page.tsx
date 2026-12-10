@@ -64,6 +64,17 @@ export default function ToolsPage() {
             ← Back to tools
           </button>
           <span className="text-sm font-semibold text-gray-700">{toolTitles[view]}</span>
+          {/* The one way to reach GRID from inside a calculator (the call bar is hidden here). */}
+          <a
+            href={view === "costnet" ? "/home-value" : "/invest#talk"}
+            className="ml-auto shrink-0 rounded-full bg-black px-3 py-1.5 text-xs font-medium text-white hover:opacity-90"
+          >
+            {view === "costnet" ? (
+              <>home value<span className="hidden sm:inline">: what&apos;s mine worth?</span></>
+            ) : (
+              <>talk to GRID<span className="hidden sm:inline"> about a real deal</span></>
+            )}
+          </a>
         </div>
         <div className="flex-1">
           {view === "proforma" && <ProformaEngine />}
@@ -85,7 +96,7 @@ export default function ToolsPage() {
         </p>
         <p className="mt-3 text-sm text-black/50">
           Want us to run the numbers on a real deal?{" "}
-          <a href="/contact" className="text-black underline underline-offset-4 hover:text-black/70">Talk to GRID →</a>
+          <a href="/invest#talk" className="text-black underline underline-offset-4 hover:text-black/70">Talk to GRID →</a>
         </p>
       </div>
 
@@ -112,7 +123,7 @@ export default function ToolsPage() {
           GRID runs real numbers on real deals — rent comps, expense assumptions, cap rate, and exit strategy. If you&apos;re evaluating an Oklahoma investment, let&apos;s talk.
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
-          <a href="/contact" className="rounded-full bg-black px-4 py-2 text-sm font-medium text-white hover:opacity-90">talk to GRID</a>
+          <a href="/invest#talk" className="rounded-full bg-black px-4 py-2 text-sm font-medium text-white hover:opacity-90">talk to GRID</a>
           <a href="/invest" className="rounded-full border border-black/15 px-4 py-2 text-sm hover:border-black/30">investor services</a>
         </div>
       </div>
