@@ -5,6 +5,6 @@ export const alt = "GRID Real Estate — Mustang, Oklahoma";
 export const size = OG_SIZE;
 export const contentType = OG_CONTENT_TYPE;
 
-export default function Image() {
+export default async function Image() {
   return ogImageResponse({ eyebrow: "Property Management", title: "Mustang, Oklahoma" });
 }

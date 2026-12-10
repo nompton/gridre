@@ -5,6 +5,6 @@ export const alt = "GRID Real Estate — Sand Springs, OK";
 export const size = OG_SIZE;
 export const contentType = OG_CONTENT_TYPE;
 
-export default function Image() {
+export default async function Image() {
   return ogImageResponse({ eyebrow: "Property Management", title: "Sand Springs, OK" });
 }

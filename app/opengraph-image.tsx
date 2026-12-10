@@ -6,6 +6,6 @@ export const alt = "GRID Real Estate — Oklahoma Property & HOA Management";
 export const size = OG_SIZE;
 export const contentType = OG_CONTENT_TYPE;
 
-export default function Image() {
+export default async function Image() {
   return ogImageResponse({ eyebrow: "GRID Real Estate", title: "Oklahoma Property & HOA Management" });
 }
