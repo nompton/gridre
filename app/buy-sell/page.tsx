@@ -6,11 +6,11 @@ import GridWord from "@/components/GridWord";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/buy-sell" },
-  title: "Buy & Sell Real Estate in Norman, OK",
-  description: "Buyer representation and home listings in Norman, Oklahoma with an investor-first perspective. Local market knowledge, professional photography, Matterport tours, and MLS syndication. Call (405) 310-1221.",
+  title: "Buy & Sell Real Estate in the OKC & Tulsa Metros",
+  description: "Buyer representation and home listings across the Oklahoma City and Tulsa metros with an investor-first perspective. Local market knowledge, professional photography, Matterport tours, and MLS syndication. Call (405) 310-1221.",
   openGraph: {
-    title: "Buy & Sell Real Estate in Norman, OK | GRID Real Estate",
-    description: "Norman, OK buyer representation and listing services. Investor-first perspective, professional marketing, and local expertise.",
+    title: "Buy & Sell Real Estate in the OKC & Tulsa Metros | GRID Real Estate",
+    description: "Oklahoma buyer representation and listing services. Investor-first perspective, professional marketing, and local expertise.",
     url: "https://thegridre.com/buy-sell",
   },
 };

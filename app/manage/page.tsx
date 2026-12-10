@@ -7,11 +7,11 @@ import { getBrokerage } from "@/lib/brokerage";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/manage" },
-  title: "Property Management in Norman, OK",
-  description: "Full-service property management in Norman, Oklahoma for landlords and investors. Tenant screening, rent collection, maintenance coordination, and owner reporting. Call (405) 310-1221.",
+  title: "Property Management in OKC, Norman & Tulsa",
+  description: "Full-service property management across the Oklahoma City and Tulsa metros, including Norman, for landlords and investors. Free rental analysis. Tenant screening, rent collection, maintenance coordination, and owner reporting. Call (405) 310-1221.",
   openGraph: {
-    title: "Property Management in Norman, OK | GRID Real Estate",
-    description: "Professional rental property management for Norman, OK investors. Tenant placement, Matterport tours, trust account management, and clean monthly reporting.",
+    title: "Property Management in OKC, Norman & Tulsa | GRID Real Estate",
+    description: "Professional rental property management for Oklahoma owners and investors. Tenant placement, Matterport tours, trust account management, and clean monthly reporting.",
     url: "https://thegridre.com/manage",
   },
 };

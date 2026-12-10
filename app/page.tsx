@@ -13,7 +13,7 @@ export const metadata = {
   description: "Buy, sell, and manage real estate across the Oklahoma City and Tulsa Metro areas. Instant home value estimates, new-listing alerts, and full-service property management. Call (405) 310-1221.",
   openGraph: {
     title: "Oklahoma Property Management — OKC & Tulsa Metro | GRID Real Estate",
-    description: "Premier property management across the Oklahoma City and Tulsa Metro areas. Professional photography, Matterport 3D, social media marketing, and full-service leasing.",
+    description: "Property management across the Oklahoma City and Tulsa Metro areas. Professional photography, Matterport 3D, social media marketing, and full-service leasing.",
     url: "https://thegridre.com",
   },
 };
