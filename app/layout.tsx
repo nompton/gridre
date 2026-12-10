@@ -6,11 +6,15 @@ import LeadNudge from "@/components/LeadNudge";
 import Analytics from "@/components/Analytics";
 import { getBrokerage } from "@/lib/brokerage";
 
-import { Montserrat } from "next/font/google";
+import localFont from "next/font/local";
 
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
+// Montserrat (latin, variable 400–900) ships with the site, so a build never
+// depends on reaching Google Fonts (a failed fetch there had failed deploys).
+const montserrat = localFont({
+  src: "./fonts/montserrat-latin-var.woff2",
+  weight: "400 900",
+  style: "normal",
+  display: "swap",
   variable: "--font-montserrat",
 });
 
