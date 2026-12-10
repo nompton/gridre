@@ -9,7 +9,9 @@ import { leadSentRecently } from "@/lib/lead";
 // and never after someone has sent us a form. Dismissible.
 const KEY = "grid_nudge_seen_at";
 const WEEK = 7 * 864e5;
-const SKIP = [/^\/home-value/, /^\/contact/, /^\/agent/, /^\/open-house/, /^\/zerodown/, /^\/tools/, /^\/privacy/];
+// Management, association, investor and platform visitors have their own ask on
+// the page; a home-value prompt is the wrong question there.
+const SKIP = [/^\/manage/, /^\/associations/, /^\/invest/, /^\/platform/, /^\/home-value/, /^\/contact/, /^\/agent/, /^\/open-house/, /^\/zerodown/, /^\/tools/, /^\/privacy/];
 
 export default function LeadNudge() {
   const path = usePathname() || "/";
@@ -26,11 +28,15 @@ export default function LeadNudge() {
       const max = document.documentElement.scrollHeight - window.innerHeight;
       if (max <= 0 || window.scrollY / max < 0.5) return;
       // Don't cover an ask the visitor is already looking at.
-      const asks = document.getElementById("buy-sell");
-      if (asks) {
-        const r = asks.getBoundingClientRect();
+      for (const id of ["buy-sell", "analysis", "proposal", "talk"]) {
+        const el = document.getElementById(id);
+        if (!el) continue;
+        const r = el.getBoundingClientRect();
         if (r.top < window.innerHeight && r.bottom > 0) return;
       }
+      // Nor pop up while they're typing in a form.
+      const focused = document.activeElement;
+      if (focused && /^(INPUT|SELECT|TEXTAREA)$/.test(focused.tagName)) return;
       window.removeEventListener("scroll", onScroll);
       try {
         localStorage.setItem(KEY, String(Date.now()));
