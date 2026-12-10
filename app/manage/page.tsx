@@ -338,7 +338,7 @@ export default async function ManagePage() {
 
       <section id="analysis" className="scroll-mt-24 py-16">
         <div className="mx-auto max-w-6xl px-4">
-          <div className="rounded-3xl border border-black/10 bg-black p-8 text-white md:p-12">
+          <div className="rounded-3xl border border-black/10 bg-black p-4 text-white sm:p-8 md:p-12">
             <div className="grid gap-8 md:grid-cols-2 md:items-center">
               <div>
                 <div className="text-sm font-medium text-white/75">Free rental analysis</div>
@@ -350,7 +350,7 @@ export default async function ManagePage() {
                   <a href="tel:4053101221" className="rounded-full border border-white/35 px-5 py-3 text-sm font-medium text-white hover:border-white/60">call (405) 310-1221</a>
                 </div>
               </div>
-              <div className="rounded-2xl bg-white p-6 text-black">
+              <div className="rounded-2xl bg-white p-4 text-black sm:p-6">
                 <RentalAnalysisAsk phone={b.phone} phoneDigits={b.phoneDigits} />
               </div>
             </div>
