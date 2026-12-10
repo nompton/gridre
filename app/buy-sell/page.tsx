@@ -20,7 +20,7 @@ export default function BuySellPage() {
     <div>
       <section className="relative border-b border-black/10">
         <div className="relative h-[420px] w-full">
-          <Image src="/images/frontdoor.jpg" alt="Norman real estate" fill priority className="object-cover" />
+          <Image src="/images/frontdoor.jpg" alt="Oklahoma home front door" fill priority className="object-cover" />
           <div className="absolute inset-0 bg-black/45" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/25 to-transparent" />
         </div>
@@ -47,14 +47,14 @@ export default function BuySellPage() {
         blurb="Selling: enter your address for an instant estimate from recent recorded sales. Buying: tell us where and we'll send new listings as they hit the market. A GRID agent follows up within one business day."
       />
 
-      <Section title="Buying in Norman" kicker="Buyer representation">
+      <Section title="Buying in the OKC and Tulsa metros" kicker="Buyer representation">
         <div className="grid gap-8 md:grid-cols-2 md:items-center">
           <div className="space-y-4">
             <p className="text-sm leading-7 text-black/75">
               Whether you're buying a primary residence or adding to a rental portfolio, <GridWord /> brings a perspective most agents can't. One that accounts for long-term value, rental potential, and neighborhood trajectory alongside the personal factors.
             </p>
             <p className="text-sm leading-7 text-black/75">
-              Norman is a nuanced market. Neighborhoods vary significantly in rental demand, appreciation, and long-term positioning. We help you understand what you're actually buying, not just the address.
+              Every market here is nuanced. Neighborhoods vary significantly in rental demand, appreciation, and long-term positioning. We help you understand what you're actually buying, not just the address.
             </p>
             <div className="grid gap-4">
               <Card title="investor-aware buyer representation">

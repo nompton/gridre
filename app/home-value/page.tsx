@@ -7,7 +7,7 @@ export const metadata = {
   alternates: { canonical: "https://thegridre.com/home-value" },
   title: "What's Your Home Worth?",
   description:
-    "Find out what your Norman-area home is worth. Request a free, no-obligation home valuation from GRID Real Estate and we'll follow up with what it's worth in today's market.",
+    "Find out what your Oklahoma home is worth, across the OKC and Tulsa metros. Request a free, no-obligation home valuation from GRID Real Estate and we'll follow up with what it's worth in today's market.",
 };
 
 export default async function HomeValuePage() {
@@ -44,7 +44,7 @@ export default async function HomeValuePage() {
                 </li>
                 <li className="flex gap-3">
                   <span className="shrink-0 text-black/30">+</span>
-                  Local expertise across the Norman and OKC metro
+                  Local expertise across the OKC and Tulsa metros
                 </li>
               </ul>
             </div>

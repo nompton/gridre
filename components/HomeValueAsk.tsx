@@ -151,7 +151,7 @@ export default function HomeValueAsk({
             if (step === "details") setStep("address");
           }}
           autoComplete="street-address"
-          placeholder={city && !/metro/i.test(city) ? `123 Main St, ${city}` : "123 Main St, Norman, OK"}
+          placeholder={city && !/metro/i.test(city) ? `123 Main St, ${city}` : "123 Main St, Moore, OK"}
           className={input}
         />
         <button
