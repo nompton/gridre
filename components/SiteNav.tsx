@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
+import { usePathname } from "next/navigation";
 
 const links: { href: string; label: string; external?: boolean; wideOnly?: boolean }[] = [
   { href: "/manage", label: "Property Management" },
@@ -19,6 +20,9 @@ const links: { href: string; label: string; external?: boolean; wideOnly?: boole
 
 export default function SiteNav() {
   const [open, setOpen] = useState(false);
+  // Boards get the association proposal form; everyone else the rental analysis.
+  const hoa = /^\/(associations|platform\/associations)\/?$/.test(usePathname() || "");
+  const proposal = hoa ? "/associations#proposal" : "/manage#analysis";
 
   return (
     <header className="sticky top-0 z-50 border-b border-black/10 bg-white/90 backdrop-blur">
@@ -48,7 +52,7 @@ export default function SiteNav() {
             <a href="tel:4053101221" className="whitespace-nowrap text-sm text-black/60 hover:text-black transition-colors">(405) 310-1221</a>
           </div>
           <a href="https://portal.thegridre.com" target="_blank" rel="noopener noreferrer" className="whitespace-nowrap rounded-full border border-black/15 px-4 py-2 text-sm font-medium text-black/70 hover:border-black/30 hover:text-black transition-colors">client login</a>
-          <a href="/manage#analysis" className="whitespace-nowrap rounded-full bg-black px-4 py-2 text-sm font-medium text-white hover:opacity-90 transition-opacity">get a proposal</a>
+          <a href={proposal} className="whitespace-nowrap rounded-full bg-black px-4 py-2 text-sm font-medium text-white hover:opacity-90 transition-opacity">get a proposal</a>
         </div>
         <button onClick={() => setOpen(!open)} className="lg:hidden rounded-full border border-black/15 px-4 py-2 text-sm font-medium">Menu</button>
         {open && (
@@ -64,7 +68,7 @@ export default function SiteNav() {
               <div className="mt-4 flex flex-col gap-3">
                 <a href="/home-value" onClick={() => setOpen(false)} className="rounded-full bg-black px-5 py-3 text-center text-sm font-semibold text-white hover:opacity-90">what&apos;s my home worth?</a>
                 <a href="/buy-sell#buy" onClick={() => setOpen(false)} className="rounded-full border border-black/15 px-5 py-3 text-center text-sm font-medium hover:border-black/30">get new listings</a>
-                <a href="/manage#analysis" onClick={() => setOpen(false)} className="rounded-full border border-black/15 px-5 py-3 text-center text-sm font-medium hover:border-black/30">get a management proposal</a>
+                <a href={proposal} onClick={() => setOpen(false)} className="rounded-full border border-black/15 px-5 py-3 text-center text-sm font-medium hover:border-black/30">{hoa ? "get an association proposal" : "get a management proposal"}</a>
                 <a href="tel:4053101221" className="rounded-full border border-black/15 px-5 py-3 text-center text-sm font-medium hover:border-black/30">call (405) 310-1221</a>
                 <a href="sms:+14053101221" onClick={() => setOpen(false)} className="rounded-full border border-black/15 px-5 py-3 text-center text-sm font-medium hover:border-black/30">text (405) 310-1221</a>
                 <a href="https://portal.thegridre.com" target="_blank" rel="noopener noreferrer" className="rounded-full border border-black/15 px-5 py-3 text-center text-sm font-medium hover:border-black/30">client login</a>

@@ -112,7 +112,7 @@ export default function AssociationsPlatformPage() {
                 <GridWord /> manages homeowners and condo associations on <span className="font-semibold text-white">Atlas</span>, the platform we built in-house. Dues collection, association accounting, meetings, elections, and violations live in one place, and every homeowner gets their own portal.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
-                <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">talk to us about your association</a>
+                <a href="/associations#proposal" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">talk to us about your association</a>
                 <a href="/associations" className="rounded-full border border-white/40 bg-white/5 px-5 py-3 text-sm font-medium text-white hover:bg-white/15">our HOA management</a>
               </div>
             </div>
@@ -304,7 +304,7 @@ export default function AssociationsPlatformPage() {
                 </p>
               </div>
               <div className="flex flex-wrap gap-3">
-                <a href="/contact" className="rounded-full bg-black px-5 py-3 text-sm font-medium text-white hover:opacity-90">get a proposal</a>
+                <a href="/associations#proposal" className="rounded-full bg-black px-5 py-3 text-sm font-medium text-white hover:opacity-90">get a proposal</a>
                 <a href="/associations" className="rounded-full border border-black/15 px-5 py-3 text-sm font-medium hover:border-black/30">HOA management</a>
               </div>
             </div>

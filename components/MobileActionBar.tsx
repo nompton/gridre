@@ -20,6 +20,8 @@ export default function MobileActionBar({ phone, phoneDigits }: { phone: string;
       ? { href: "#proposal", label: "Get a proposal" }
       : /^\/invest\/?$/.test(path)
         ? { href: "#talk", label: "Talk investing" }
+        : /^\/platform\/associations/.test(path)
+          ? { href: "/associations#proposal", label: "Get a proposal" }
         : /^\/platform/.test(path)
           ? { href: "/manage#analysis", label: "Get a proposal" }
           : path.startsWith("/home-value")
