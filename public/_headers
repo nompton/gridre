@@ -7,3 +7,11 @@
 
 /*/opengraph-image
   Content-Type: image/png
+
+# Site photos and brand marks keep their names when replaced, so cache them a
+# day (not forever) — repeat visits and page-to-page moves skip re-downloading.
+/images/*
+  Cache-Control: public, max-age=86400
+
+/brand/*
+  Cache-Control: public, max-age=86400
