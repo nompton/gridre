@@ -1,6 +1,6 @@
 "use client";
 
-import { trackLead } from "@/lib/track";
+import { sendLead } from "@/lib/lead";
 
 import { useMemo, useState } from "react";
 import Turnstile from "@/components/Turnstile";
@@ -16,6 +16,8 @@ export default function ContactForm() {
 
   const [state, setState] = useState<FormState>("idle");
   const [error, setError] = useState<string>("");
+  const [sentName, setSentName] = useState("");
+  const [sentPhone, setSentPhone] = useState(false);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -33,38 +35,22 @@ export default function ContactForm() {
     const payload = Object.fromEntries(form.entries());
 
     try {
-      // Primary destination: the GRID backend (Messages inbox + CRM lead).
-      const res = await fetch(
-        "https://portal.thegridre.com/api/public/contact/submit",
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            site: "thegridre.com",
-            site_key: "150d6505d2c0416481881cf6e24f6937",
-            name: payload.name,
-            email: payload.email,
-            phone: payload.phone,
-            interest: payload.inquiryType,
-            message: payload.message,
-            // Anti-bot honeypot + timing trap — the backend silently drops a
-            // submission where the hidden decoy is filled or the form was posted
-            // too fast. [[bot-spam-defense]]
-            website: payload.website,
-            form_rendered_at: payload.form_rendered_at,
-            // Cloudflare Turnstile token (gated + fail-open on the backend).
-            cf_turnstile_response: payload["cf-turnstile-response"],
-            // Submitting the form is the affirmative opt-in — the consent
-            // disclosure sits right above the Send button below.
-            sms_consent: true,
-          }),
-        }
-      );
-
-      if (!res.ok) {
-        const text = await res.text();
-        throw new Error(text || "Request failed.");
-      }
+      // Primary destination: the GRID backend (Messages inbox + CRM lead), via the
+      // shared sender: plain errors, SMS consent only with a phone, GA/Meta
+      // tracking, and it marks the visitor as sent so the slide-in stays away.
+      await sendLead({
+        name: String(payload.name || ""),
+        email: String(payload.email || ""),
+        phone: String(payload.phone || ""),
+        interest: String(payload.inquiryType || ""),
+        message: String(payload.message || ""),
+        // Anti-bot honeypot + timing trap. [[bot-spam-defense]]
+        website: String(payload.website || ""),
+        form_rendered_at: String(payload.form_rendered_at || ""),
+        cf_turnstile_response: String(payload["cf-turnstile-response"] || ""),
+      });
+      setSentName(String(payload.name || "").trim().split(/\s+/)[0] || "");
+      setSentPhone(!!String(payload.phone || "").trim());
 
       // Also fire the legacy webhook if one is still configured, so anything
       // that relied on it keeps working. Best-effort — never blocks success.
@@ -76,8 +62,6 @@ export default function ContactForm() {
         }).catch(() => {});
       }
 
-      // ✅ Success
-      trackLead("contact");
       setState("success");
 
       // ✅ Reset safely
@@ -188,14 +172,15 @@ export default function ContactForm() {
 
       {/* Success */}
       {state === "success" && (
-        <div className="text-sm text-black/70">
-          Thanks. We got it and will follow up shortly.
+        <div className="text-sm leading-6 text-black/75" role="status">
+          <div className="font-semibold text-black">Thanks{sentName ? `, ${sentName}` : ""}. We got it.</div>
+          GRID will reach out within one business day by {sentPhone ? "call or text" : "email"}.
         </div>
       )}
 
       {/* Error */}
       {state === "error" && (
-        <div className="text-sm text-red-600">Error: {error}</div>
+        <div className="text-sm text-red-600" role="alert">{error}</div>
       )}
     </form>
   );
