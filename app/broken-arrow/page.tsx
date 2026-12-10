@@ -44,7 +44,7 @@ export default function BrokenArrowPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <section className="relative border-b border-black/10">
         <div className="absolute inset-0 overflow-hidden">
-          <Image src="/images/listing-exterior.jpg" alt="Broken Arrow Oklahoma rental home — GRID Real Estate property management" fill priority className="object-cover" />
+          <Image src="/images/listing-exterior.webp" alt="Broken Arrow Oklahoma rental home — GRID Real Estate property management" fill priority className="object-cover" />
           <div className="absolute inset-0 bg-black/45" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
         </div>

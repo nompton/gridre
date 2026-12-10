@@ -20,7 +20,7 @@ export default function BuySellPage() {
     <div>
       <section className="relative border-b border-black/10">
         <div className="relative h-[420px] w-full">
-          <Image src="/images/frontdoor.jpg" alt="Oklahoma home front door" fill priority className="object-cover" />
+          <Image src="/images/frontdoor.webp" alt="Oklahoma home front door" fill priority className="object-cover" />
           <div className="absolute inset-0 bg-black/45" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/25 to-transparent" />
         </div>
@@ -91,7 +91,7 @@ export default function BuySellPage() {
 
           <div className="mb-6 grid gap-3 md:grid-cols-3">
             <div className="relative h-[220px] overflow-hidden rounded-2xl border border-black/10 md:col-span-2">
-              <Image src="/images/listing-exterior.jpg" alt="Professional exterior photography for OKC home listing" fill className="object-cover" />
+              <Image src="/images/listing-exterior.webp" alt="Professional exterior photography for OKC home listing" fill className="object-cover" />
               <div className="absolute bottom-3 left-3 rounded-lg bg-black/70 px-3 py-1.5 text-xs font-medium text-white backdrop-blur-sm">Professional photography</div>
             </div>
             <div className="grid gap-3">

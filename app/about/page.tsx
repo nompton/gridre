@@ -18,7 +18,7 @@ export default function AboutPage() {
     <div>
       <section className="relative border-b border-black/10">
         <div className="relative h-[420px] w-full">
-          <Image src="/images/chautauqua.jpg" alt="Norman neighborhood" fill priority className="object-cover" />
+          <Image src="/images/chautauqua.webp" alt="Norman neighborhood" fill priority className="object-cover" />
           <div className="absolute inset-0 bg-black/45" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/25 to-transparent" />
         </div>

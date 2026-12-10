@@ -59,7 +59,7 @@ export default function NormanPage() {
 
       <section className="relative border-b border-black/10">
         <div className="absolute inset-0 overflow-hidden">
-          <Image src="/images/campus_corner.jpg" alt="Norman Oklahoma rental property — GRID Real Estate property management" fill priority className="object-cover" />
+          <Image src="/images/campus_corner.webp" alt="Norman Oklahoma rental property — GRID Real Estate property management" fill priority className="object-cover" />
           <div className="absolute inset-0 bg-black/45" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
         </div>

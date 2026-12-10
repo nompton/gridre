@@ -62,7 +62,7 @@ export default async function InvestPage() {
       {/* HERO */}
       <section className="relative border-b border-black/10">
         <div className="relative h-[420px] w-full">
-          <Image src="/images/campus_corner.jpg" alt="Norman real estate investment" fill priority className="object-cover" />
+          <Image src="/images/campus_corner.webp" alt="Norman real estate investment" fill priority className="object-cover" />
           <div className="absolute inset-0 bg-black/45" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/25 to-transparent" />
         </div>

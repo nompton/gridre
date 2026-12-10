@@ -63,7 +63,7 @@ export default function MoorePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <section className="relative border-b border-black/10">
         <div className="absolute inset-0 overflow-hidden">
-          <Image src="/images/moore-rental-home.jpg" alt="Moore Oklahoma rental home — GRID Real Estate property management" fill priority className="object-cover" />
+          <Image src="/images/moore-rental-home.webp" alt="Moore Oklahoma rental home — GRID Real Estate property management" fill priority className="object-cover" />
           <div className="absolute inset-0 bg-black/45" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
         </div>

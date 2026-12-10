@@ -75,7 +75,7 @@ export default async function ManagePage() {
     <div>
       <section className="relative border-b border-black/10">
         <div className="relative h-[420px] w-full">
-          <Image src="/images/balcony.jpg" alt="Norman rental property" fill priority className="object-cover" />
+          <Image src="/images/balcony.webp" alt="Norman rental property" fill priority className="object-cover" />
           <div className="absolute inset-0 bg-black/45" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/25 to-transparent" />
         </div>

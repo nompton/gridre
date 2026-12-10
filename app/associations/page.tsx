@@ -68,7 +68,7 @@ export default async function AssociationsPage() {
       {/* HERO */}
       <section className="relative border-b border-black/10">
         <div className="relative h-[420px] w-full">
-          <Image src="/images/chautauqua_sign.jpeg" alt="Chautauqua Historic District, Norman" fill priority className="object-cover object-center" />
+          <Image src="/images/chautauqua_sign.webp" alt="Chautauqua Historic District, Norman" fill priority className="object-cover object-center" />
           <div className="absolute inset-0 bg-black/50" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/25 to-transparent" />
         </div>

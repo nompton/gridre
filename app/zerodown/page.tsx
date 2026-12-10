@@ -15,7 +15,7 @@ const [index,setIndex] = useState(0)
 const photos = [
 // Example-home photos already in /public/images (the 808 Cockrel set was never
 // added to the repo, so every slide 404'd).
-"/images/listing-exterior.jpg",
+"/images/listing-exterior.webp",
 "/images/listing-living.jpg",
 "/images/listing-kitchen.jpg",
 "/images/listing-backpatio.jpg"
