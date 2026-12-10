@@ -7,11 +7,11 @@ import { getBrokerage } from "@/lib/brokerage";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/associations" },
-  title: "HOA & Association Management in Norman, OK",
-  description: "Professional HOA and condo association management in Norman, Oklahoma. Financial reporting, covenant enforcement, vendor coordination, and board support. Call (405) 310-1221.",
+  title: "HOA & Association Management in Norman & the OKC Metro",
+  description: "Professional HOA and condo association management in Norman and across the OKC metro. Financial reporting, covenant enforcement, vendor coordination, and board support. Call (405) 310-1221.",
   openGraph: {
-    title: "HOA & Association Management in Norman, OK | GRID Real Estate",
-    description: "Full-service HOA management for Norman, OK communities. Budget oversight, CC&R enforcement, owner communication, and board support from a local Norman company.",
+    title: "HOA & Association Management in Norman & the OKC Metro | GRID Real Estate",
+    description: "Full-service HOA management for Norman and OKC metro communities. Budget oversight, CC&R enforcement, owner communication, and board support from a local, Moore-based company.",
     url: "https://thegridre.com/associations",
   },
 };
@@ -31,60 +31,13 @@ const types = [
   { title: "Mixed-use and commercial associations", body: "Communities with both residential and commercial components. We understand the different stakeholder needs and manage accordingly." },
 ];
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "What does an HOA management company do?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "An HOA management company handles the day-to-day operations of a homeowners association. This includes collecting dues, managing the budget and reserves, coordinating vendor work, enforcing CC&Rs, supporting board meetings, and communicating with owners and residents.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Do you manage small HOAs in Norman, OK?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. We specifically focus on smaller communities that are often overlooked by large regional firms. Whether you have 10 units or 100, we bring the same professional management standard.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "How does GRID handle covenant enforcement?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "We enforce CC&Rs and community rules consistently, using proper notice procedures, documented processes, and fair communication. Enforcement is handled professionally to protect both the association and individual homeowners.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What is the difference between self-managed and professionally managed HOAs?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Self-managed HOAs rely on volunteer board members to handle finances, vendor coordination, rule enforcement, and owner communication — often leading to inconsistency and burnout. A professional management company like GRID takes on all operational responsibilities, so board members can focus on governance and community decisions.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Do you manage condo associations in Norman?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. We manage condo associations with shared building systems, parking, and amenities. Complex ownership structures are handled with clear documentation and transparent financial reporting.",
-      },
-    },
-  ],
-};
-
 const faqs = [
   {
     q: "What does an HOA management company do?",
     a: "An HOA management company handles the day-to-day operations of a homeowners association. This includes collecting dues, managing the budget and reserves, coordinating vendor work, enforcing CC&Rs, supporting board meetings, and communicating with owners and residents.",
   },
   {
-    q: "Do you manage small HOAs in Norman, OK?",
+    q: "Do you manage small HOAs in Norman and the OKC metro?",
     a: "Yes. We specifically focus on smaller communities that are often overlooked by large regional firms. Whether you have 10 units or 100, we bring the same professional management standard.",
   },
   {
@@ -96,10 +49,17 @@ const faqs = [
     a: "Self-managed HOAs rely on volunteer board members to handle finances, vendor coordination, rule enforcement, and owner communication — often leading to inconsistency and burnout. A professional management company like GRID takes on all operational responsibilities, so board members can focus on governance and community decisions.",
   },
   {
-    q: "Do you manage condo associations in Norman?",
+    q: "Do you manage condo associations?",
     a: "Yes. We manage condo associations with shared building systems, parking, and amenities. Complex ownership structures are handled with clear documentation and transparent financial reporting.",
   },
 ];
+
+// One source: the FAQ schema is built from the visible FAQ.
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
 
 export default async function AssociationsPage() {
   const b = await getBrokerage();
@@ -120,7 +80,7 @@ export default async function AssociationsPage() {
                 associations managed the right way
               </h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
-                <GridWord /> manages HOAs, condo associations, and mixed-use communities in Norman with financial discipline, clear communication, and real accountability to boards and owners.
+                <GridWord /> manages HOAs, condo associations, and mixed-use communities in Norman and across the OKC metro with financial discipline, clear communication, and real accountability to boards and owners.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <a href="#proposal" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">talk to us about your association</a>
@@ -153,7 +113,7 @@ export default async function AssociationsPage() {
 
           <div className="grid gap-4">
             <Card title="local and responsive">
-              We're in Norman. When something needs attention, we're available, not routing you through a call center or a regional office three states away.
+              Our office is in Moore, minutes from Norman and OKC. When something needs attention, we're available, not routing you through a call center or a regional office three states away.
             </Card>
             <Card title="financially disciplined">
               Budget management, reserve planning, and monthly reporting done with the rigor that comes from real compliance and brokerage experience. Boards can trust what they're seeing.
