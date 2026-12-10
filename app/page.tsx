@@ -26,7 +26,7 @@ const localBusinessSchema = (b: Brokerage) => ({
   "@id": "https://thegridre.com/#business",
   name: "GRID Real Estate",
   legalName: b.name,
-  description: "Premier property management, HOA and association management, and investor real estate services across the Oklahoma City and Tulsa Metro areas.",
+  description: "Property management, HOA and association management, and investor real estate services across the Oklahoma City and Tulsa Metro areas.",
   url: "https://thegridre.com",
   logo: "https://thegridre.com/brand/grid_logo.png",
   image: "https://thegridre.com/brand/grid_logo.png",
@@ -41,10 +41,11 @@ const localBusinessSchema = (b: Brokerage) => ({
     postalCode: b.zip,
     addressCountry: "US",
   },
+  // The Moore office (1263 S Eastern Ave), per the U.S. Census geocoder.
   geo: {
     "@type": "GeoCoordinates",
-    latitude: 35.3395,
-    longitude: -97.4867,
+    latitude: 35.3282,
+    longitude: -97.4769,
   },
   areaServed: [
     { "@type": "City", name: "Norman", containedIn: "Oklahoma" },
