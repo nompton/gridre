@@ -4,6 +4,7 @@ import BuySellAsks from "@/components/BuySellAsks";
 import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
+import MarketSnapshot from "@/components/MarketSnapshot";
 
 export const metadata = {
   title: "Yukon Property Management",
@@ -114,6 +115,14 @@ export default function YukonPage() {
           </div>
         </div>
       </section>
+
+      <Section title="Yukon market snapshot" kicker="Live market data">
+        <MarketSnapshot
+          city="Yukon"
+          title="Yukon home market — recorded sales"
+          blurb="Real recorded sales across Yukon, straight from the Atlas market-data feed. Useful context whether you're buying a rental or weighing what yours could do."
+        />
+      </Section>
 
       <BuySellAsks city="Yukon" />
 

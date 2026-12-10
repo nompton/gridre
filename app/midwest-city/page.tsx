@@ -4,6 +4,7 @@ import BuySellAsks from "@/components/BuySellAsks";
 import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
+import MarketSnapshot from "@/components/MarketSnapshot";
 
 export const metadata = {
   title: "Midwest City Property Management",
@@ -114,6 +115,14 @@ export default function MidwestCityPage() {
           </div>
         </div>
       </section>
+
+      <Section title="Midwest City market snapshot" kicker="Live market data">
+        <MarketSnapshot
+          city="Midwest City"
+          title="Midwest City home market — recorded sales"
+          blurb="Real recorded sales across Midwest City, straight from the Atlas market-data feed. Useful context whether you're buying a rental or weighing what yours could do."
+        />
+      </Section>
 
       <BuySellAsks city="Midwest City" />
 
