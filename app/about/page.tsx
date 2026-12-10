@@ -75,20 +75,24 @@ export default function AboutPage() {
       <section className="border-y border-black/10 bg-black/[0.02] py-14">
         <div className="mx-auto max-w-6xl px-4">
           <div className="mb-8">
-            <div className="text-sm font-medium text-black/60">Experience</div>
-            <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">Our Expertise</h2>
+            <div className="text-sm font-medium text-black/60">Work with GRID</div>
+            <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">How we can help.</h2>
           </div>
           <div className="grid gap-10 md:grid-cols-2 md:items-start">
-            <div className="max-w-prose space-y-5 text-sm leading-7 text-black/75">
-              <p>
-                <GridWord /> is a licensed Oklahoma brokerage built on years of hands-on experience leasing, operating, and managing rental property. That operational depth shapes how we work — disciplined books, proactive maintenance, and clear reporting on every property we manage.
-              </p>
-              <p>
-                We understand what it takes to keep a property rented, maintained, and profitable over time, and we bring that same discipline to every owner and association we serve.
-              </p>
-              <p>
-                We're also deeply invested in Norman's growth and long-term planning, because we're not just working in this market, we're building for its future.
-              </p>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {[
+                { href: "/manage#analysis", title: "Rental owners", body: "Free rental analysis and a management proposal." },
+                { href: "/home-value", title: "Selling", body: "Instant home value, then a plan to list." },
+                { href: "/buy-sell#buy", title: "Buying", body: "New listings as they hit the market, and tours." },
+                { href: "/associations#proposal", title: "HOA boards", body: "Association management proposals." },
+                { href: "/invest#talk", title: "Investors", body: "Acquisitions, numbers, and management in one place." },
+                { href: "https://rentokc.com", title: "Renters", body: "Homes for rent across the OKC metro." },
+              ].map((r) => (
+                <a key={r.href} href={r.href} className="rounded-2xl border border-black/10 bg-white p-5 text-sm hover:border-black/30 transition">
+                  <div className="font-semibold">{r.title}</div>
+                  <div className="mt-1 text-black/60">{r.body}</div>
+                </a>
+              ))}
             </div>
             <div className="space-y-4">
               <div className="rounded-2xl border border-black/10 p-6">
