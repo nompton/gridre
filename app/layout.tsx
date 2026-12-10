@@ -40,6 +40,14 @@ export const metadata = {
   },
 };
 
+// Right after a deploy, a page can briefly reference a script file the new build
+// no longer has; Next then shows "Application error" until a manual reload.
+// Reload once (at most every 30s) when a /_next/ script fails to load.
+const CHUNK_RECOVERY =
+  "(function(){function r(){try{var k='grid_chunk_reload',t=+sessionStorage.getItem(k)||0;if(Date.now()-t<30000)return;sessionStorage.setItem(k,String(Date.now()));}catch(e){}location.reload();}" +
+  "window.addEventListener('error',function(e){var t=e&&e.target;if(t&&t.tagName==='SCRIPT'&&/\\/_next\\//.test(t.src||''))r();else if(e&&e.message&&/ChunkLoadError|Loading chunk/.test(e.message))r();},true);" +
+  "window.addEventListener('unhandledrejection',function(e){var m=String(e&&e.reason&&(e.reason.name+' '+e.reason.message)||'');if(/ChunkLoadError|Loading chunk/.test(m))r();});})();";
+
 export default async function RootLayout({
   children,
 }: {
@@ -49,6 +57,9 @@ export default async function RootLayout({
   const b = await getBrokerage();
   return (
     <html lang="en" className={montserrat.variable}>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: CHUNK_RECOVERY }} />
+      </head>
       <body
         className="min-h-screen bg-white text-black font-sans antialiased"
       >
