@@ -58,7 +58,7 @@ export default function AboutPage() {
 
           <div className="space-y-4">
             <div className="relative h-[280px] overflow-hidden rounded-2xl border border-black/10">
-              <Image src="/images/corner_table_windows.jpeg" alt="Norman property" fill className="object-cover" />
+              <Image src="/images/corner_table_windows.webp" alt="Norman property" fill className="object-cover" />
             </div>
             <div className="rounded-2xl border border-black/10 bg-white p-6">
               <p className="text-sm leading-7 text-black/75">

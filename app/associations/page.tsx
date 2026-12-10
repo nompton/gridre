@@ -107,7 +107,7 @@ export default async function AssociationsPage() {
 
             {/* Community photo */}
             <div className="relative h-[260px] overflow-hidden rounded-2xl border border-black/10">
-              <Image src="/images/rooftop_community_view.jpeg" alt="Norman community" fill className="object-cover" />
+              <Image src="/images/rooftop_community_view.webp" alt="Norman community" fill className="object-cover" />
             </div>
           </div>
 

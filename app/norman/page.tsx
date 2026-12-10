@@ -134,7 +134,7 @@ export default function NormanPage() {
               </div>
             </div>
             <div className="relative h-[340px] overflow-hidden rounded-3xl border border-black/10">
-              <Image src="/images/loft.jpg" alt="Norman Oklahoma condo interior" fill className="object-cover" />
+              <Image src="/images/loft.webp" alt="Norman Oklahoma condo interior" fill className="object-cover" />
             </div>
           </div>
         </div>

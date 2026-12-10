@@ -247,7 +247,7 @@ export default async function HomePage() {
               </div>
             </div>
             <div className="relative h-[360px] overflow-hidden rounded-3xl border border-black/10">
-              <Image src="/images/front_porch_entry.jpeg" alt="Norman property" fill className="object-cover" />
+              <Image src="/images/front_porch_entry.webp" alt="Norman property" fill className="object-cover" />
             </div>
           </div>
         </div>

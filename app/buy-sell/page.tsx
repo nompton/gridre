@@ -66,7 +66,7 @@ export default function BuySellPage() {
             </div>
           </div>
           <div className="relative h-[420px] overflow-hidden rounded-2xl border border-black/10">
-            <Image src="/images/pool_home_exterior.jpeg" alt="Norman property" fill className="object-cover" />
+            <Image src="/images/pool_home_exterior.webp" alt="Norman property" fill className="object-cover" />
           </div>
         </div>
       </Section>
@@ -96,22 +96,22 @@ export default function BuySellPage() {
             </div>
             <div className="grid gap-3">
               <div className="relative h-[104px] overflow-hidden rounded-2xl border border-black/10">
-                <Image src="/images/listing-kitchen.jpg" alt="Professional kitchen photography" fill className="object-cover" />
+                <Image src="/images/listing-kitchen.webp" alt="Professional kitchen photography" fill className="object-cover" />
               </div>
               <div className="relative h-[104px] overflow-hidden rounded-2xl border border-black/10">
-                <Image src="/images/listing-living.jpg" alt="Professional living room photography" fill className="object-cover" />
+                <Image src="/images/listing-living.webp" alt="Professional living room photography" fill className="object-cover" />
               </div>
             </div>
           </div>
           <div className="mb-8 grid gap-3 md:grid-cols-4">
             <div className="relative h-[180px] overflow-hidden rounded-2xl border border-black/10">
-              <Image src="/images/listing-bedroom.jpg" alt="Professional bedroom photography" fill className="object-cover" />
+              <Image src="/images/listing-bedroom.webp" alt="Professional bedroom photography" fill className="object-cover" />
             </div>
             <div className="relative h-[180px] overflow-hidden rounded-2xl border border-black/10">
-              <Image src="/images/listing-bath.jpg" alt="Professional bathroom photography" fill className="object-cover" />
+              <Image src="/images/listing-bath.webp" alt="Professional bathroom photography" fill className="object-cover" />
             </div>
             <div className="relative h-[180px] overflow-hidden rounded-2xl border border-black/10 md:col-span-2">
-              <Image src="/images/listing-backpatio.jpg" alt="Professional back patio photography" fill className="object-cover" />
+              <Image src="/images/listing-backpatio.webp" alt="Professional back patio photography" fill className="object-cover" />
               <div className="absolute bottom-3 left-3 rounded-lg bg-black/70 px-3 py-1.5 text-xs font-medium text-white backdrop-blur-sm">Full property coverage</div>
             </div>
           </div>

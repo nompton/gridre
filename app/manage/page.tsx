@@ -124,23 +124,23 @@ export default async function ManagePage() {
           </div>
           <div className="mb-8 grid gap-3 md:grid-cols-3">
             <div className="relative h-[220px] overflow-hidden rounded-2xl border border-black/10 md:col-span-2">
-              <Image src="/images/mosier_exterior.jpg" alt="Professional exterior photography" fill className="object-cover" />
+              <Image src="/images/mosier_exterior.webp" alt="Professional exterior photography" fill className="object-cover" />
               <div className="absolute bottom-3 left-3 rounded-lg bg-black/70 px-3 py-1.5 text-xs font-medium text-white backdrop-blur-sm">Professional photography</div>
             </div>
             <div className="relative h-[220px] overflow-hidden rounded-2xl border border-black/10">
-              <Image src="/images/mosier_aerial.jpg" alt="Drone aerial photography" fill className="object-cover" />
+              <Image src="/images/mosier_aerial.webp" alt="Drone aerial photography" fill className="object-cover" />
               <div className="absolute bottom-3 left-3 rounded-lg bg-black/70 px-3 py-1.5 text-xs font-medium text-white backdrop-blur-sm">Drone coverage</div>
             </div>
           </div>
           <div className="grid gap-3 md:grid-cols-3">
             <div className="relative h-[200px] overflow-hidden rounded-2xl border border-black/10">
-              <Image src="/images/mosier_kitchen.jpg" alt="Interior photography" fill className="object-cover" />
+              <Image src="/images/mosier_kitchen.webp" alt="Interior photography" fill className="object-cover" />
             </div>
             <div className="relative h-[200px] overflow-hidden rounded-2xl border border-black/10">
-              <Image src="/images/mosier_living.jpg" alt="Living area photography" fill className="object-cover" />
+              <Image src="/images/mosier_living.webp" alt="Living area photography" fill className="object-cover" />
             </div>
             <div className="relative h-[200px] overflow-hidden rounded-2xl border border-black/10">
-              <Image src="/images/mosier_bedroom.jpg" alt="Bedroom photography" fill className="object-cover" />
+              <Image src="/images/mosier_bedroom.webp" alt="Bedroom photography" fill className="object-cover" />
             </div>
           </div>
           <div className="mt-10 rounded-2xl border border-black/10 bg-white p-8">
@@ -219,7 +219,7 @@ export default async function ManagePage() {
             </div>
             <div className="space-y-4">
               <div className="relative h-[280px] overflow-hidden rounded-2xl border border-black/10">
-                <Image src="/images/unit_loft_interior.jpeg" alt="Rental unit interior" fill className="object-cover" />
+                <Image src="/images/unit_loft_interior.webp" alt="Rental unit interior" fill className="object-cover" />
               </div>
               <div className="rounded-2xl border border-black/10 bg-white p-6">
                 <div className="text-sm font-semibold tracking-tight">The <GridWord /> standard</div>

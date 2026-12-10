@@ -101,7 +101,7 @@ export default async function InvestPage() {
 
             {/* Interior photo */}
             <div className="relative h-[260px] overflow-hidden rounded-2xl border border-black/10">
-              <Image src="/images/unit_loft_interior.jpeg" alt="Investment property interior" fill className="object-cover" />
+              <Image src="/images/unit_loft_interior.webp" alt="Investment property interior" fill className="object-cover" />
             </div>
           </div>
 
@@ -166,10 +166,10 @@ export default async function InvestPage() {
 
           <div className="grid gap-4">
             <div className="relative h-[200px] overflow-hidden rounded-2xl border border-black/10">
-              <Image src="/images/logan_street_view.jpeg" alt="OKC Metro street view" fill className="object-cover" />
+              <Image src="/images/logan_street_view.webp" alt="OKC Metro street view" fill className="object-cover" />
             </div>
             <div className="relative h-[200px] overflow-hidden rounded-2xl border border-black/10">
-              <Image src="/images/logan_building_sky.jpeg" alt="OKC Metro building" fill className="object-cover" />
+              <Image src="/images/logan_building_sky.webp" alt="OKC Metro building" fill className="object-cover" />
             </div>
           </div>
         </div>
