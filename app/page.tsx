@@ -117,6 +117,7 @@ export default async function HomePage() {
                 <a href="/manage" className="underline underline-offset-4 hover:text-white/80">property management</a>
                 <a href="/associations" className="underline underline-offset-4 hover:text-white/80">associations</a>
                 <a href="/invest" className="underline underline-offset-4 hover:text-white/80">investors</a>
+                <a href="https://rentokc.com" className="underline underline-offset-4 hover:text-white/80">homes for rent</a>
               </div>
             </div>
           </div>
