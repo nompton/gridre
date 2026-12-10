@@ -149,7 +149,7 @@ export default function BuySellPage() {
             <div className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">Let's talk about your next transaction.</div>
             <div className="mt-3 max-w-xl text-sm leading-7 text-white/80">Buying, selling, or both. We'll keep it clear, strategic, and moving forward.</div>
             <div className="mt-7 flex flex-wrap gap-3">
-              <a href="/contact" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get in touch</a>
+              <a href="#buy-sell" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get started</a>
               <a href="/invest" className="rounded-full border border-white/35 px-5 py-3 text-sm font-medium text-white hover:border-white/60">investor services</a>
             </div>
           </div>

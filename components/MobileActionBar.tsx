@@ -10,12 +10,21 @@ const HIDE = [/^\/agent/, /^\/open-house/, /^\/tools/];
 export default function MobileActionBar({ phone, phoneDigits }: { phone: string; phoneDigits: string }) {
   const path = usePathname() || "/";
   if (HIDE.some((r) => r.test(path))) return null;
-  const mgmt = /^\/(manage|associations|platform)/.test(path);
-  const primary = mgmt
-    ? { href: "/contact", label: "Get a proposal" }
-    : path.startsWith("/home-value")
-      ? { href: "#buy", label: "Get listings" }
-      : { href: "/home-value", label: "Home value" };
+  // The main button opens the page's own form: rental owners get the rental
+  // analysis (on /manage and every city management page), boards the proposal
+  // form, investors theirs; everyone else the home value check.
+  const CITY = /^\/(norman|moore|oklahoma-city|edmond|yukon|mustang|midwest-city|noble|tulsa|tulsa-metro|broken-arrow|bixby|jenks|owasso|sand-springs)\/?$/;
+  const primary = /^\/manage\/?$/.test(path) || CITY.test(path)
+    ? { href: "#analysis", label: "Rental analysis" }
+    : /^\/associations\/?$/.test(path)
+      ? { href: "#proposal", label: "Get a proposal" }
+      : /^\/invest\/?$/.test(path)
+        ? { href: "#talk", label: "Talk investing" }
+        : /^\/platform/.test(path)
+          ? { href: "/manage#analysis", label: "Get a proposal" }
+          : path.startsWith("/home-value")
+            ? { href: "#buy", label: "Get listings" }
+            : { href: "/home-value", label: "Home value" };
   const btn = "flex flex-1 items-center justify-center rounded-xl px-2 py-3 text-sm font-semibold";
   return (
     <>
