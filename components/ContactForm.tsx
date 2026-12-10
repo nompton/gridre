@@ -87,6 +87,7 @@ export default function ContactForm() {
         <input
           id="cf-name"
           name="name"
+          autoComplete="name"
           required
           placeholder="Your name"
           className="rounded-xl border border-black/15 px-4 py-3 text-sm outline-none focus:border-black/30"
@@ -100,6 +101,7 @@ export default function ContactForm() {
           id="cf-email"
           name="email"
           type="email"
+          autoComplete="email"
           required
           placeholder="you@example.com"
           className="rounded-xl border border-black/15 px-4 py-3 text-sm outline-none focus:border-black/30"
@@ -112,6 +114,8 @@ export default function ContactForm() {
         <input
           id="cf-phone"
           name="phone"
+          type="tel"
+          autoComplete="tel"
           placeholder="405-555-1234"
           className="rounded-xl border border-black/15 px-4 py-3 text-sm outline-none focus:border-black/30"
         />
