@@ -472,11 +472,11 @@ export default function RehabEngine() {
   return (
     <div className="max-w-xl mx-auto p-6 space-y-6">
       {/* Header */}
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-4">
-          <img src="/brand/grid_logo.png" alt="GRID" className="h-10 w-auto" />
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex min-w-0 items-center gap-3 sm:gap-4">
+          <img src="/brand/grid_logo.png" alt="GRID" className="h-8 w-auto sm:h-10" />
           <div>
-            <div className="text-2xl font-bold">Rehab / Offer Underwriting</div>
+            <div className="text-xl font-bold sm:text-2xl">Rehab / Offer Underwriting</div>
             <div className="text-sm text-gray-500">Quick offer math + Flip vs Rental</div>
           </div>
         </div>
