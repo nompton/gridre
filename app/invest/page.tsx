@@ -25,6 +25,36 @@ const investorServices = [
   { title: "Disposition & Selling", body: "When it's time to sell, we bring the full GRID marketing stack. Professional photography, Matterport, and investor-to-investor positioning." },
 ];
 
+// Answers stick to what the page already says GRID does.
+const faqs = [
+  {
+    q: "Do you work with out-of-state investors?",
+    a: "Yes. GRID can tour and evaluate properties for you, run the numbers, handle the purchase, and then manage the property once you own it, with documents signed online and monthly statements in your owner portal.",
+  },
+  {
+    q: "What goes into the numbers on a rental property?",
+    a: "Purchase price against recent recorded sales nearby, expected rent, property taxes, insurance and any HOA dues, reserves for maintenance and vacancy, and the cost of management. The goal is a clear cash-flow picture before you make an offer.",
+  },
+  {
+    q: "Can GRID manage the property after I buy it?",
+    a: "Yes. Acquisitions hand straight into GRID's property management: tenant placement, rent collection, maintenance coordination, and monthly owner reporting.",
+  },
+  {
+    q: "Where in Oklahoma do you work with investors?",
+    a: "Across the Oklahoma City metro (including Norman, Moore, Edmond, Yukon, Mustang, Noble and Midwest City) and the Tulsa metro.",
+  },
+  {
+    q: "Can you help me sell a rental property?",
+    a: "Yes. GRID lists investment properties with professional photography and a Matterport 3D tour, and positions them for both investor and owner-occupant buyers.",
+  },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+
 export default async function InvestPage() {
   const b = await getBrokerage();
   return (
@@ -171,6 +201,27 @@ export default async function InvestPage() {
             </a>
           </div>
         </div>
+      </section>
+
+      <section className="border-y border-black/10 py-14">
+        <div className="mx-auto max-w-6xl px-4">
+          <div className="mb-8">
+            <div className="text-sm font-medium text-black/60">Common questions</div>
+            <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">Investor FAQ</h2>
+          </div>
+          <div className="divide-y divide-black/10">
+            {faqs.map((item) => (
+              <details key={item.q} className="group py-5">
+                <summary className="flex cursor-pointer items-center justify-between gap-4 text-sm font-semibold tracking-tight marker:content-none">
+                  {item.q}
+                  <span className="shrink-0 text-black/40 transition-transform group-open:rotate-45">+</span>
+                </summary>
+                <p className="mt-4 text-sm leading-7 text-black/70">{item.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       </section>
 
       <section id="talk" className="scroll-mt-24 py-16">
