@@ -417,11 +417,11 @@ export default function CostNetEngine() {
         <button onClick={() => setSide("seller")} className={`px-4 py-2 rounded-xl text-sm ${side === "seller" ? "bg-black text-white" : "border"}`}>Seller</button>
       </div>
 
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-4">
-          <img src="/brand/grid_logo.png" alt="GRID" className="h-10 w-auto" />
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex min-w-0 items-center gap-3 sm:gap-4">
+          <img src="/brand/grid_logo.png" alt="GRID" className="h-8 w-auto sm:h-10" />
           <div>
-            <div className="text-2xl font-bold">Cost / Net Sheet</div>
+            <div className="text-xl font-bold sm:text-2xl">Cost / Net Sheet</div>
             <div className="text-sm text-gray-500">{side === "buyer" ? "Buyer side" : "Seller side"}</div>
           </div>
         </div>
