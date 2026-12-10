@@ -114,12 +114,13 @@ export default async function HomePage() {
             </p>
             <div className="mt-7">
               <HeroValueBar />
-              <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-white">
-                <a href="#buy" className="underline underline-offset-4 hover:text-white/80">buying? get new listings →</a>
-                <a href="#analysis" className="underline underline-offset-4 hover:text-white/80">own a rental? free rental analysis →</a>
-                <a href="/associations" className="underline underline-offset-4 hover:text-white/80">associations</a>
-                <a href="/invest" className="underline underline-offset-4 hover:text-white/80">investors</a>
-                <a href="https://rentokc.com" className="underline underline-offset-4 hover:text-white/80">homes for rent</a>
+              {/* py-2 on each link: phone-sized tap targets (~36px) without changing the look */}
+              <div className="mt-1 flex flex-wrap gap-x-5 text-sm font-medium text-white">
+                <a href="#buy" className="py-2 underline underline-offset-4 hover:text-white/80">buying? get new listings →</a>
+                <a href="#analysis" className="py-2 underline underline-offset-4 hover:text-white/80">own a rental? free rental analysis →</a>
+                <a href="/associations" className="py-2 underline underline-offset-4 hover:text-white/80">associations</a>
+                <a href="/invest" className="py-2 underline underline-offset-4 hover:text-white/80">investors</a>
+                <a href="https://rentokc.com" className="py-2 underline underline-offset-4 hover:text-white/80">homes for rent</a>
               </div>
             </div>
           </div>
