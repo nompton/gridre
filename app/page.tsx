@@ -175,7 +175,7 @@ export default async function HomePage() {
             <a href="/manage" className="group rounded-2xl border border-black/10 bg-white p-6 shadow-sm hover:border-black/25 transition-colors">
               <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">02 — Manage</div>
               <div className="text-sm font-semibold tracking-tight">Property Management</div>
-              <p className="mt-2 text-sm leading-6 text-black/70">Premier marketing, tenant placement, rent collection, maintenance, and clean monthly reporting. Acquisitions handed directly into management.</p>
+              <p className="mt-2 text-sm leading-6 text-black/70">Professional marketing, tenant placement, rent collection, maintenance, and clean monthly reporting. Acquisitions handed directly into management.</p>
               <div className="mt-4 text-sm font-medium text-black group-hover:underline underline-offset-4">learn more →</div>
             </a>
             <a href="/buy-sell" className="group rounded-2xl border border-black/10 bg-white p-6 shadow-sm hover:border-black/25 transition-colors">

@@ -72,7 +72,7 @@ export default function TulsaPage() {
           <div className="mx-auto w-full max-w-6xl px-4">
             <div className="max-w-2xl text-white">
               <div className="text-sm font-medium text-white/80">Property Management — Tulsa, OK</div>
-              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Tulsa property management with premier marketing.</h1>
+              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Tulsa property management with professional marketing.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
                 Tulsa's rental market spans everything from historic midtown bungalows to newer southside neighborhoods — each with its own demand and tenant profile. <GridWord /> manages Tulsa rentals with professional photography, Matterport 3D, drone coverage, and targeted social media campaigns on every listing.
               </p>
@@ -89,9 +89,9 @@ export default function TulsaPage() {
       <Section title="Why Tulsa owners choose GRID" kicker="The difference">
         <div className="grid gap-4 md:grid-cols-2">
           <Card title="Tulsa has a deep rental pool">
-            Strong employment, a major university presence, and steady in-migration make Tulsa one of Oklahoma's most active rental markets. <GridWord /> knows how to reach the right tenants in each submarket.
+            Strong employment, a major university presence, and steady in-migration make Tulsa one of Oklahoma's most active rental markets. <GridWord /> knows how to market rentals in each submarket.
           </Card>
-          <Card title="premier marketing on every vacancy">
+          <Card title="professional marketing on every vacancy">
             Professional photography, Matterport 3D tours, drone coverage, Instagram and Facebook campaigns, and syndication to 100+ rental platforms. Every vacancy, no exceptions.
           </Card>
           <Card title="tenant screening that protects your investment">
@@ -110,7 +110,7 @@ export default function TulsaPage() {
               <div className="text-sm font-medium text-black/60">Tulsa rental market</div>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">A city with real rental demand across every neighborhood.</h2>
               <p className="mt-4 text-sm leading-7 text-black/75">
-                Tulsa's neighborhoods each have their own character and tenant demand — midtown, the Pearl District, Brookside, east Tulsa, and beyond. Properties managed well and marketed well hold their value and attract long-term tenants regardless of which part of the city you're in.
+                Tulsa's neighborhoods each have their own character and tenant demand — midtown, the Pearl District, Brookside, east Tulsa, and beyond. Properties managed well and marketed well hold their value and turn over less, regardless of which part of the city you're in.
               </p>
               <p className="mt-4 text-sm leading-7 text-black/75">
                 <GridWord /> manages Tulsa properties with the discipline serious investors expect. Proactive maintenance, clear communication, and professional marketing that fills vacancies fast.

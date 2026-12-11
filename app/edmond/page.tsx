@@ -53,9 +53,9 @@ export default function EdmondPage() {
           <div className="mx-auto w-full max-w-6xl px-4">
             <div className="max-w-2xl text-white">
               <div className="text-sm font-medium text-white/80">Property Management — Edmond, OK</div>
-              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Edmond property management with premier marketing.</h1>
+              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Edmond property management with professional marketing.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
-                Edmond is one of the strongest rental markets in the OKC Metro — high demand, quality tenants, and properties that deserve to be presented well. <GridWord /> manages Edmond rentals with professional photography, Matterport 3D, drone coverage, and targeted social media campaigns on every listing.
+                Edmond is one of the strongest rental markets in the OKC Metro — high demand and properties that deserve to be presented well. <GridWord /> manages Edmond rentals with professional photography, Matterport 3D, drone coverage, and targeted social media campaigns on every listing.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#analysis" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
@@ -70,9 +70,9 @@ export default function EdmondPage() {
       <Section title="Why Edmond owners choose GRID" kicker="The difference">
         <div className="grid gap-4 md:grid-cols-2">
           <Card title="Edmond demands quality">
-            Tenants in Edmond expect well-maintained properties and professional communication. <GridWord /> delivers that standard — and markets your property at a level that attracts it.
+            Edmond rentals lease best when they're well maintained and backed by clear, professional communication. <GridWord /> delivers that standard and markets your property to match.
           </Card>
-          <Card title="premier marketing on every vacancy">
+          <Card title="professional marketing on every vacancy">
             Professional photography, Matterport 3D tours, drone coverage, Instagram and Facebook campaigns, and syndication to 100+ rental platforms. Every vacancy, no exceptions.
           </Card>
           <Card title="tenant screening that protects your investment">
@@ -99,7 +99,7 @@ export default function EdmondPage() {
               <div className="text-sm font-medium text-black/60">Edmond rental market</div>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">One of the OKC Metro's strongest markets.</h2>
               <p className="mt-4 text-sm leading-7 text-black/75">
-                Edmond benefits from strong employment and consistent demand for quality rental housing. Properties managed well — and marketed well — hold their value and attract long-term tenants.
+                Edmond benefits from strong employment and consistent demand for quality rental housing. Properties managed well — and marketed well — hold their value and turn over less.
               </p>
               <p className="mt-4 text-sm leading-7 text-black/75">
                 <GridWord /> manages Edmond properties with the discipline serious investors expect. Proactive maintenance, clear communication, and professional marketing that fills vacancies fast.

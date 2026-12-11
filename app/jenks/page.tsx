@@ -5,6 +5,7 @@ import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 import MarketSnapshot from "@/components/MarketSnapshot";
+import CityFaq from "@/components/CityFaq";
 
 export const metadata = {
   title: "Jenks Property Management",
@@ -42,7 +43,7 @@ const faqSchema = {
     { "@type": "Question", name: "What types of properties do you manage in Jenks?", acceptedAnswer: { "@type": "Answer", text: "We manage single-family homes, small multifamily properties, and growing investor portfolios throughout Jenks and the surrounding Tulsa metro." } },
     { "@type": "Question", name: "How do you market vacancies in Jenks?", acceptedAnswer: { "@type": "Answer", text: "Every Jenks vacancy gets professional photography, a Matterport 3D virtual tour, drone coverage, targeted Instagram and Facebook campaigns, and syndication across 100+ rental platforms." } },
     { "@type": "Question", name: "Do you manage Jenks properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with out-of-state owners who invest in the Jenks and Tulsa metro market. We provide local oversight, monthly reporting, and handle everything on the ground." } },
-    { "@type": "Question", name: "Why is Jenks a good market for rental investors?", acceptedAnswer: { "@type": "Answer", text: "Jenks is a Tulsa-metro community known for its walkable main street and river access. That steady demand draws long-term renters and creates stable tenancies with lower turnover." } },
+    { "@type": "Question", name: "Why is Jenks a good market for rental investors?", acceptedAnswer: { "@type": "Answer", text: "Jenks is a Tulsa-metro community known for its walkable main street and river access. Those keep rental demand steady." } },
   ],
 };
 
@@ -71,9 +72,9 @@ export default function JenksPage() {
           <div className="mx-auto w-full max-w-6xl px-4">
             <div className="max-w-2xl text-white">
               <div className="text-sm font-medium text-white/80">Property Management — Jenks, OK</div>
-              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Jenks property management with premier marketing.</h1>
+              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Jenks property management with professional marketing.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
-                Jenks has river access, a walkable main street, and steady demand from renters who want well-kept homes. <GridWord /> manages Jenks rentals with professional photography, Matterport 3D, drone coverage, and targeted campaigns on every listing.
+                Jenks has river access, a walkable main street, and steady rental demand. <GridWord /> manages Jenks rentals with professional photography, Matterport 3D, drone coverage, and targeted campaigns on every listing.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#analysis" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
@@ -90,7 +91,7 @@ export default function JenksPage() {
           <Card title="Presentation matters in Jenks">
             Jenks rentals compete on how they show — well-kept homes near the river and a walkable main street. <GridWord /> presents properties at a level that stands out.
           </Card>
-          <Card title="premier marketing on every vacancy">
+          <Card title="professional marketing on every vacancy">
             Professional photography, Matterport 3D tours, drone coverage, Instagram and Facebook campaigns, and syndication to 100+ rental platforms. Every vacancy, no exceptions.
           </Card>
           <Card title="tenant screening that protects your investment">
@@ -109,10 +110,10 @@ export default function JenksPage() {
               <div className="text-sm font-medium text-black/60">Jenks rental market</div>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">A community people choose on purpose.</h2>
               <p className="mt-4 text-sm leading-7 text-black/75">
-                Jenks offers what renters search for — a real main street, river access, and established neighborhoods. That steady demand creates stable, long-term tenancies and lower turnover for property owners.
+                Jenks has a real main street, river access, and established neighborhoods, which keep rental demand steady for property owners.
               </p>
               <p className="mt-4 text-sm leading-7 text-black/75">
-                <GridWord /> manages Jenks properties with the discipline serious investors expect. Proactive maintenance, clear communication, and marketing that finds the right tenant quickly.
+                <GridWord /> manages Jenks properties with the discipline serious investors expect. Proactive maintenance, clear communication, and marketing that fills vacancies quickly.
               </p>
               <div className="mt-6">
                 <a href="/manage" className="rounded-full border border-black/15 px-4 py-2 text-sm hover:border-black/30">see full management services</a>
@@ -137,6 +138,9 @@ export default function JenksPage() {
           blurb="Real recorded sales across Jenks, straight from the Atlas market-data feed. Useful context whether you're buying a rental or weighing what yours could do."
         />
       </Section>
+
+      <CityFaq title="Jenks property management FAQ" schema={faqSchema} />
+
 
       <BuySellAsks city="Jenks" />
 

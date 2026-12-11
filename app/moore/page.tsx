@@ -5,6 +5,7 @@ import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 import MarketSnapshot from "@/components/MarketSnapshot";
+import CityFaq from "@/components/CityFaq";
 
 export const metadata = {
   title: "Moore Property Management",
@@ -137,6 +138,9 @@ export default function MoorePage() {
           </div>
         </div>
       </section>
+
+      <CityFaq title="Moore property management FAQ" schema={faqSchema} />
+
 
       <BuySellAsks city="Moore" />
 

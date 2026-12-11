@@ -5,6 +5,7 @@ import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 import MarketSnapshot from "@/components/MarketSnapshot";
+import CityFaq from "@/components/CityFaq";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/tulsa-metro" },
@@ -38,7 +39,7 @@ const faqSchema = {
     { "@type": "Question", name: "How much does property management cost in the Tulsa Metro?", acceptedAnswer: { "@type": "Answer", text: "GRID Real Estate offers straightforward property management pricing with no hidden fees or surprise maintenance markups. Contact us for a custom proposal based on your Tulsa Metro property or portfolio." } },
     { "@type": "Question", name: "What types of properties do you manage in the Tulsa Metro?", acceptedAnswer: { "@type": "Answer", text: "We manage single-family rentals, small multifamily properties, and growing investor portfolios across the Tulsa Metro — from urban core properties in Tulsa to homes in the surrounding suburbs. Whether you own one property or a portfolio, it gets the same disciplined management." } },
     { "@type": "Question", name: "How do you market vacancies in the Tulsa Metro?", acceptedAnswer: { "@type": "Answer", text: "Every Tulsa Metro vacancy gets professional photography, a Matterport 3D virtual tour, drone coverage, targeted social media campaigns, and syndication across 100+ rental platforms including Zillow, Apartments.com, and Zumper." } },
-    { "@type": "Question", name: "Do you manage Tulsa Metro properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with many out-of-state owners who invest in the Tulsa Metro market. We provide local oversight, monthly reporting, and handle everything on the ground so you don't need to be here." } },
+    { "@type": "Question", name: "Do you manage Tulsa Metro properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with out-of-state owners who invest in the Tulsa Metro market. We provide local oversight, monthly reporting, and handle everything on the ground so you don't need to be here." } },
     { "@type": "Question", name: "Which Tulsa Metro communities do you cover?", acceptedAnswer: { "@type": "Answer", text: "We manage rental properties across the greater Tulsa metropolitan area including Tulsa, Bixby, Broken Arrow, Jenks, Owasso, and Sand Springs. Each has its own demand profile, and GRID knows them all." } },
   ],
 };
@@ -77,7 +78,7 @@ export default function TulsaMetroPage() {
           <div className="mx-auto w-full max-w-6xl px-4">
             <div className="max-w-2xl text-white">
               <div className="text-sm font-medium text-white/80">Property Management — Tulsa Metro</div>
-              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Tulsa Metro property management with premier marketing.</h1>
+              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Tulsa Metro property management with professional marketing.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
                 The Tulsa Metro is one of Oklahoma's strongest and most diverse rental markets — from core Tulsa neighborhoods to fast-growing suburbs like Bixby, Broken Arrow, and Owasso. <GridWord /> manages Tulsa Metro rentals with professional photography, Matterport 3D, drone coverage, and targeted campaigns on every listing.
               </p>
@@ -138,6 +139,9 @@ export default function TulsaMetroPage() {
           blurb="Real recorded sales across the Tulsa metro, straight from the Atlas market-data feed. Useful context whether you're buying a rental or weighing what yours could do."
         />
       </Section>
+
+      <CityFaq title="Tulsa Metro property management FAQ" schema={faqSchema} />
+
 
       <BuySellAsks city="Tulsa metro" />
 

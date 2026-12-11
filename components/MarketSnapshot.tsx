@@ -156,6 +156,14 @@ export default function MarketSnapshot({
         Recorded arm&apos;s-length sales across {where} since {SINCE_YEAR}, from public county records via the Atlas
         market-data feed — updated automatically. A market snapshot, not an appraisal.
       </p>
+
+      {/* Every page with a snapshot also carries the home-value, buyer and owner
+          asks (#home-value, #buy, #analysis), so the numbers lead somewhere. */}
+      <div className="mt-5 flex flex-wrap gap-x-5 gap-y-1 border-t border-black/10 pt-4 text-sm font-medium">
+        <a href="#home-value" className="py-1.5 underline-offset-4 hover:underline">what&apos;s my home worth? →</a>
+        <a href="#buy" className="py-1.5 underline-offset-4 hover:underline">get new listings →</a>
+        <a href="#analysis" className="py-1.5 underline-offset-4 hover:underline">what could my rental earn? →</a>
+      </div>
     </div>
   );
 }

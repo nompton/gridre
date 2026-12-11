@@ -37,7 +37,7 @@ const faqSchema = {
     { "@type": "Question", name: "Do you manage rentals near the University of Oklahoma?", acceptedAnswer: { "@type": "Answer", text: "Yes. We manage rental properties throughout Norman including near OU campus, Campus Corner, and surrounding neighborhoods. The university creates consistent, year-round rental demand." } },
     { "@type": "Question", name: "Is Norman a good rental investment market?", acceptedAnswer: { "@type": "Answer", text: "Norman is one of Oklahoma's most stable rental markets, anchored by the University of Oklahoma. Strong tenant demand near campus and across the city, and consistent cash flow make it a reliable long-term investment." } },
     { "@type": "Question", name: "Do you manage condos in Norman?", acceptedAnswer: { "@type": "Answer", text: "Yes. We manage Norman condos and have deep expertise in Norman's condo market. We also built NormanOKCondos.com — a dedicated Norman condo directory covering every major complex in the city." } },
-    { "@type": "Question", name: "Do you manage Norman properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with many out-of-state investors who own Norman rentals. GRID provides local oversight, clear monthly reporting, and full management so you can own here confidently without being here." } },
+    { "@type": "Question", name: "Do you manage Norman properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with out-of-state investors who own Norman rentals. GRID provides local oversight, clear monthly reporting, and full management so you can own here confidently without being here." } },
   ],
 };
 
@@ -180,7 +180,7 @@ export default function NormanPage() {
               { q: "Do you manage rentals near the University of Oklahoma?", a: "Yes. We manage rental properties throughout Norman including near OU campus, Campus Corner, and surrounding neighborhoods. The university creates consistent, year-round rental demand." },
               { q: "Is Norman a good rental investment market?", a: "Norman is one of Oklahoma's most stable rental markets, anchored by the University of Oklahoma. Strong tenant demand near campus and across the city, and consistent cash flow make it a reliable long-term investment." },
               { q: "Do you manage condos in Norman?", a: "Yes. We manage Norman condos and have deep expertise in Norman's condo market. We also built NormanOKCondos.com — a dedicated Norman condo directory covering every major complex in the city." },
-              { q: "Do you manage Norman properties for out-of-state investors?", a: "Yes. We work with many out-of-state investors who own Norman rentals. GRID provides local oversight, clear monthly reporting, and full management so you can own here confidently without being here." },
+              { q: "Do you manage Norman properties for out-of-state investors?", a: "Yes. We work with out-of-state investors who own Norman rentals. GRID provides local oversight, clear monthly reporting, and full management so you can own here confidently without being here." },
             ].map((item) => (
               <details key={item.q} className="group py-5">
                 <summary className="flex cursor-pointer items-center justify-between gap-4 text-sm font-semibold tracking-tight marker:content-none">

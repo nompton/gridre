@@ -5,6 +5,7 @@ import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 import MarketSnapshot from "@/components/MarketSnapshot";
+import CityFaq from "@/components/CityFaq";
 
 export const metadata = {
   title: "Mustang Property Management",
@@ -42,7 +43,7 @@ const faqSchema = {
     { "@type": "Question", name: "What types of properties do you manage in Mustang?", acceptedAnswer: { "@type": "Answer", text: "We manage single-family rentals, new construction homes, small multifamily properties, and growing investor portfolios across Mustang and the southwest OKC metro." } },
     { "@type": "Question", name: "How do you market vacancies in Mustang?", acceptedAnswer: { "@type": "Answer", text: "Every Mustang vacancy gets professional photography, a Matterport 3D virtual tour, drone coverage, targeted Instagram and Facebook campaigns, and syndication across 100+ rental platforms." } },
     { "@type": "Question", name: "Do you manage Mustang properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with out-of-state owners who invest in the Mustang and OKC metro market. We provide local oversight, monthly reporting, and handle everything on the ground." } },
-    { "@type": "Question", name: "Why is Mustang a good market for rental property owners?", acceptedAnswer: { "@type": "Answer", text: "Mustang is one of the fastest-growing communities in the OKC Metro, with new construction, expanding neighborhoods, and steady rental demand. In a market with new builds competing for tenants, premier marketing helps your property stand out." } },
+    { "@type": "Question", name: "Why is Mustang a good market for rental property owners?", acceptedAnswer: { "@type": "Answer", text: "Mustang is one of the fastest-growing communities in the OKC Metro, with new construction, expanding neighborhoods, and steady rental demand. In a market with new builds competing for tenants, professional marketing helps your property stand out." } },
   ],
 };
 
@@ -73,7 +74,7 @@ export default function MustangPage() {
               <div className="text-sm font-medium text-white/80">Property Management — Mustang, OK</div>
               <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Mustang property management built for growth.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
-                Mustang is one of the fastest-growing communities in the OKC Metro — new construction, expanding neighborhoods, and steady rental demand. <GridWord /> manages Mustang properties with premier marketing and professional management so owners can keep pace with the market.
+                Mustang is one of the fastest-growing communities in the OKC Metro — new construction, expanding neighborhoods, and steady rental demand. <GridWord /> manages Mustang properties with professional marketing and disciplined management so owners can keep pace with the market.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#analysis" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
@@ -105,7 +106,7 @@ export default function MustangPage() {
       <section className="border-y border-black/10 bg-black/[0.02] py-14">
         <div className="mx-auto max-w-6xl px-4">
           <div className="text-sm font-medium text-black/60 mb-2">The GRID standard</div>
-          <h2 className="text-2xl font-semibold tracking-tight md:text-3xl mb-3">Premier marketing. Professional management.</h2>
+          <h2 className="text-2xl font-semibold tracking-tight md:text-3xl mb-3">Professional marketing. Disciplined management.</h2>
           <p className="max-w-2xl text-sm leading-7 text-black/70">
             Every Mustang property we manage gets professional photography, Matterport 3D, drone coverage, social media campaigns, and syndication to 100+ platforms — plus full-service management with tenant screening, rent collection, maintenance coordination, and clean monthly reporting.
           </p>
@@ -123,6 +124,9 @@ export default function MustangPage() {
           blurb="Real recorded sales across Mustang, straight from the Atlas market-data feed. Useful context whether you're buying a rental or weighing what yours could do."
         />
       </Section>
+
+      <CityFaq title="Mustang property management FAQ" schema={faqSchema} />
+
 
       <BuySellAsks city="Mustang" />
 

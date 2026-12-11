@@ -5,6 +5,7 @@ import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 import MarketSnapshot from "@/components/MarketSnapshot";
+import CityFaq from "@/components/CityFaq";
 
 export const metadata = {
   title: "Owasso Property Management",
@@ -42,7 +43,7 @@ const faqSchema = {
     { "@type": "Question", name: "What types of properties do you manage in Owasso?", acceptedAnswer: { "@type": "Answer", text: "We manage single-family rentals, small multifamily properties, and growing investor portfolios across Owasso and the surrounding Tulsa Metro." } },
     { "@type": "Question", name: "How do you market vacancies in Owasso?", acceptedAnswer: { "@type": "Answer", text: "Every Owasso vacancy gets professional photography, a Matterport 3D virtual tour, drone coverage, targeted Instagram and Facebook campaigns, and syndication across 100+ rental platforms." } },
     { "@type": "Question", name: "Do you manage Owasso properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with out-of-state owners who invest in the Owasso and Tulsa Metro market. We provide local oversight, monthly reporting, and handle everything on the ground." } },
-    { "@type": "Question", name: "Why invest in the Owasso rental market?", acceptedAnswer: { "@type": "Answer", text: "Owasso has been one of Oklahoma's fastest-growing cities for over a decade, with new development, newer housing stock, and consistent demand from renters moving north out of Tulsa — making it one of the Tulsa Metro's most reliable rental markets." } },
+    { "@type": "Question", name: "Why invest in the Owasso rental market?", acceptedAnswer: { "@type": "Answer", text: "Owasso has been one of Oklahoma's fastest-growing cities for over a decade, with new development, newer housing stock, and consistent rental demand — making it one of the Tulsa Metro's most reliable rental markets." } },
   ],
 };
 
@@ -71,9 +72,9 @@ export default function OwassoPage() {
           <div className="mx-auto w-full max-w-6xl px-4">
             <div className="max-w-2xl text-white">
               <div className="text-sm font-medium text-white/80">Property Management — Owasso, OK</div>
-              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Owasso property management with premier marketing.</h1>
+              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Owasso property management with professional marketing.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
-                Owasso has been one of Oklahoma's fastest-growing cities for over a decade — new development, newer housing stock, and consistent demand from renters relocating north out of Tulsa. <GridWord /> manages Owasso rentals with professional photography, Matterport 3D, drone coverage, and targeted campaigns on every listing.
+                Owasso has been one of Oklahoma's fastest-growing cities for over a decade — new development, newer housing stock, and consistent rental demand. <GridWord /> manages Owasso rentals with professional photography, Matterport 3D, drone coverage, and targeted campaigns on every listing.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#analysis" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
@@ -90,7 +91,7 @@ export default function OwassoPage() {
           <Card title="Owasso keeps growing">
             Year after year, Owasso draws new residents from Tulsa and beyond — drawn by newer housing stock, new retail and jobs, and a city that's still building. That growth means consistent rental demand.
           </Card>
-          <Card title="premier marketing on every vacancy">
+          <Card title="professional marketing on every vacancy">
             Professional photography, Matterport 3D tours, drone coverage, Instagram and Facebook campaigns, and syndication to 100+ rental platforms. Every vacancy, no exceptions.
           </Card>
           <Card title="tenant screening that protects your investment">
@@ -109,7 +110,7 @@ export default function OwassoPage() {
               <div className="text-sm font-medium text-black/60">Owasso rental market</div>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">North Tulsa's fastest-growing rental market.</h2>
               <p className="mt-4 text-sm leading-7 text-black/75">
-                Owasso's growth story is still being written. New subdivisions, retail corridors, and employer investment have made it one of the most active markets in the Tulsa Metro. Properties here attract quality, long-term tenants — especially when they're managed and marketed well.
+                Owasso's growth story is still being written. New subdivisions, retail corridors, and employer investment have made it one of the most active markets in the Tulsa Metro. Properties here hold their value, especially when they're managed and marketed well.
               </p>
               <p className="mt-4 text-sm leading-7 text-black/75">
                 <GridWord /> manages Owasso properties with the discipline serious investors expect. Proactive maintenance, clear communication, and marketing built to minimize vacancy.
@@ -137,6 +138,9 @@ export default function OwassoPage() {
           blurb="Real recorded sales across Owasso, straight from the Atlas market-data feed. Useful context whether you're buying a rental or weighing what yours could do."
         />
       </Section>
+
+      <CityFaq title="Owasso property management FAQ" schema={faqSchema} />
+
 
       <BuySellAsks city="Owasso" />
 

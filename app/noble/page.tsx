@@ -5,6 +5,7 @@ import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 import MarketSnapshot from "@/components/MarketSnapshot";
+import CityFaq from "@/components/CityFaq";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/noble" },
@@ -83,7 +84,7 @@ export default function NoblePage() {
       <Section title="Why Noble owners choose GRID" kicker="The difference">
         <div className="grid gap-4 md:grid-cols-2">
           <Card title="positioned for a growing market">
-            Noble&apos;s growth curve means demand for quality rentals is rising. <GridWord /> helps owners capitalize on that momentum with marketing built to attract and retain great tenants.
+            Noble&apos;s growth curve means demand for quality rentals is rising. <GridWord /> helps owners capitalize on that momentum with marketing built to fill vacancies and keep them filled.
           </Card>
           <Card title="thorough tenant screening">
             Full credit, criminal, and income verification on every applicant. As Noble attracts more residents, the renter pool is deeper — and we stay selective.
@@ -132,6 +133,9 @@ export default function NoblePage() {
           blurb="Real recorded sales across Noble, straight from the Atlas market-data feed. Useful context whether you're buying a rental or weighing what yours could do."
         />
       </Section>
+
+      <CityFaq title="Noble property management FAQ" schema={faqSchema} />
+
 
       <BuySellAsks city="Noble" />
 

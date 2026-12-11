@@ -52,7 +52,7 @@ export default function BrokenArrowPage() {
           <div className="mx-auto w-full max-w-6xl px-4">
             <div className="max-w-2xl text-white">
               <div className="text-sm font-medium text-white/80">Property Management — Broken Arrow, OK</div>
-              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Broken Arrow property management with premier marketing.</h1>
+              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Broken Arrow property management with professional marketing.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
                 Broken Arrow is one of Oklahoma's largest cities and Tulsa's most established suburban rental market — deep applicant pools, strong employment, and consistent demand across every price point. <GridWord /> manages Broken Arrow rentals with professional photography, Matterport 3D, drone coverage, and targeted campaigns on every listing.
               </p>
@@ -71,7 +71,7 @@ export default function BrokenArrowPage() {
           <Card title="Broken Arrow has depth">
             As one of Oklahoma's largest cities, Broken Arrow offers a wide and consistent applicant pool across income levels and household types. <GridWord /> markets to all of them.
           </Card>
-          <Card title="premier marketing on every vacancy">
+          <Card title="professional marketing on every vacancy">
             Professional photography, Matterport 3D tours, drone coverage, Instagram and Facebook campaigns, and syndication to 100+ rental platforms. Every vacancy, no exceptions.
           </Card>
           <Card title="tenant screening that protects your investment">

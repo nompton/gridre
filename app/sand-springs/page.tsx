@@ -5,6 +5,7 @@ import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 import MarketSnapshot from "@/components/MarketSnapshot";
+import CityFaq from "@/components/CityFaq";
 
 export const metadata = {
   title: "Sand Springs Property Management",
@@ -41,8 +42,8 @@ const faqSchema = {
     { "@type": "Question", name: "How much does property management cost in Sand Springs?", acceptedAnswer: { "@type": "Answer", text: "GRID Real Estate offers straightforward property management pricing with no hidden fees or surprise maintenance markups. Contact us for a custom proposal based on your Sand Springs property or portfolio." } },
     { "@type": "Question", name: "What types of properties do you manage in Sand Springs?", acceptedAnswer: { "@type": "Answer", text: "We manage single-family rentals, small multifamily properties, and investor portfolios across Sand Springs. The affordable housing stock and established neighborhoods make it a strong buy-and-hold market." } },
     { "@type": "Question", name: "How do you market vacancies in Sand Springs?", acceptedAnswer: { "@type": "Answer", text: "Every Sand Springs vacancy gets professional photography, a Matterport 3D virtual tour, drone coverage, targeted social media campaigns, and syndication across 100+ rental platforms including Zillow, Apartments.com, and Zumper." } },
-    { "@type": "Question", name: "Do you manage Sand Springs properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with many out-of-state owners who invest in the Sand Springs and Tulsa metro market. We provide local oversight, monthly reporting, and handle everything on the ground so you don't need to be here." } },
-    { "@type": "Question", name: "Why invest in the Sand Springs rental market?", acceptedAnswer: { "@type": "Answer", text: "Sand Springs is one of west Tulsa's most stable long-term rental markets, with affordable entry points, established neighborhoods, and a community-oriented tenant base that tends to stay put and keep turnover low." } },
+    { "@type": "Question", name: "Do you manage Sand Springs properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with out-of-state owners who invest in the Sand Springs and Tulsa metro market. We provide local oversight, monthly reporting, and handle everything on the ground so you don't need to be here." } },
+    { "@type": "Question", name: "Why invest in the Sand Springs rental market?", acceptedAnswer: { "@type": "Answer", text: "Sand Springs is one of west Tulsa's most stable long-term rental markets, with affordable entry points and established neighborhoods." } },
   ],
 };
 
@@ -71,9 +72,9 @@ export default function SandSpringsPage() {
           <div className="mx-auto w-full max-w-6xl px-4">
             <div className="max-w-2xl text-white">
               <div className="text-sm font-medium text-white/80">Property Management — Sand Springs, OK</div>
-              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Sand Springs property management with premier marketing.</h1>
+              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Sand Springs property management with professional marketing.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
-                Sand Springs offers established neighborhoods, affordable housing stock, and a tenant base that tends to stay put — the kind of market long-term investors appreciate. <GridWord /> manages Sand Springs rentals with professional photography, Matterport 3D, drone coverage, and targeted campaigns on every listing.
+                Sand Springs offers established neighborhoods, affordable housing stock, and steady rental demand — the kind of market long-term investors appreciate. <GridWord /> manages Sand Springs rentals with professional photography, Matterport 3D, drone coverage, and targeted campaigns on every listing.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#analysis" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
@@ -88,9 +89,9 @@ export default function SandSpringsPage() {
       <Section title="Why Sand Springs owners choose GRID" kicker="The difference">
         <div className="grid gap-4 md:grid-cols-2">
           <Card title="Sand Springs tenants stay">
-            Established neighborhoods and a strong sense of community mean Sand Springs attracts tenants who put down roots. Lower turnover means lower costs and more predictable income.
+            Established neighborhoods and affordable homes keep Sand Springs rentals in steady demand. Fewer vacancies mean lower costs and more predictable income.
           </Card>
-          <Card title="premier marketing on every vacancy">
+          <Card title="professional marketing on every vacancy">
             Professional photography, Matterport 3D tours, drone coverage, Instagram and Facebook campaigns, and syndication to 100+ rental platforms. Every vacancy, no exceptions.
           </Card>
           <Card title="tenant screening that protects your investment">
@@ -109,7 +110,7 @@ export default function SandSpringsPage() {
               <div className="text-sm font-medium text-black/60">Sand Springs rental market</div>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">West Tulsa's most stable long-term rental market.</h2>
               <p className="mt-4 text-sm leading-7 text-black/75">
-                Sand Springs has a loyal, community-oriented tenant base and affordable entry points for investors. Properties here don't always make headlines — but they perform quietly and consistently for owners who manage them right.
+                Sand Springs has established neighborhoods and affordable entry points for investors. Properties here don't always make headlines — but they perform quietly and consistently for owners who manage them right.
               </p>
               <p className="mt-4 text-sm leading-7 text-black/75">
                 <GridWord /> manages Sand Springs properties with the discipline serious investors expect. Proactive maintenance, clear communication, and professional marketing that fills vacancies fast.
@@ -137,6 +138,9 @@ export default function SandSpringsPage() {
           blurb="Real recorded sales across Sand Springs, straight from the Atlas market-data feed. Useful context whether you're buying a rental or weighing what yours could do."
         />
       </Section>
+
+      <CityFaq title="Sand Springs property management FAQ" schema={faqSchema} />
+
 
       <BuySellAsks city="Sand Springs" />
 

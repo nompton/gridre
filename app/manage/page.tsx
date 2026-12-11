@@ -24,7 +24,7 @@ const services = [
   { title: "Owner Reporting", body: "Monthly statements with clear income, expense, and maintenance records. Always accessible from any device." },
   { title: "Trust Account Management", body: "Disciplined financial controls and documentation built on real compliance experience. Your funds are handled correctly." },
   { title: "Eviction & Legal Coordination", body: "When needed, we manage the process with documentation, timelines, and local legal coordination." },
-  { title: "Premier Listing Marketing", body: "Professional photography, Matterport 3D tours, drone coverage, social media campaigns, and syndication across 100+ rental platforms. Every listing, every time." },
+  { title: "Professional Listing Marketing", body: "Professional photography, Matterport 3D tours, drone coverage, social media campaigns, and syndication across 100+ rental platforms. Every listing, every time." },
 ];
 
 const faqs = [

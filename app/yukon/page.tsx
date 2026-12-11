@@ -5,6 +5,7 @@ import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 import MarketSnapshot from "@/components/MarketSnapshot";
+import CityFaq from "@/components/CityFaq";
 
 export const metadata = {
   title: "Yukon Property Management",
@@ -42,7 +43,7 @@ const faqSchema = {
     { "@type": "Question", name: "What types of properties do you manage in Yukon?", acceptedAnswer: { "@type": "Answer", text: "We manage rental properties across Yukon, including single-family homes and new-construction rentals in the growing west OKC metro. Tell us about your property and we'll put together a proposal." } },
     { "@type": "Question", name: "How do you market vacancies in Yukon?", acceptedAnswer: { "@type": "Answer", text: "Every Yukon vacancy gets professional photography, a Matterport 3D tour, drone coverage, Instagram and Facebook ad campaigns, and syndication to 100+ rental platforms. It's standard, not an upgrade." } },
     { "@type": "Question", name: "Do you manage Yukon properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We provide local oversight, proactive maintenance, qualified tenant screening, and monthly owner reporting so out-of-state owners can invest in the Yukon market with confidence." } },
-    { "@type": "Question", name: "Why is professional marketing important in the west OKC metro?", acceptedAnswer: { "@type": "Answer", text: "Yukon is growing fast, and new construction means tenants have options. Professionally presented properties — real photography, 3D tours, and social media exposure — lease faster and attract higher-quality tenants across the west metro." } },
+    { "@type": "Question", name: "Why is professional marketing important in the west OKC metro?", acceptedAnswer: { "@type": "Answer", text: "Yukon is growing fast, and new construction means tenants have options. Professionally presented properties — real photography, 3D tours, and social media exposure — lease faster across the west metro." } },
   ],
 };
 
@@ -71,7 +72,7 @@ export default function YukonPage() {
           <div className="mx-auto w-full max-w-6xl px-4">
             <div className="max-w-2xl text-white">
               <div className="text-sm font-medium text-white/80">Property Management — Yukon, OK</div>
-              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Yukon property management. Premier marketing included.</h1>
+              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Yukon property management. Professional marketing included.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
                 Yukon is growing fast — and with that growth comes real rental demand from people moving to the west metro. <GridWord /> manages Yukon properties with professional photography, Matterport 3D tours, drone coverage, and social media campaigns on every listing. No extra charge.
               </p>
@@ -107,7 +108,7 @@ export default function YukonPage() {
           <div className="text-sm font-medium text-black/60 mb-2">The GRID standard</div>
           <h2 className="text-2xl font-semibold tracking-tight md:text-3xl mb-4">Everything included. Nothing hidden.</h2>
           <p className="max-w-2xl text-sm leading-7 text-black/70 mb-8">
-            Every property we manage in Yukon gets the full suite: premier marketing, thorough tenant screening, Oklahoma-compliant leases, maintenance coordination with vetted vendors, and monthly owner reporting. Management fees are straightforward with no hidden charges or surprise markups.
+            Every property we manage in Yukon gets the full suite: professional marketing, thorough tenant screening, Oklahoma-compliant leases, maintenance coordination with vetted vendors, and monthly owner reporting. Management fees are straightforward with no hidden charges or surprise markups.
           </p>
           <div className="flex flex-wrap gap-3">
             <a href="/manage" className="rounded-full border border-black/15 px-4 py-2 text-sm hover:border-black/30">see full management services</a>
@@ -123,6 +124,9 @@ export default function YukonPage() {
           blurb="Real recorded sales across Yukon, straight from the Atlas market-data feed. Useful context whether you're buying a rental or weighing what yours could do."
         />
       </Section>
+
+      <CityFaq title="Yukon property management FAQ" schema={faqSchema} />
+
 
       <BuySellAsks city="Yukon" />
 

@@ -43,7 +43,7 @@ const faqSchema = {
     { "@type": "Question", name: "How much does property management cost in Oklahoma City?", acceptedAnswer: { "@type": "Answer", text: "GRID Real Estate offers straightforward property management pricing with no hidden fees or surprise maintenance markups. Contact us for a custom proposal based on your OKC property or portfolio." } },
     { "@type": "Question", name: "Do you manage single-family homes in OKC?", acceptedAnswer: { "@type": "Answer", text: "Yes. We manage single-family rentals, small multifamily properties, and growing investor portfolios across Oklahoma City and the surrounding metro." } },
     { "@type": "Question", name: "How do you market vacancies in Oklahoma City?", acceptedAnswer: { "@type": "Answer", text: "Every OKC vacancy gets professional photography, a Matterport 3D virtual tour, drone coverage, targeted social media campaigns, and syndication across 100+ rental platforms including Zillow, Apartments.com, and Zumper." } },
-    { "@type": "Question", name: "Do you manage OKC properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with many out-of-state owners who invest in the Oklahoma City market. We provide local oversight, monthly reporting, and handle everything on the ground." } },
+    { "@type": "Question", name: "Do you manage OKC properties for out-of-state investors?", acceptedAnswer: { "@type": "Answer", text: "Yes. We work with out-of-state owners who invest in the Oklahoma City market. We provide local oversight, monthly reporting, and handle everything on the ground." } },
     { "@type": "Question", name: "What neighborhoods in Oklahoma City do you manage in?", acceptedAnswer: { "@type": "Answer", text: "We manage rental properties throughout OKC including Midtown, Nichols Hills adjacent areas, the 405 corridor, south OKC, and surrounding suburbs." } },
   ],
 };
@@ -110,7 +110,7 @@ export default function OklahomaCityPage() {
             <div className="text-sm font-medium text-black/60">Why GRID</div>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">The OKC rental market rewards good marketing.</h2>
             <p className="mt-3 max-w-2xl text-sm leading-7 text-black/70">
-              Oklahoma City is a competitive rental market. Properties that are professionally presented — with real photography, 3D tours, and social media exposure — lease faster and attract higher-quality tenants. That's what <GridWord /> delivers on every listing.
+              Oklahoma City is a competitive rental market. Properties that are professionally presented — with real photography, 3D tours, and social media exposure — lease faster and draw more applicants. That's what <GridWord /> delivers on every listing.
             </p>
           </div>
           <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -128,7 +128,7 @@ export default function OklahomaCityPage() {
         <div className="grid gap-8 md:grid-cols-2">
           <div className="space-y-4">
             <Card title="tenant placement">
-              We fill vacancies fast with qualified tenants. Premier marketing means more applicants; thorough screening means better ones.
+              We fill vacancies fast. Professional marketing brings more applicants, and every one gets thorough screening.
             </Card>
             <Card title="rent collection & reporting">
               Consistent owner disbursements, monthly statements, and always-accessible financial records.
@@ -162,7 +162,7 @@ export default function OklahomaCityPage() {
               { q: "How much does property management cost in Oklahoma City?", a: "GRID Real Estate offers straightforward property management pricing with no hidden fees or surprise maintenance markups. Contact us for a custom proposal based on your OKC property or portfolio." },
               { q: "Do you manage single-family homes in OKC?", a: "Yes. We manage single-family rentals, small multifamily properties, and growing investor portfolios across Oklahoma City and the surrounding metro." },
               { q: "How do you market vacancies in Oklahoma City?", a: "Every OKC vacancy gets professional photography, a Matterport 3D virtual tour, drone coverage, targeted social media campaigns, and syndication across 100+ rental platforms including Zillow, Apartments.com, and Zumper." },
-              { q: "Do you manage OKC properties for out-of-state investors?", a: "Yes. We work with many out-of-state owners who invest in the Oklahoma City market. We provide local oversight, monthly reporting, and handle everything on the ground so you don't need to be here." },
+              { q: "Do you manage OKC properties for out-of-state investors?", a: "Yes. We work with out-of-state owners who invest in the Oklahoma City market. We provide local oversight, monthly reporting, and handle everything on the ground so you don't need to be here." },
               { q: "What neighborhoods in Oklahoma City do you manage in?", a: "We manage rental properties throughout OKC including Midtown, Nichols Hills adjacent areas, the 405 corridor, south OKC, and surrounding suburbs. If you own it in the metro, we can manage it." },
             ].map((item) => (
               <details key={item.q} className="group py-5">

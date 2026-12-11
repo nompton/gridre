@@ -5,6 +5,7 @@ import OwnerAnalysis from "@/components/OwnerAnalysis";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 import MarketSnapshot from "@/components/MarketSnapshot";
+import CityFaq from "@/components/CityFaq";
 
 export const metadata = {
   title: "Midwest City Property Management",
@@ -23,7 +24,7 @@ const serviceSchema = {
   "@type": "Service",
   "serviceType": "Property Management",
   "name": "Midwest City Property Management",
-  "description": "Full-service rental property management in Midwest City, Oklahoma. Premier marketing, thorough tenant screening, Oklahoma-compliant leases, maintenance coordination, and clean monthly owner reporting for a rental market anchored by Tinker AFB.",
+  "description": "Full-service rental property management in Midwest City, Oklahoma. Professional marketing, thorough tenant screening, Oklahoma-compliant leases, maintenance coordination, and clean monthly owner reporting for a rental market anchored by Tinker AFB.",
   "provider": { "@type": "LocalBusiness", "@id": "https://thegridre.com/#business", "name": "GRID Real Estate", "url": "https://thegridre.com", "telephone": "+14053101221" },
   "areaServed": [
     { "@type": "City", "name": "Midwest City", "containedIn": "Oklahoma" },
@@ -73,7 +74,7 @@ export default function MidwestCityPage() {
               <div className="text-sm font-medium text-white/80">Property Management — Midwest City, OK</div>
               <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Midwest City property management. Handled professionally.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
-                Midwest City has a reliable rental market anchored by Tinker AFB, steady employment, and consistent demand for quality housing. <GridWord /> manages Midwest City properties with premier marketing and full-service management — so owners get qualified tenants, fast.
+                Midwest City has a reliable rental market anchored by Tinker AFB, steady employment, and consistent demand for quality housing. <GridWord /> manages Midwest City properties with professional marketing and full-service management, so vacancies fill fast with screened applicants.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#analysis" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
@@ -88,13 +89,13 @@ export default function MidwestCityPage() {
       <Section title="Why Midwest City owners choose GRID" kicker="The difference">
         <div className="grid gap-4 md:grid-cols-2">
           <Card title="a stable market that rewards good management">
-            Midwest City's rental demand is consistent and reliable. Properties that are well-managed and well-marketed attract the kind of long-term tenants that make ownership straightforward.
+            Midwest City's rental demand is consistent and reliable. Properties that are well-managed and well-marketed lease faster and turn over less, which makes ownership straightforward.
           </Card>
-          <Card title="premier marketing on every listing">
+          <Card title="professional marketing on every listing">
             Professional photography, Matterport 3D, drone coverage, Instagram and Facebook campaigns, and syndication across 100+ platforms. Tenants searching online find your property first.
           </Card>
           <Card title="thorough tenant screening">
-            Full credit, background, and income verification on every applicant. Midwest City attracts quality tenants — we make sure we place the right ones.
+            Full credit, background, and income verification on every applicant, every time.
           </Card>
           <Card title="out-of-state investor friendly">
             Own a Midwest City property remotely? <GridWord /> gives you local management, clear reporting, and a team that handles everything so you don't have to be here.
@@ -107,7 +108,7 @@ export default function MidwestCityPage() {
           <div className="text-sm font-medium text-black/60 mb-2">Full-service management</div>
           <h2 className="text-2xl font-semibold tracking-tight md:text-3xl mb-3">Everything included. Nothing complicated.</h2>
           <p className="max-w-2xl text-sm leading-7 text-black/70 mb-8">
-            Every Midwest City property we manage gets the full GRID treatment — premier marketing, thorough tenant screening, Oklahoma-compliant leases, proactive maintenance coordination, and clean monthly owner reporting. No hidden fees, no surprise markups.
+            Every Midwest City property we manage gets the full GRID treatment — professional marketing, thorough tenant screening, Oklahoma-compliant leases, proactive maintenance coordination, and clean monthly owner reporting. No hidden fees, no surprise markups.
           </p>
           <div className="flex flex-wrap gap-3">
             <a href="/manage" className="rounded-full border border-black/15 px-4 py-2 text-sm hover:border-black/30">see all management services</a>
@@ -123,6 +124,9 @@ export default function MidwestCityPage() {
           blurb="Real recorded sales across Midwest City, straight from the Atlas market-data feed. Useful context whether you're buying a rental or weighing what yours could do."
         />
       </Section>
+
+      <CityFaq title="Midwest City property management FAQ" schema={faqSchema} />
+
 
       <BuySellAsks city="Midwest City" />
 
