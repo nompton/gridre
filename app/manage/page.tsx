@@ -4,6 +4,7 @@ import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
 import RentalAnalysisAsk from "@/components/RentalAnalysisAsk";
 import { getBrokerage } from "@/lib/brokerage";
+import MatterportTour from "@/components/MatterportTour";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/manage" },
@@ -151,7 +152,7 @@ export default async function ManagePage() {
               </p>
             </div>
             <div className="overflow-hidden rounded-xl border border-black/10">
-              <iframe width="100%" height="480" src="https://my.matterport.com/show/?m=1N1cK9f4b9Y" frameBorder="0" allowFullScreen allow="autoplay; fullscreen; web-share; xr-spatial-tracking" className="w-full" />
+              <MatterportTour model="1N1cK9f4b9Y" title="Matterport 3D tour of a GRID rental" />
             </div>
           </div>
         </div>
@@ -248,7 +249,7 @@ export default async function ManagePage() {
           <ol className="grid gap-4 md:grid-cols-4">
             {steps.map((st) => (
               <li key={st.n} className="rounded-2xl border border-black/10 bg-white p-6">
-                <div className="text-xs font-semibold uppercase tracking-widest text-black/40">{st.n}</div>
+                <div className="text-xs font-semibold uppercase tracking-widest text-black/60">{st.n}</div>
                 <div className="mt-3 text-sm font-semibold tracking-tight">{st.title}</div>
                 <p className="mt-2 text-sm leading-6 text-black/70">{st.body}</p>
               </li>
@@ -271,7 +272,7 @@ export default async function ManagePage() {
           </div>
           <div className="grid gap-6 md:grid-cols-2">
             <div>
-              <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">OKC Metro</div>
+              <div className="text-xs font-semibold uppercase tracking-widest text-black/60 mb-3">OKC Metro</div>
               <div className="grid grid-cols-2 gap-2">
                 {([
                   ["/norman", "Norman"],
@@ -290,7 +291,7 @@ export default async function ManagePage() {
               </div>
             </div>
             <div>
-              <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">Tulsa Metro</div>
+              <div className="text-xs font-semibold uppercase tracking-widest text-black/60 mb-3">Tulsa Metro</div>
               <div className="grid grid-cols-2 gap-2">
                 {([
                   ["/tulsa", "Tulsa"],
@@ -323,7 +324,7 @@ export default async function ManagePage() {
               <details key={item.q} className="group py-5">
                 <summary className="flex cursor-pointer items-center justify-between gap-4 text-sm font-semibold tracking-tight marker:content-none">
                   {item.q}
-                  <span className="shrink-0 text-black/40 transition-transform group-open:rotate-45">+</span>
+                  <span className="shrink-0 text-black/60 transition-transform group-open:rotate-45">+</span>
                 </summary>
                 <p className="mt-4 text-sm leading-7 text-black/70">{item.a}</p>
               </details>

@@ -89,12 +89,12 @@ export default function ToolsPage() {
   return (
     <div className="max-w-3xl mx-auto px-4 py-12">
       <div className="mb-10">
-        <div className="text-sm font-medium text-black/50 mb-2">Investor Resources</div>
+        <div className="text-sm font-medium text-black/60 mb-2">Investor Resources</div>
         <h1 className="text-3xl font-semibold tracking-tight">Real estate calculators.</h1>
         <p className="mt-3 text-sm leading-7 text-black/65 max-w-xl">
           Built by GRID Real Estate for Oklahoma investors. Run the numbers on any deal — rental cash flow, rehab underwriting, mortgage scenarios, or closing cost estimates. No sign-up required.
         </p>
-        <p className="mt-3 text-sm text-black/50">
+        <p className="mt-3 text-sm text-black/60">
           Want us to run the numbers on a real deal?{" "}
           <a href="/invest#talk" className="text-black underline underline-offset-4 hover:text-black/70">Talk to GRID →</a>
         </p>

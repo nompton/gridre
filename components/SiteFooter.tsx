@@ -8,7 +8,7 @@ export default async function SiteFooter() {
       <div className="mx-auto max-w-6xl px-4">
         <div className="mb-8 grid gap-8 md:grid-cols-3">
           <div>
-            <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">{b.name}</div>
+            <div className="text-xs font-semibold uppercase tracking-widest text-black/60 mb-3">{b.name}</div>
             <address className="not-italic space-y-1 text-sm text-black/60">
               <div>{b.street}</div>
               <div>{b.city}, {b.state} {b.zip}</div>
@@ -17,11 +17,11 @@ export default async function SiteFooter() {
                 <span className="mx-2 text-black/30">·</span>
                 <a href={`sms:${b.phoneE164}`} className="hover:text-black transition">Text us</a>
               </div>
-              {b.orecLicense && <div className="text-xs text-black/45">OREC license #{b.orecLicense}</div>}
+              {b.orecLicense && <div className="text-xs text-black/60">OREC license #{b.orecLicense}</div>}
             </address>
           </div>
           <div>
-            <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">Services</div>
+            <div className="text-xs font-semibold uppercase tracking-widest text-black/60 mb-3">Services</div>
             <div className="space-y-1.5">
               <div><a href="/manage" className="hover:text-black transition">Property Management</a></div>
               <div><a href="/associations" className="hover:text-black transition">Association Management</a></div>
@@ -34,7 +34,7 @@ export default async function SiteFooter() {
             </div>
           </div>
           <div>
-            <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">OKC Metro</div>
+            <div className="text-xs font-semibold uppercase tracking-widest text-black/60 mb-3">OKC Metro</div>
             <div className="space-y-1.5 mb-5">
               <div><a href="/norman" className="hover:text-black transition">Norman</a></div>
               <div><a href="/oklahoma-city" className="hover:text-black transition">Oklahoma City</a></div>
@@ -45,7 +45,7 @@ export default async function SiteFooter() {
               <div><a href="/noble" className="hover:text-black transition">Noble</a></div>
               <div><a href="/midwest-city" className="hover:text-black transition">Midwest City</a></div>
             </div>
-            <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">Tulsa Metro</div>
+            <div className="text-xs font-semibold uppercase tracking-widest text-black/60 mb-3">Tulsa Metro</div>
             <div className="space-y-1.5">
               <div><a href="/tulsa" className="hover:text-black transition">Tulsa</a></div>
               <div><a href="/bixby" className="hover:text-black transition">Bixby</a></div>

@@ -136,7 +136,7 @@ export default function EdmondPage() {
               <details key={item.q} className="group py-5">
                 <summary className="flex cursor-pointer items-center justify-between gap-4 text-sm font-semibold tracking-tight marker:content-none">
                   {item.q}
-                  <span className="shrink-0 text-black/40 transition-transform group-open:rotate-45">+</span>
+                  <span className="shrink-0 text-black/60 transition-transform group-open:rotate-45">+</span>
                 </summary>
                 <p className="mt-4 text-sm leading-7 text-black/70">{item.a}</p>
               </details>

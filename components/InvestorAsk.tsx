@@ -118,7 +118,7 @@ export default function InvestorAsk({ phone, phoneDigits }: { phone: string; pho
         <input name="email" aria-label="Email" type="email" autoComplete="email" placeholder="Email" className={input} />
       </div>
       <textarea name="message" aria-label="Anything else" rows={2} placeholder="Anything else? (optional)" className={input} />
-      <p className="text-xs leading-5 text-black/50">
+      <p className="text-xs leading-5 text-black/60">
         By submitting, you agree that GRID Real Estate LLC may contact you by phone, email, and text message about
         your real estate goals. Message &amp; data rates may apply; frequency varies. Reply STOP to opt out of texts.
       </p>

@@ -172,7 +172,7 @@ export default async function AssociationsPage() {
             rel="noopener noreferrer"
             className="group rounded-2xl border border-black/10 bg-black/[0.02] p-6 hover:border-black/25 transition-colors"
           >
-            <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">Dedicated HOA site</div>
+            <div className="text-xs font-semibold uppercase tracking-widest text-black/60 mb-3">Dedicated HOA site</div>
             <div className="text-sm font-semibold tracking-tight">hoaadvisorsok.com</div>
             <p className="mt-2 text-sm leading-6 text-black/70">
               Our dedicated HOA management site — deeper detail on services, process, pricing questions, and a direct proposal form for board members.
@@ -219,7 +219,7 @@ export default async function AssociationsPage() {
               <details key={item.q} className="group py-5">
                 <summary className="flex cursor-pointer items-center justify-between gap-4 text-sm font-semibold tracking-tight marker:content-none">
                   {item.q}
-                  <span className="shrink-0 text-black/40 transition-transform group-open:rotate-45">+</span>
+                  <span className="shrink-0 text-black/60 transition-transform group-open:rotate-45">+</span>
                 </summary>
                 <p className="mt-4 text-sm leading-7 text-black/70">{item.a}</p>
               </details>

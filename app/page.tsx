@@ -159,7 +159,7 @@ export default async function HomePage() {
       <section className="py-16">
         <div className="mx-auto max-w-6xl px-4">
           <div className="mb-10">
-            <div className="text-sm font-medium text-black/50">For investors</div>
+            <div className="text-sm font-medium text-black/60">For investors</div>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">One company. The full investment cycle.</h2>
             <p className="mt-3 max-w-2xl text-sm leading-7 text-black/70">
               Most brokerages help you buy or sell. <GridWord /> stays with you through the whole thing — finding the deal, running the numbers, managing the asset, and selling when it's time.
@@ -167,19 +167,19 @@ export default async function HomePage() {
           </div>
           <div className="grid gap-4 md:grid-cols-3">
             <a href="/invest" className="group rounded-2xl border border-black/10 bg-white p-6 shadow-sm hover:border-black/25 transition-colors">
-              <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">01 — Find</div>
+              <div className="text-xs font-semibold uppercase tracking-widest text-black/60 mb-3">01 — Find</div>
               <div className="text-sm font-semibold tracking-tight">Investor Services</div>
               <p className="mt-2 text-sm leading-6 text-black/70">Acquisition support, cash flow underwriting, market analysis, and portfolio strategy. We run real numbers on every deal.</p>
               <div className="mt-4 text-sm font-medium text-black group-hover:underline underline-offset-4">learn more →</div>
             </a>
             <a href="/manage" className="group rounded-2xl border border-black/10 bg-white p-6 shadow-sm hover:border-black/25 transition-colors">
-              <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">02 — Manage</div>
+              <div className="text-xs font-semibold uppercase tracking-widest text-black/60 mb-3">02 — Manage</div>
               <div className="text-sm font-semibold tracking-tight">Property Management</div>
               <p className="mt-2 text-sm leading-6 text-black/70">Professional marketing, tenant placement, rent collection, maintenance, and clean monthly reporting. Acquisitions handed directly into management.</p>
               <div className="mt-4 text-sm font-medium text-black group-hover:underline underline-offset-4">learn more →</div>
             </a>
             <a href="/buy-sell" className="group rounded-2xl border border-black/10 bg-white p-6 shadow-sm hover:border-black/25 transition-colors">
-              <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">03 — Exit</div>
+              <div className="text-xs font-semibold uppercase tracking-widest text-black/60 mb-3">03 — Exit</div>
               <div className="text-sm font-semibold tracking-tight">Buy &amp; Sell</div>
               <p className="mt-2 text-sm leading-6 text-black/70">When it's time to sell, we bring professional photography, Matterport 3D, and investor-to-investor positioning to maximize your return.</p>
               <div className="mt-4 text-sm font-medium text-black group-hover:underline underline-offset-4">learn more →</div>
@@ -270,7 +270,7 @@ export default async function HomePage() {
           </div>
           <div className="grid gap-6 md:grid-cols-2">
             <div>
-              <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">OKC Metro</div>
+              <div className="text-xs font-semibold uppercase tracking-widest text-black/60 mb-3">OKC Metro</div>
               <div className="grid grid-cols-2 gap-2">
                 {[
                   { href: "/norman", label: "Norman" },
@@ -289,7 +289,7 @@ export default async function HomePage() {
               </div>
             </div>
             <div>
-              <div className="text-xs font-semibold uppercase tracking-widest text-black/40 mb-3">Tulsa Metro</div>
+              <div className="text-xs font-semibold uppercase tracking-widest text-black/60 mb-3">Tulsa Metro</div>
               <div className="grid grid-cols-2 gap-2">
                 {[
                   { href: "/tulsa", label: "Tulsa" },

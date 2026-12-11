@@ -125,12 +125,12 @@ export default function AssociationsPlatformPage() {
                   <span className="h-2.5 w-2.5 rounded-full bg-black/15" />
                   <span className="h-2.5 w-2.5 rounded-full bg-black/15" />
                   <span className="h-2.5 w-2.5 rounded-full bg-black/15" />
-                  <span className="ml-3 text-xs text-black/45">portal.thegridre.com</span>
+                  <span className="ml-3 text-xs text-black/60">portal.thegridre.com</span>
                 </div>
                 <div className="space-y-4 p-5">
                   <div className="flex items-center justify-between">
                     <div>
-                      <div className="text-xs font-medium text-black/50">Maple Ridge HOA</div>
+                      <div className="text-xs font-medium text-black/60">Maple Ridge HOA</div>
                       <div className="text-sm font-semibold tracking-tight">1420 Maple Ridge Dr</div>
                     </div>
                     <div className="inline-flex items-center gap-1.5 rounded-full border border-emerald-600/20 bg-emerald-50 px-2.5 py-1 text-[11px] font-medium text-emerald-700">
@@ -152,7 +152,7 @@ export default function AssociationsPlatformPage() {
                   <div className="rounded-xl border border-black/10 bg-black/[0.02] px-4 py-3">
                     <div className="flex items-center justify-between">
                       <div className="text-sm font-semibold tracking-tight">Vote open: Board treasurer</div>
-                      <span className="text-[11px] text-black/50">closes Feb 12</span>
+                      <span className="text-[11px] text-black/60">closes Feb 12</span>
                     </div>
                     <div className="mt-1 text-xs text-black/55">Secret ballot · one vote per home</div>
                   </div>
@@ -162,7 +162,7 @@ export default function AssociationsPlatformPage() {
                   </div>
                 </div>
               </div>
-              <div className="mt-3 text-center text-[11px] text-white/45">Illustrative preview of the homeowner portal.</div>
+              <div className="mt-3 text-center text-[11px] text-white/60">Illustrative preview of the homeowner portal.</div>
             </div>
           </div>
         </div>
@@ -189,7 +189,7 @@ export default function AssociationsPlatformPage() {
           </div>
           {groups.map((g) => (
             <div key={g.label}>
-              <h3 className="text-xs font-semibold uppercase tracking-[0.12em] text-black/50">{g.label}</h3>
+              <h3 className="text-xs font-semibold uppercase tracking-[0.12em] text-black/60">{g.label}</h3>
               <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
                 {g.items.map((b) => (
                   <div key={b.title} className="rounded-2xl border border-black/10 bg-white p-6 shadow-sm">
@@ -209,7 +209,7 @@ export default function AssociationsPlatformPage() {
           <div className="rounded-2xl border border-black/10 bg-white p-6 shadow-sm">
             <div className="flex items-center justify-between">
               <div className="text-sm font-semibold tracking-tight">2027 dues</div>
-              <span className="text-[11px] font-medium text-black/50">120 homes</span>
+              <span className="text-[11px] font-medium text-black/60">120 homes</span>
             </div>
             <div className="mt-4 divide-y divide-black/5 rounded-xl border border-black/10">
               {[
@@ -226,13 +226,13 @@ export default function AssociationsPlatformPage() {
             <div className="mt-4 h-2 overflow-hidden rounded-full bg-black/[0.06]" aria-hidden>
               <div className="h-full rounded-full bg-black" style={{ width: "97%" }} />
             </div>
-            <p className="mt-2 text-xs leading-5 text-black/50">97% collected. Past-due homes get statements and late fees on your board&apos;s schedule.</p>
+            <p className="mt-2 text-xs leading-5 text-black/60">97% collected. Past-due homes get statements and late fees on your board&apos;s schedule.</p>
           </div>
 
           <div className="rounded-2xl border border-black/10 bg-white p-6 shadow-sm">
             <div className="text-sm font-semibold tracking-tight">Reserve study</div>
             <div className="mt-4 overflow-hidden rounded-xl border border-black/10">
-              <div className="grid grid-cols-4 gap-2 border-b border-black/10 bg-black/[0.03] px-4 py-2 text-[11px] font-medium uppercase tracking-wide text-black/45">
+              <div className="grid grid-cols-4 gap-2 border-b border-black/10 bg-black/[0.03] px-4 py-2 text-[11px] font-medium uppercase tracking-wide text-black/60">
                 <span className="col-span-2">Component</span><span>Life left</span><span className="text-right">Cost</span>
               </div>
               {[
@@ -250,14 +250,14 @@ export default function AssociationsPlatformPage() {
             <div className="mt-4 grid grid-cols-2 gap-2">
               {[["Percent funded", "68%"], ["Recommended / yr", "$24,500"]].map(([k, v]) => (
                 <div key={k} className="rounded-lg border border-black/10 bg-black/[0.02] px-3 py-2">
-                  <div className="text-[10px] uppercase tracking-wide text-black/45">{k}</div>
+                  <div className="text-[10px] uppercase tracking-wide text-black/60">{k}</div>
                   <div className="mt-0.5 text-sm font-semibold">{v}</div>
                 </div>
               ))}
             </div>
           </div>
         </div>
-        <p className="mt-4 text-center text-xs text-black/45">Panels are illustrative. Your association&apos;s live numbers are in the portal.</p>
+        <p className="mt-4 text-center text-xs text-black/60">Panels are illustrative. Your association&apos;s live numbers are in the portal.</p>
       </Section>
 
       {/* WHO IT'S FOR */}
@@ -270,7 +270,7 @@ export default function AssociationsPlatformPage() {
               <p className="mt-5 text-sm leading-7 text-white/80">
                 A 30-home neighborhood with annual dues and a condo building with monthly assessments run on the same system. <GridWord /> sets it up around your covenants, your dues schedule, and your late-fee policy, and moves your balances over so nothing starts from zero.
               </p>
-              <p className="mt-4 text-xs leading-6 text-white/45">
+              <p className="mt-4 text-xs leading-6 text-white/60">
                 Want Atlas for your own firm? It&apos;s available to select Oklahoma brokerages at{" "}
                 <a href="https://goatlasbroker.com" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white/80">goatlasbroker.com</a>.
               </p>

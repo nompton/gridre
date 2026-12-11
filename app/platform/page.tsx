@@ -98,12 +98,12 @@ export default function PlatformPage() {
                   <span className="h-2.5 w-2.5 rounded-full bg-black/15" />
                   <span className="h-2.5 w-2.5 rounded-full bg-black/15" />
                   <span className="h-2.5 w-2.5 rounded-full bg-black/15" />
-                  <span className="ml-3 text-xs text-black/45">portal.thegridre.com</span>
+                  <span className="ml-3 text-xs text-black/60">portal.thegridre.com</span>
                 </div>
                 <div className="space-y-4 p-5">
                   <div className="flex items-center justify-between">
                     <div>
-                      <div className="text-xs font-medium text-black/50">Monthly Owner Statement</div>
+                      <div className="text-xs font-medium text-black/60">Monthly Owner Statement</div>
                       <div className="text-sm font-semibold tracking-tight">1420 Maple Ridge Dr</div>
                     </div>
                     <div className="inline-flex items-center gap-1.5 rounded-full border border-emerald-600/20 bg-emerald-50 px-2.5 py-1 text-[11px] font-medium text-emerald-700">
@@ -126,14 +126,14 @@ export default function PlatformPage() {
                   <div className="grid grid-cols-3 gap-2">
                     {[["YTD income", "$21,000"], ["YTD expenses", "$3,910"], ["Occupancy", "100%"]].map(([k, v]) => (
                       <div key={k} className="rounded-lg border border-black/10 bg-black/[0.02] px-3 py-2">
-                        <div className="text-[10px] uppercase tracking-wide text-black/45">{k}</div>
+                        <div className="text-[10px] uppercase tracking-wide text-black/60">{k}</div>
                         <div className="mt-0.5 text-sm font-semibold">{v}</div>
                       </div>
                     ))}
                   </div>
                 </div>
               </div>
-              <div className="mt-3 text-center text-[11px] text-white/45">Illustrative preview of the owner portal.</div>
+              <div className="mt-3 text-center text-[11px] text-white/60">Illustrative preview of the owner portal.</div>
             </div>
           </div>
         </div>
@@ -192,14 +192,14 @@ export default function PlatformPage() {
                 </div>
               ))}
             </div>
-            <p className="mt-4 text-xs leading-5 text-black/50">Balances reconcile to the penny, with a full audit trail behind every line.</p>
+            <p className="mt-4 text-xs leading-5 text-black/60">Balances reconcile to the penny, with a full audit trail behind every line.</p>
           </div>
 
           {/* Per-tenant ledger panel */}
           <div className="rounded-2xl border border-black/10 bg-white p-6 shadow-sm">
             <div className="text-sm font-semibold tracking-tight">Per-tenant ledger</div>
             <div className="mt-4 overflow-hidden rounded-xl border border-black/10">
-              <div className="grid grid-cols-4 gap-2 border-b border-black/10 bg-black/[0.03] px-4 py-2 text-[11px] font-medium uppercase tracking-wide text-black/45">
+              <div className="grid grid-cols-4 gap-2 border-b border-black/10 bg-black/[0.03] px-4 py-2 text-[11px] font-medium uppercase tracking-wide text-black/60">
                 <span>Date</span><span className="col-span-2">Description</span><span className="text-right">Balance</span>
               </div>
               {[
@@ -215,10 +215,10 @@ export default function PlatformPage() {
                 </div>
               ))}
             </div>
-            <p className="mt-4 text-xs leading-5 text-black/50">Every charge, payment, and adjustment — tied to the tenant and the property.</p>
+            <p className="mt-4 text-xs leading-5 text-black/60">Every charge, payment, and adjustment — tied to the tenant and the property.</p>
           </div>
         </div>
-        <p className="mt-4 text-center text-xs text-black/45">Panels are illustrative. Your live data is in your <a href="https://portal.thegridre.com" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-black">owner portal</a>.</p>
+        <p className="mt-4 text-center text-xs text-black/60">Panels are illustrative. Your live data is in your <a href="https://portal.thegridre.com" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-black">owner portal</a>.</p>
       </Section>
 
       {/* FIRST ON ATLAS — credibility */}
@@ -231,7 +231,7 @@ export default function PlatformPage() {
               <p className="mt-5 text-sm leading-7 text-white/80">
                 Atlas is <GridWord />&apos;s own proprietary platform — the first-of-its-kind, end-to-end real estate system: OREC compliance, back office, transaction management, Atlas Verified trust accounting, and a client portal in one connected system. We built it to run our own business, which means our owners get technology and transparency most Oklahoma management companies simply do not have.
               </p>
-              <p className="mt-4 text-xs leading-6 text-white/45">
+              <p className="mt-4 text-xs leading-6 text-white/60">
                 <GridWord /> is now making Atlas available to select Oklahoma brokerages at{" "}
                 <a href="https://goatlasbroker.com" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white/80">goatlasbroker.com</a>.
               </p>

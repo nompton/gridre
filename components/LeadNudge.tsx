@@ -58,7 +58,7 @@ export default function LeadNudge() {
         type="button"
         onClick={() => setOpen(false)}
         aria-label="Close"
-        className="absolute right-3 top-2 px-2 text-xl leading-none text-black/40 hover:text-black"
+        className="absolute right-3 top-2 px-2 text-xl leading-none text-black/60 hover:text-black"
       >
         ×
       </button>

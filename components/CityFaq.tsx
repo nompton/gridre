@@ -16,7 +16,7 @@ export default function CityFaq({ title, schema }: { title: string; schema: FaqS
             <details key={q.name} className="group py-5">
               <summary className="flex cursor-pointer items-center justify-between gap-4 text-sm font-semibold tracking-tight marker:content-none">
                 {q.name}
-                <span className="shrink-0 text-black/40 transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+                <span className="shrink-0 text-black/60 transition-transform group-open:rotate-45" aria-hidden="true">+</span>
               </summary>
               <p className="mt-4 text-sm leading-7 text-black/70">{q.acceptedAnswer.text}</p>
             </details>

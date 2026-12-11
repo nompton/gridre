@@ -98,7 +98,7 @@ export default function TulsaMetroPage() {
             <a key={city.href} href={city.href} className="group rounded-2xl border border-black/10 bg-white p-6 hover:border-black/25 transition-colors">
               <div className="text-base font-semibold group-hover:underline">{city.name}</div>
               <p className="mt-2 text-sm leading-6 text-black/60">{city.desc}</p>
-              <div className="mt-4 text-xs font-medium text-black/40 group-hover:text-black/70 transition-colors">learn more →</div>
+              <div className="mt-4 text-xs font-medium text-black/60 group-hover:text-black/70 transition-colors">learn more →</div>
             </a>
           ))}
         </div>

@@ -144,7 +144,7 @@ export default function MarketSnapshot({
       {trend.length >= 2 && (
         <div className="mt-6 text-emerald-700">
           <Sparkline points={trend} />
-          <div className="mt-1 flex justify-between text-[11px] font-medium text-black/45">
+          <div className="mt-1 flex justify-between text-[11px] font-medium text-black/60">
             <span>{trend[0].key}</span>
             <span>Median sale price, year over year</span>
             <span>{trend[trend.length - 1].key}</span>
@@ -152,7 +152,7 @@ export default function MarketSnapshot({
         </div>
       )}
 
-      <p className="mt-5 text-xs leading-5 text-black/45">
+      <p className="mt-5 text-xs leading-5 text-black/60">
         Recorded arm&apos;s-length sales across {where} since {SINCE_YEAR}, from public county records via the Atlas
         market-data feed — updated automatically. A market snapshot, not an appraisal.
       </p>

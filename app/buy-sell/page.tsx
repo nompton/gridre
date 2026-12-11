@@ -3,6 +3,7 @@ import Section from "@/components/Section";
 import BuySellAsks from "@/components/BuySellAsks";
 import Card from "@/components/Card";
 import GridWord from "@/components/GridWord";
+import MatterportTour from "@/components/MatterportTour";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/buy-sell" },
@@ -124,7 +125,7 @@ export default function BuySellPage() {
               </p>
             </div>
             <div className="overflow-hidden rounded-xl border border-black/10">
-              <iframe width="100%" height="480" src="https://my.matterport.com/show/?m=cHWR8EsNBfv" frameBorder="0" allowFullScreen allow="autoplay; fullscreen; web-share; xr-spatial-tracking" className="w-full" />
+              <MatterportTour model="cHWR8EsNBfv" title="Matterport 3D tour of a GRID listing" />
             </div>
           </div>
 

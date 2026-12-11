@@ -45,23 +45,53 @@ export default function Turnstile({
   useEffect(() => {
     let widgetId: string | undefined;
     let cancelled = false;
-    loadTurnstile().then(() => {
-      const ts = (window as any).turnstile;
-      if (cancelled || !ref.current || !ts) return;
-      if (ref.current.childElementCount > 0) return; // avoid a double render
-      try {
-        widgetId = ts.render(ref.current, {
-          sitekey: SITEKEY,
-          callback: (t: string) => onToken?.(t),
-          "expired-callback": () => onToken?.(""),
-          "error-callback": () => onToken?.(""),
-        });
-      } catch {
-        /* non-fatal */
-      }
-    });
+    let started = false;
+    const el = ref.current;
+    const form = el?.closest("form");
+
+    // Turnstile's challenge pulls ~3.5 MB, so it starts only when the form is
+    // nearly on screen or the visitor touches it, not on every page view.
+    // A form sent before the token is ready is held for review, never lost.
+    const start = () => {
+      if (started) return;
+      started = true;
+      io?.disconnect();
+      form?.removeEventListener("focusin", start);
+      form?.removeEventListener("pointerdown", start);
+      loadTurnstile().then(() => {
+        const ts = (window as any).turnstile;
+        if (cancelled || !ref.current || !ts) return;
+        if (ref.current.childElementCount > 0) return; // avoid a double render
+        try {
+          widgetId = ts.render(ref.current, {
+            sitekey: SITEKEY,
+            callback: (t: string) => onToken?.(t),
+            "expired-callback": () => onToken?.(""),
+            "error-callback": () => onToken?.(""),
+          });
+        } catch {
+          /* non-fatal */
+        }
+      });
+    };
+
+    let io: IntersectionObserver | undefined;
+    if (el && typeof IntersectionObserver !== "undefined") {
+      io = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) start();
+      }, { rootMargin: "300px 0px" });
+      io.observe(el);
+      form?.addEventListener("focusin", start);
+      form?.addEventListener("pointerdown", start);
+    } else {
+      start();
+    }
+
     return () => {
       cancelled = true;
+      io?.disconnect();
+      form?.removeEventListener("focusin", start);
+      form?.removeEventListener("pointerdown", start);
       try {
         const ts = (window as any).turnstile;
         if (widgetId && ts) ts.remove(widgetId);

@@ -155,7 +155,7 @@ export default function ContactForm() {
       </div>
 
       {/* SMS consent disclosure — submitting the form is the opt-in. */}
-      <p className="text-xs text-black/50">
+      <p className="text-xs text-black/60">
         By submitting, you agree that GRID Real Estate LLC may contact you by
         phone, email, and text message about your inquiry. Message &amp; data
         rates may apply; message frequency varies. Reply STOP to opt out of

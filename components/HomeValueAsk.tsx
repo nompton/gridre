@@ -167,7 +167,7 @@ export default function HomeValueAsk({
         <div className="mt-5">
           {estimate ? (
             <div className="rounded-xl bg-black/[0.03] p-4">
-              <div className="text-xs font-medium uppercase tracking-widest text-black/45">Instant estimate</div>
+              <div className="text-xs font-medium uppercase tracking-widest text-black/60">Instant estimate</div>
               <div className="mt-1 text-2xl font-semibold tracking-tight">
                 {money(estimate.low)} – {money(estimate.high)}
               </div>
@@ -208,7 +208,7 @@ export default function HomeValueAsk({
                 <input type="checkbox" name="also_buying" /> I&apos;d also buy another home
               </label>
             </div>
-            <p className="text-xs leading-5 text-black/50">
+            <p className="text-xs leading-5 text-black/60">
               Name plus a phone or email is all we need. By submitting, you agree that GRID Real Estate LLC may contact
               you by phone, email, and text message about your home. Message &amp; data rates may apply; frequency varies.
               Reply STOP to opt out of texts.
@@ -226,7 +226,7 @@ export default function HomeValueAsk({
       )}
 
       {error && <div className="mt-3 text-sm text-red-600">{error}</div>}
-      <p className="mt-4 text-xs text-black/50">
+      <p className="mt-4 text-xs text-black/60">
         Rather talk? Call or text <a className="font-medium underline underline-offset-4" href={`tel:${phoneDigits}`}>{phone}</a>.
       </p>
     </div>

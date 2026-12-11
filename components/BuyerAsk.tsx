@@ -163,7 +163,7 @@ export default function BuyerAsk({
         {/* When details are hidden, still carry the page's city as the area. */}
         {!more && city && !/metro/i.test(city) && <input type="hidden" name="neighborhood" value={city} />}
 
-        <p className="text-xs leading-5 text-black/50">
+        <p className="text-xs leading-5 text-black/60">
           Name plus a phone or email is all we need. By submitting, you agree that GRID Real Estate LLC may contact you
           by phone, email, and text message about homes for sale. Message &amp; data rates may apply; frequency varies.
           Reply STOP to opt out of texts.

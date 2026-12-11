@@ -21,7 +21,7 @@ export default async function NotFound() {
   return (
     <section className="py-20">
       <div className="mx-auto max-w-4xl px-4">
-        <div className="text-sm font-medium text-black/50">Page not found</div>
+        <div className="text-sm font-medium text-black/60">Page not found</div>
         <h1 className="mt-2 text-3xl font-semibold tracking-tight md:text-4xl">That page has moved or no longer exists.</h1>
         <p className="mt-3 max-w-2xl text-sm leading-7 text-black/70">
           Here&apos;s where most people are headed. Or call or text{" "}
