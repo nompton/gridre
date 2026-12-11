@@ -1,5 +1,6 @@
 import Section from "@/components/Section";
 import GridWord from "@/components/GridWord";
+import CityFaq from "@/components/CityFaq";
 
 // The HOA side of Atlas — what an association's board and homeowners get when
 // GRID manages it on the platform. Every feature named here exists in the app
@@ -292,6 +293,8 @@ export default function AssociationsPlatformPage() {
       </section>
 
       {/* CTA */}
+      <CityFaq title="Questions boards ask about Atlas" schema={faqSchema} />
+
       <section className="py-16">
         <div className="mx-auto max-w-6xl px-4">
           <div className="rounded-3xl border border-black/10 bg-black/[0.02] p-8 md:p-12">

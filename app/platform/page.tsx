@@ -1,5 +1,6 @@
 import Section from "@/components/Section";
 import GridWord from "@/components/GridWord";
+import CityFaq from "@/components/CityFaq";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/platform" },
@@ -253,6 +254,8 @@ export default function PlatformPage() {
       </section>
 
       {/* CTA */}
+      <CityFaq title="Questions about Atlas" schema={faqSchema} />
+
       <section className="py-16">
         <div className="mx-auto max-w-6xl px-4">
           <div className="rounded-3xl border border-black/10 bg-black/[0.02] p-8 md:p-12">

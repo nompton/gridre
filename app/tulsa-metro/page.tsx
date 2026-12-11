@@ -59,7 +59,7 @@ const cities = [
   { name: "Broken Arrow", href: "/broken-arrow", desc: "Tulsa's largest suburb. Deep rental pool and consistent demand." },
   { name: "Jenks", href: "/jenks", desc: "River access and a walkable main street." },
   { name: "Owasso", href: "/owasso", desc: "North Tulsa's fastest-growing city. New development and high demand." },
-  { name: "Sand Springs", href: "/sand-springs", desc: "Established west Tulsa neighborhoods with strong long-term tenant base." },
+  { name: "Sand Springs", href: "/sand-springs", desc: "Established west Tulsa neighborhoods and affordable entry points for buy-and-hold investors." },
 ];
 
 export default function TulsaMetroPage() {

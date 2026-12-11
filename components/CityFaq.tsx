@@ -1,4 +1,4 @@
-// Visible FAQ for a city page, rendered from the same FAQPage data the page
+// Visible FAQ for a page (city pages, Atlas pages), rendered from the same FAQPage data the page
 // gives search engines — so what Google reads and what owners see never drift
 // apart (Google ignores FAQ markup that isn't shown on the page).
 type FaqSchema = { mainEntity: { name: string; acceptedAnswer: { text: string } }[] };
