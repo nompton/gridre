@@ -99,7 +99,17 @@ export default async function HomePage() {
           never hugs the nav and the buttons never spill past the hero edge. */}
       <section className="relative flex min-h-[560px] items-center overflow-hidden">
         <div className="absolute inset-0">
-          <Image src="/images/east-village.webp" alt="GRID Real Estate — property and HOA management in Norman, Oklahoma" fill priority className="object-cover" />
+          {/* Plain img + srcSet: the site is a static export (images unoptimized), so
+              next/image would send phones the full 1600px file. */}
+          <img
+            src="/images/east-village.webp"
+            srcSet="/images/east-village-800.webp 800w, /images/east-village-1200.webp 1200w, /images/east-village.webp 1600w"
+            sizes="100vw"
+            fetchPriority="high"
+            decoding="async"
+            alt="GRID Real Estate — property and HOA management in Norman, Oklahoma"
+            className="absolute inset-0 h-full w-full object-cover"
+          />
           <div className="absolute inset-0 bg-black/45" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
         </div>
