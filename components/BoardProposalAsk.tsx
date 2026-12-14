@@ -52,7 +52,7 @@ export default function BoardProposalAsk({ phone, phoneDigits }: { phone: string
       setState("done");
     } catch (err: any) {
       setState("idle");
-      setError(err?.message || "Something went wrong. Please try again.");
+      setError((err instanceof TypeError ? "" : err?.message) || "That didn’t go through. Try again, or call (405) 310-1221.");
     }
   }
 

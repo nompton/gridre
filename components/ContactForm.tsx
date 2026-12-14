@@ -68,7 +68,7 @@ export default function ContactForm() {
       formEl.reset();
     } catch (err: any) {
       setState("error");
-      setError(err?.message || "Something went wrong.");
+      setError((err instanceof TypeError ? "" : err?.message) || "That didn’t go through. Try again, or call (405) 310-1221.");
     }
   }
 

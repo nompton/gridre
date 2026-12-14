@@ -102,7 +102,7 @@ export default function HomeValueAsk({
       setStep("done");
     } catch (err: any) {
       setStep("details");
-      setError(err?.message || "Something went wrong. Please try again.");
+      setError((err instanceof TypeError ? "" : err?.message) || "That didn’t go through. Try again, or call (405) 310-1221.");
     }
   }
 
