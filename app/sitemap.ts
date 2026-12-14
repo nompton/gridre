@@ -19,10 +19,12 @@ const routes: { path: string; priority: number; changeFrequency: MetadataRoute.S
   { path: "/about", priority: 0.7, changeFrequency: "monthly" },
   { path: "/contact", priority: 0.8, changeFrequency: "monthly" },
   { path: "/home-value", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/rent-estimate", priority: 0.9, changeFrequency: "monthly" },
   { path: "/tools", priority: 0.6, changeFrequency: "monthly" },
   { path: "/privacy", priority: 0.3, changeFrequency: "yearly" },
   // City / metro landing pages
   { path: "/norman", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/norman-near-ou", priority: 0.7, changeFrequency: "monthly" },
   { path: "/noble", priority: 0.7, changeFrequency: "monthly" },
   { path: "/oklahoma-city", priority: 0.8, changeFrequency: "monthly" },
   { path: "/edmond", priority: 0.7, changeFrequency: "monthly" },

@@ -65,6 +65,8 @@ const localBusinessSchema = (b: Brokerage) => ({
   ],
   sameAs: [
     "https://hoaadvisorsok.com",
+    "https://rentokc.com",
+    "https://rentnormanok.com",
     "https://oldsilkstocking.com",
   ],
   hasOfferCatalog: {
@@ -72,6 +74,7 @@ const localBusinessSchema = (b: Brokerage) => ({
     name: "Real Estate Services",
     itemListElement: [
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Property Management", url: "https://thegridre.com/manage" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Free Rent Estimate", url: "https://thegridre.com/rent-estimate" } },
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "HOA and Association Management", url: "https://thegridre.com/associations" } },
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Investor Services", url: "https://thegridre.com/invest" } },
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Buy & Sell Real Estate", url: "https://thegridre.com/buy-sell" } },

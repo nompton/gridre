@@ -16,6 +16,8 @@ export default function MobileActionBar({ phone, phoneDigits }: { phone: string;
   const CITY = /^\/(norman|moore|oklahoma-city|edmond|yukon|mustang|midwest-city|noble|tulsa|tulsa-metro|broken-arrow|bixby|jenks|owasso|sand-springs)\/?$/;
   const primary = /^\/manage\/?$/.test(path) || CITY.test(path)
     ? { href: "#analysis", label: "Rental analysis" }
+    : /^\/rent-estimate\/?$/.test(path)
+      ? { href: "#top", label: "Rent estimate" }
     : /^\/associations\/?$/.test(path)
       ? { href: "#proposal", label: "Get a proposal" }
       : /^\/invest\/?$/.test(path)

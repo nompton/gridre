@@ -1,3 +1,5 @@
+import RentBenchmark from "@/components/RentBenchmark";
+import { getBrokerage } from "@/lib/brokerage";
 import Image from "next/image";
 import Section from "@/components/Section";
 import BuySellAsks from "@/components/BuySellAsks";
@@ -9,7 +11,7 @@ import MarketSnapshot from "@/components/MarketSnapshot";
 export const metadata = {
   title: "Norman Property Management",
   description:
-    "Norman, OK property management from GRID, our home market. Tenant screening, rent collection, Matterport 3D, and full service. Call (405) 310-1221.",
+    "Norman, OK property management from GRID, our home market. Tenant screening, rent collection, Matterport 3D, and full service. Free rental analysis.",
   alternates: { canonical: "https://thegridre.com/norman" },
   openGraph: {
     title: "Norman Property Management — GRID Real Estate",
@@ -24,7 +26,7 @@ const serviceSchema = {
   "serviceType": "Property Management",
   "name": "Norman Property Management",
   "description": "Full-service rental property management in Norman, Oklahoma — GRID Real Estate's home market. Tenant screening, Matterport 3D marketing, maintenance coordination, and monthly owner reporting.",
-  "provider": { "@type": "LocalBusiness", "@id": "https://thegridre.com/#business", "name": "GRID Real Estate", "url": "https://thegridre.com", "telephone": "+14053101221" },
+  "provider": { "@type": "LocalBusiness", "@id": "https://thegridre.com/#business", "name": "GRID Real Estate", "url": "https://thegridre.com" },
   "areaServed": { "@type": "City", "name": "Norman", "containedIn": "Oklahoma" },
   "url": "https://thegridre.com/norman",
 };
@@ -50,7 +52,8 @@ const breadcrumbSchema = {
   ],
 };
 
-export default function NormanPage() {
+export default async function NormanPage() {
+  const b = await getBrokerage();
   return (
     <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
@@ -73,8 +76,8 @@ export default function NormanPage() {
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#analysis" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
-                <a href="#home-value" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">what&apos;s my home worth?</a>
-                <a href="tel:4053101221" className="hidden rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20 lg:inline-block">call (405) 310-1221</a>
+                <a href="/rent-estimate" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">what will it rent for?</a>
+                <a href={`tel:${b.phoneDigits}`} className="hidden rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20 lg:inline-block">call {b.phone}</a>
               </div>
             </div>
           </div>
@@ -191,6 +194,15 @@ export default function NormanPage() {
               </details>
             ))}
           </div>
+        </div>
+      </section>
+
+      <RentBenchmark city="Norman" />
+
+      <section className="pb-4">
+        <div className="mx-auto max-w-6xl px-4 text-sm text-black/70">
+          Own a rental near the OU campus?{" "}
+          <a href="/norman-near-ou" className="font-medium text-black underline underline-offset-4">How we lease and manage homes near OU</a>.
         </div>
       </section>
 

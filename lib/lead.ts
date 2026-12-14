@@ -25,6 +25,8 @@ export async function sendLead(fields: LeadFields): Promise<void> {
   const body: LeadFields = {
     site: SITE,
     site_key: SITE_KEY,
+    // The page the form sat on, so Atlas shows "via thegridre.com/moore".
+    page: typeof window !== "undefined" ? window.location.pathname : undefined,
     ...fields,
     // Submitting with a phone is the SMS opt-in; the disclosure sits above
     // every submit button.

@@ -1,3 +1,5 @@
+import RentBenchmark from "@/components/RentBenchmark";
+import { getBrokerage } from "@/lib/brokerage";
 import Image from "next/image";
 import Section from "@/components/Section";
 import BuySellAsks from "@/components/BuySellAsks";
@@ -20,7 +22,7 @@ const serviceSchema = {
   "serviceType": "Property Management",
   "name": "Noble Property Management",
   "description": "Full-service rental property management in Noble, Oklahoma — a fast-growing community south of Norman. Professional marketing, tenant screening, maintenance coordination, and owner-focused reporting.",
-  "provider": { "@type": "LocalBusiness", "@id": "https://thegridre.com/#business", "name": "GRID Real Estate", "url": "https://thegridre.com", "telephone": "+14053101221" },
+  "provider": { "@type": "LocalBusiness", "@id": "https://thegridre.com/#business", "name": "GRID Real Estate", "url": "https://thegridre.com" },
   "areaServed": [
     { "@type": "City", "name": "Noble", "containedIn": "Oklahoma" },
     { "@type": "City", "name": "Norman", "containedIn": "Oklahoma" },
@@ -51,7 +53,8 @@ const breadcrumbSchema = {
   ],
 };
 
-export default function NoblePage() {
+export default async function NoblePage() {
+  const b = await getBrokerage();
   return (
     <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
@@ -73,8 +76,8 @@ export default function NoblePage() {
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#analysis" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">get a management proposal</a>
-                <a href="#home-value" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">what&apos;s my home worth?</a>
-                <a href="tel:4053101221" className="hidden rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20 lg:inline-block">call (405) 310-1221</a>
+                <a href="/rent-estimate" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">what will it rent for?</a>
+                <a href={`tel:${b.phoneDigits}`} className="hidden rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20 lg:inline-block">call {b.phone}</a>
               </div>
             </div>
           </div>
@@ -136,6 +139,8 @@ export default function NoblePage() {
 
       <CityFaq title="Noble property management FAQ" schema={faqSchema} />
 
+
+      <RentBenchmark city="Noble" />
 
       <BuySellAsks city="Noble" />
 

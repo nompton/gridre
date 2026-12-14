@@ -9,7 +9,7 @@ import MatterportTour from "@/components/MatterportTour";
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/manage" },
   title: "Property Management in OKC, Norman & Tulsa",
-  description: "Full-service property management in OKC, Norman & Tulsa. Free rental analysis, tenant screening, rent collection, and owner reporting. Call (405) 310-1221.",
+  description: "Full-service property management in OKC, Norman & Tulsa. Free rental analysis, tenant screening, rent collection, and owner reporting. Free rent estimate.",
   openGraph: {
     title: "Property Management in OKC, Norman & Tulsa | GRID Real Estate",
     description: "Professional rental property management for Oklahoma owners and investors. Tenant placement, Matterport tours, trust account management, and clean monthly reporting.",
@@ -50,6 +50,10 @@ const faqs = [
     a: "Yes, and your tenants can stay in place. Check your current management agreement for its notice period, then we coordinate the handoff: the current leases, tenant contact details, security deposits held in trust, keys, and any open maintenance. Your tenants get a notice explaining where to pay rent from then on.",
   },
   {
+    q: "How are security deposits handled?",
+    a: "Deposits are held in a trust account, separate from operating money. Under Oklahoma law (41 O.S. § 115), a deposit is returned, with a written list of any deductions, within 45 days after the lease ends and the tenant asks for it in writing. We handle the move-out inspection, photos and the itemized return.",
+  },
+  {
     q: "What is included in GRID's property management service?",
     a: "Our full-service management includes tenant screening and placement, rent collection and disbursement, maintenance coordination, lease management and renewals, monthly owner reporting, trust account management, and eviction coordination when needed.",
   },
@@ -83,14 +87,15 @@ export default async function ManagePage() {
         <div className="absolute inset-0 flex items-center">
           <div className="mx-auto w-full max-w-6xl px-4">
             <div className="max-w-2xl text-white">
-              <div className="text-sm font-medium text-white/80">Property Management</div>
-              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">own it. don't manage it.</h1>
+              <div className="text-sm font-medium text-white/80">own it. don&apos;t manage it.</div>
+              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Property management in Oklahoma City, Norman &amp; Tulsa.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
                 <GridWord /> handles the day-to-day so you can focus on the next acquisition. Professional management with clean books, reliable tenants, and zero surprises.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <a href="#analysis" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">free rental analysis</a>
-                <a href="tel:4053101221" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">call (405) 310-1221</a>
+                <a href="/rent-estimate" className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">what will it rent for?</a>
+                <a href={`tel:${b.phoneDigits}`} className="rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium text-white hover:bg-white/20">call {b.phone}</a>
               </div>
             </div>
           </div>
@@ -190,6 +195,32 @@ export default async function ManagePage() {
           </div>
         </div>
       </section>
+
+      <Section title="Property management by city" kicker="Where we manage">
+        <p className="-mt-4 mb-6 max-w-3xl text-sm leading-7 text-black/70">
+          Each city page has that city&apos;s rent benchmarks by ZIP code and bedroom count, recorded home sales, and answers
+          for owners there. Want a number for your home now?{" "}
+          <a href="/rent-estimate" className="font-medium text-black underline underline-offset-4">See what it would rent for</a>.
+        </p>
+        <div className="grid gap-x-8 gap-y-6 sm:grid-cols-2">
+          <div>
+            <div className="text-sm font-semibold">Oklahoma City metro</div>
+            <ul className="mt-3 grid grid-cols-2 gap-2 text-sm">
+              {[["Norman", "/norman"], ["Near OU (Norman)", "/norman-near-ou"], ["Oklahoma City", "/oklahoma-city"], ["Moore", "/moore"], ["Edmond", "/edmond"], ["Yukon", "/yukon"], ["Mustang", "/mustang"], ["Midwest City", "/midwest-city"], ["Noble", "/noble"]].map(([c, h]) => (
+                <li key={h}><a href={h} className="underline underline-offset-4 hover:text-black">{c} property management</a></li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <div className="text-sm font-semibold">Tulsa metro</div>
+            <ul className="mt-3 grid grid-cols-2 gap-2 text-sm">
+              {[["Tulsa", "/tulsa"], ["Broken Arrow", "/broken-arrow"], ["Bixby", "/bixby"], ["Jenks", "/jenks"], ["Owasso", "/owasso"], ["Sand Springs", "/sand-springs"]].map(([c, h]) => (
+                <li key={h}><a href={h} className="underline underline-offset-4 hover:text-black">{c} property management</a></li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </Section>
 
       <section className="border-y border-black/10 bg-black/[0.02] py-14">
         <div className="mx-auto max-w-6xl px-4">
@@ -344,7 +375,7 @@ export default async function ManagePage() {
                   Tell us about your rental and a GRID manager will send a rent estimate and a straightforward management proposal within one business day. No obligation.
                 </div>
                 <div className="mt-7 flex flex-wrap gap-3">
-                  <a href="tel:4053101221" className="rounded-full border border-white/35 px-5 py-3 text-sm font-medium text-white hover:border-white/60">call (405) 310-1221</a>
+                  <a href={`tel:${b.phoneDigits}`} className="rounded-full border border-white/35 px-5 py-3 text-sm font-medium text-white hover:border-white/60">call {b.phone}</a>
                 </div>
               </div>
               <div className="rounded-2xl bg-white p-4 text-black sm:p-6">
