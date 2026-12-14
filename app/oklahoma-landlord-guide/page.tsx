@@ -166,6 +166,13 @@ export default async function OklahomaLandlordGuidePage() {
           and talk to an Oklahoma attorney before filing anything in court. Federal fair housing law applies to every
           rental, and city codes (Norman, Oklahoma City and others) add their own rules.
         </p>
+        <p className="mt-3 max-w-3xl text-sm leading-6 text-black/70">
+          GRID handles these deadlines for the homes it manages. See{" "}
+          <a href="/norman" className="font-medium text-black underline underline-offset-4">Norman property management</a>,{" "}
+          <a href="/oklahoma-city" className="font-medium text-black underline underline-offset-4">Oklahoma City</a>,{" "}
+          <a href="/moore" className="font-medium text-black underline underline-offset-4">Moore</a> or{" "}
+          <a href="/edmond" className="font-medium text-black underline underline-offset-4">Edmond</a>.
+        </p>
       </Section>
 
       <CityFaq title="Oklahoma landlord questions" schema={faqSchema} />

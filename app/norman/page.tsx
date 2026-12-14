@@ -90,7 +90,7 @@ export default async function NormanPage() {
             Norman is our home market. We know which neighborhoods rent fast, how the OU school year shapes leasing, and what maintenance looks like in older Campus Corner stock versus newer east-side builds. That local context changes how we manage.
           </Card>
           <Card title="thorough tenant screening">
-            Norman draws a wide range of applicants, especially around campus. We run full credit, criminal, and income verification on every applicant and apply the same written criteria to everyone.
+            Every application gets the same check: credit, criminal history and income verification, measured against written criteria that are applied the same way to everyone.
           </Card>
           <Card title="professional marketing on every vacancy">
             Every Norman vacancy gets professional photography, a Matterport 3D tour, drone coverage, and syndication across 100+ platforms. Well-presented homes get more qualified applicants, and vacancies fill faster.

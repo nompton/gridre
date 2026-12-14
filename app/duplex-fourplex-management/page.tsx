@@ -103,7 +103,10 @@ export default async function DuplexFourplexPage() {
             </div>
             <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Duplex, fourplex and small apartment management.</h1>
             <p className="mt-5 text-sm leading-7 text-black/70">
-              Two to twenty units in Norman, Moore and south Oklahoma City. GRID leases, collects and reports on each unit on
+              Two to twenty units in{" "}
+              <a href="/norman" className="underline underline-offset-4">Norman</a>,{" "}
+              <a href="/moore" className="underline underline-offset-4">Moore</a> and south{" "}
+              <a href="/oklahoma-city" className="underline underline-offset-4">Oklahoma City</a>. GRID leases, collects and reports on each unit on
               its own, turns one unit while the rest keep paying, and keeps the whole building&apos;s books in your owner portal.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
