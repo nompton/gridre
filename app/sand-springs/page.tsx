@@ -97,7 +97,7 @@ export default async function SandSpringsPage() {
             Professional photography, Matterport 3D tours, drone coverage, Instagram and Facebook campaigns, and syndication to 100+ rental platforms. Every vacancy, no exceptions.
           </Card>
           <Card title="tenant screening that protects your investment">
-            Full credit, background, and income verification on every applicant. The right tenant up front saves you far more than any shortcut.
+            Full credit, background, and income verification on every applicant. The same written criteria for every applicant, applied the same way every time.
           </Card>
           <Card title="owner reporting you can actually read">
             Monthly statements with clear income, expense, and maintenance records. No surprises, no confusion.

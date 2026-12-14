@@ -155,7 +155,7 @@ export default async function HomePage() {
           </div>
           <div>
             <div className="text-sm font-semibold">tenant-first approach</div>
-            <div className="mt-1 text-sm text-black/70">Well-maintained properties and clear communication keep good tenants longer. That's good for everyone.</div>
+            <div className="mt-1 text-sm text-black/70">Well-maintained properties and clear communication keep residents renewing. That's good for everyone.</div>
           </div>
         </div>
       </section>

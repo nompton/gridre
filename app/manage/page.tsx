@@ -18,10 +18,10 @@ export const metadata = {
 };
 
 const services = [
-  { title: "Tenant Screening & Placement", body: "Full credit, background, and income verification. We find tenants who pay on time, treat the property well, and stay." },
+  { title: "Tenant Screening & Placement", body: "Full credit, criminal history, and income verification, measured against written criteria applied the same way to every applicant." },
   { title: "Rent Collection & Disbursement", body: "Automated collection with consistent owner disbursements and monthly statements. No chasing, no guessing." },
   { title: "Maintenance Coordination", body: "Vetted vendor relationships, clear work orders, and transparent pricing. Problems get handled, not ignored." },
-  { title: "Lease Management & Renewals", body: "Oklahoma-compliant leases, timely renewals, and proactive retention strategy to keep good tenants longer." },
+  { title: "Lease Management & Renewals", body: "Oklahoma-compliant leases, timely renewals, and a well-kept home that gives residents a reason to renew." },
   { title: "Owner Reporting", body: "Monthly statements with clear income, expense, and maintenance records. Always accessible from any device." },
   { title: "Trust Account Management", body: "Disciplined financial controls and documentation built on real compliance experience. Your funds are handled correctly." },
   { title: "Eviction & Legal Coordination", body: "When needed, we manage the process with documentation, timelines, and local legal coordination." },
@@ -39,7 +39,7 @@ const faqs = [
   },
   {
     q: "How do you screen tenants?",
-    a: "We run full credit checks, background verification, and income confirmation on every applicant. We look for tenants who pay on time, treat the property well, and stay long-term.",
+    a: "We run full credit checks, background verification, and income confirmation on every applicant. Every application is measured against the same written criteria, applied the same way to everyone.",
   },
   {
     q: "Do you manage properties for out-of-state owners?",
@@ -105,7 +105,7 @@ export default async function ManagePage() {
       <Section title="Why owners choose GRID" kicker="The difference">
         <div className="grid gap-4 md:grid-cols-2">
           <Card title="operators, not just agents">
-            <GridWord /> brings years of hands-on operating experience to management. We know what deferred maintenance costs, what good tenants look like, and how to keep both sides of the relationship working.
+            <GridWord /> brings years of hands-on operating experience to management. We know what deferred maintenance costs, what a fair and consistent screening process looks like, and how to keep both sides of the relationship working.
           </Card>
           <Card title="tenant-first management">
             Well-treated tenants stay longer, take better care of the property, and cause fewer problems. We treat residents with respect, communicate clearly, and keep properties maintained. That's good business.
