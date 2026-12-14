@@ -18,6 +18,9 @@ export default function ContactForm() {
   const [error, setError] = useState<string>("");
   const [sentName, setSentName] = useState("");
   const [sentPhone, setSentPhone] = useState(false);
+  // No default topic: a preselected "Property Management" filed renters and
+  // vendor pitches as landlord leads in Atlas.
+  const [topic, setTopic] = useState("");
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -66,6 +69,7 @@ export default function ContactForm() {
 
       // ✅ Reset safely
       formEl.reset();
+      setTopic("");
     } catch (err: any) {
       setState("error");
       setError((err instanceof TypeError ? "" : err?.message) || "That didn’t go through. Try again, or call (405) 310-1221.");
@@ -128,17 +132,27 @@ export default function ContactForm() {
           id="cf-inquiry"
           name="inquiryType"
           required
-          defaultValue="Property Management"
+          value={topic}
+          onChange={(e) => setTopic(e.target.value)}
           className="rounded-xl border border-black/15 px-4 py-3 text-sm outline-none focus:border-black/30"
         >
+          <option value="" disabled>choose one</option>
           <option>Property Management</option>
           <option>HOA Management</option>
           <option>Rental Owner Inquiry</option>
           <option>Board Proposal Request</option>
           <option>Investor Services</option>
           <option>Buying or Selling</option>
+          <option value="Renting a home">Looking for a home to rent</option>
           <option>General Question</option>
         </select>
+        {topic === "Renting a home" && (
+          <p className="text-xs leading-5 text-black/60">
+            Every home we have for rent is on{" "}
+            <a href="https://rentokc.com" target="_blank" rel="noopener noreferrer" className="font-medium text-black underline underline-offset-4">rentokc.com</a>
+            , with photos, 3D tours and the application. Or ask us here.
+          </p>
+        )}
       </div>
 
       {/* Message */}
