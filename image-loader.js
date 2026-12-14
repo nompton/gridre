@@ -2,7 +2,7 @@
 // (a 1600-2400px original on a phone). Each JPEG/WebP under /images/ has -800 and
 // -1200 copies beside it; this loader points srcset at the smallest one that fits.
 // Anything else (SVG, PNG logos, other paths) is served as is.
-// New photo in public/images? Make its -800 and -1200 copies too.
+// New photo in public/images? scripts/image-copies.mjs makes its copies before each build.
 export default function imageLoader({ src, width }) {
   const m = /^(\/images\/.+?)\.(jpe?g|webp)$/i.exec(src);
   if (!m || /-(800|1200)$/.test(m[1])) return src;
