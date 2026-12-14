@@ -11,7 +11,7 @@ const KEY = "grid_nudge_seen_at";
 const WEEK = 7 * 864e5;
 // Management (incl. every city management page), association, investor and platform visitors have their own ask on
 // the page; a home-value prompt is the wrong question there.
-const OWNER_PAGES = /^\/(norman|norman-near-ou|oklahoma-landlord-guide|moore|oklahoma-city|edmond|yukon|mustang|midwest-city|noble|tulsa|tulsa-metro|broken-arrow|bixby|jenks|owasso|sand-springs)\/?$/;
+const OWNER_PAGES = /^\/(norman|norman-near-ou|oklahoma-landlord-guide|duplex-fourplex-management|moore|oklahoma-city|edmond|yukon|mustang|midwest-city|noble|tulsa|tulsa-metro|broken-arrow|bixby|jenks|owasso|sand-springs)\/?$/;
 const SKIP = [OWNER_PAGES, /^\/manage/, /^\/rent-estimate/, /^\/associations/, /^\/invest/, /^\/platform/, /^\/home-value/, /^\/contact/, /^\/agent/, /^\/open-house/, /^\/tools/, /^\/privacy/];
 
 export default function LeadNudge() {

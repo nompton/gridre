@@ -207,7 +207,7 @@ export default async function ManagePage() {
           <div>
             <div className="text-sm font-semibold">Oklahoma City metro</div>
             <ul className="mt-3 grid grid-cols-2 gap-2 text-sm">
-              {[["Norman", "/norman"], ["Near OU (Norman)", "/norman-near-ou"], ["Oklahoma City", "/oklahoma-city"], ["Moore", "/moore"], ["Edmond", "/edmond"], ["Yukon", "/yukon"], ["Mustang", "/mustang"], ["Midwest City", "/midwest-city"], ["Noble", "/noble"]].map(([c, h]) => (
+              {[["Norman", "/norman"], ["Near OU (Norman)", "/norman-near-ou"], ["Duplexes & fourplexes", "/duplex-fourplex-management"], ["Oklahoma City", "/oklahoma-city"], ["Moore", "/moore"], ["Edmond", "/edmond"], ["Yukon", "/yukon"], ["Mustang", "/mustang"], ["Midwest City", "/midwest-city"], ["Noble", "/noble"]].map(([c, h]) => (
                 <li key={h}><a href={h} className="underline underline-offset-4 hover:text-black">{c} property management</a></li>
               ))}
             </ul>
