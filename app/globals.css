@@ -7,3 +7,9 @@
    scrolls away after the first screen. Use min-height, never height:100%. */
 html { height: 100%; }
 body { min-height: 100%; }
+
+/* iPhones zoom the page when a text field under 16px is tapped, mid-form. Phones get
+   16px fields; larger screens keep the design size. */
+@media (max-width: 767px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea { font-size: 16px !important; }
+}
