@@ -4,6 +4,7 @@ import SiteFooter from "@/components/SiteFooter";
 import MobileActionBar from "@/components/MobileActionBar";
 import LeadNudge from "@/components/LeadNudge";
 import Analytics from "@/components/Analytics";
+import SourceMemo from "@/components/SourceMemo";
 import { getBrokerage } from "@/lib/brokerage";
 
 import localFont from "next/font/local";
@@ -73,6 +74,7 @@ export default async function RootLayout({
         <MobileActionBar phone={b.phone} phoneDigits={b.phoneDigits} />
         <LeadNudge />
         <Analytics />
+        <SourceMemo />
       </body>
     </html>
   );

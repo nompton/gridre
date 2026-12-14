@@ -20,6 +20,48 @@ const SENT_KEY = "grid_lead_sent_at";
 
 export type LeadFields = Record<string, string | boolean | undefined>;
 
+// Where the visitor first found the site, kept for 30 days: a tagged link's
+// utm_source/medium/campaign (the Google profile, a directory listing), else
+// the referring site. Atlas shows it on the lead as "Found us through: …".
+// Recorded on the first page they land on (components/SourceMemo), since by
+// the time they submit, document.referrer is our own page.
+const SOURCE_KEY = "grid_first_source";
+const SOURCE_DAYS = 30;
+
+export function rememberSource(): void {
+  try {
+    const prev = JSON.parse(localStorage.getItem(SOURCE_KEY) || "null");
+    if (prev && Date.now() - Number(prev.at || 0) < SOURCE_DAYS * 864e5) return;
+    const q = new URLSearchParams(window.location.search);
+    const pick = (k: string) => (q.get(k) || "").slice(0, 40);
+    let referrer = "";
+    try {
+      const r = document.referrer ? new URL(document.referrer) : null;
+      if (r && r.hostname !== window.location.hostname) referrer = r.origin + "/";
+    } catch {}
+    const src = {
+      at: Date.now(),
+      utm_source: pick("utm_source"),
+      utm_medium: pick("utm_medium"),
+      utm_campaign: pick("utm_campaign"),
+      referrer,
+    };
+    // Nothing to say (typed in, or a bookmark): leave room for a later tagged visit.
+    if (!src.utm_source && !src.referrer) return;
+    localStorage.setItem(SOURCE_KEY, JSON.stringify(src));
+  } catch {}
+}
+
+function firstSource(): LeadFields {
+  try {
+    const s = JSON.parse(localStorage.getItem(SOURCE_KEY) || "null");
+    if (!s || Date.now() - Number(s.at || 0) > SOURCE_DAYS * 864e5) return {};
+    return { utm_source: s.utm_source, utm_medium: s.utm_medium, utm_campaign: s.utm_campaign, referrer: s.referrer };
+  } catch {
+    return {};
+  }
+}
+
 export async function sendLead(fields: LeadFields): Promise<void> {
   const phone = String(fields.phone || "").trim();
   const body: LeadFields = {
@@ -27,6 +69,7 @@ export async function sendLead(fields: LeadFields): Promise<void> {
     site_key: SITE_KEY,
     // The page the form sat on, so Atlas shows "via thegridre.com/moore".
     page: typeof window !== "undefined" ? window.location.pathname : undefined,
+    ...(typeof window !== "undefined" ? firstSource() : {}),
     ...fields,
     // Submitting with a phone is the SMS opt-in; the disclosure sits above
     // every submit button.
