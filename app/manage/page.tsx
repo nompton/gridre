@@ -200,7 +200,8 @@ export default async function ManagePage() {
         <p className="-mt-4 mb-6 max-w-3xl text-sm leading-7 text-black/70">
           Each city page has that city&apos;s rent benchmarks by ZIP code and bedroom count, recorded home sales, and answers
           for owners there. Want a number for your home now?{" "}
-          <a href="/rent-estimate" className="font-medium text-black underline underline-offset-4">See what it would rent for</a>.
+          <a href="/rent-estimate" className="font-medium text-black underline underline-offset-4">See what it would rent for</a>. New to renting a home out? Read the{" "}
+          <a href="/oklahoma-landlord-guide" className="font-medium text-black underline underline-offset-4">Oklahoma landlord guide</a>.
         </p>
         <div className="grid gap-x-8 gap-y-6 sm:grid-cols-2">
           <div>

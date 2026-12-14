@@ -25,6 +25,7 @@ export default async function SiteFooter() {
             <div className="space-y-1.5">
               <div><a href="/manage" className="hover:text-black transition">Property Management</a></div>
               <div><a href="/rent-estimate" className="hover:text-black transition">Rent Estimate</a></div>
+              <div><a href="/oklahoma-landlord-guide" className="hover:text-black transition">Oklahoma Landlord Guide</a></div>
               <div><a href="/associations" className="hover:text-black transition">Association Management</a></div>
               <div><a href="/invest" className="hover:text-black transition">Investor Services</a></div>
               <div><a href="/buy-sell" className="hover:text-black transition">Buy &amp; Sell</a></div>

@@ -20,6 +20,7 @@ const routes: { path: string; priority: number; changeFrequency: MetadataRoute.S
   { path: "/contact", priority: 0.8, changeFrequency: "monthly" },
   { path: "/home-value", priority: 0.8, changeFrequency: "monthly" },
   { path: "/rent-estimate", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/oklahoma-landlord-guide", priority: 0.8, changeFrequency: "monthly" },
   { path: "/tools", priority: 0.6, changeFrequency: "monthly" },
   { path: "/privacy", priority: 0.3, changeFrequency: "yearly" },
   // City / metro landing pages

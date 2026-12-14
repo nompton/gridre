@@ -13,7 +13,7 @@ export default function MobileActionBar({ phone, phoneDigits }: { phone: string;
   // The main button opens the page's own form: rental owners get the rental
   // analysis (on /manage and every city management page), boards the proposal
   // form, investors theirs; everyone else the home value check.
-  const CITY = /^\/(norman|moore|oklahoma-city|edmond|yukon|mustang|midwest-city|noble|tulsa|tulsa-metro|broken-arrow|bixby|jenks|owasso|sand-springs)\/?$/;
+  const CITY = /^\/(norman|norman-near-ou|oklahoma-landlord-guide|moore|oklahoma-city|edmond|yukon|mustang|midwest-city|noble|tulsa|tulsa-metro|broken-arrow|bixby|jenks|owasso|sand-springs)\/?$/;
   const primary = /^\/manage\/?$/.test(path) || CITY.test(path)
     ? { href: "#analysis", label: "Rental analysis" }
     : /^\/rent-estimate\/?$/.test(path)
