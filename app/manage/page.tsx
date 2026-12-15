@@ -8,10 +8,10 @@ import MatterportTour from "@/components/MatterportTour";
 
 export const metadata = {
   alternates: { canonical: "https://thegridre.com/manage" },
-  title: "Property Management in OKC, Norman & Tulsa",
-  description: "Full-service property management in OKC, Norman & Tulsa. Free rental analysis, tenant screening, rent collection, and owner reporting. Free rent estimate.",
+  title: "Property Management in Norman, OKC & Tulsa",
+  description: "Full-service property management in Norman, Moore, OKC & Tulsa. Free rental analysis, tenant screening, rent collection, and owner reporting. Free rent estimate.",
   openGraph: {
-    title: "Property Management in OKC, Norman & Tulsa | GRID Real Estate",
+    title: "Property Management in Norman, OKC & Tulsa | GRID Real Estate",
     description: "Professional rental property management for Oklahoma owners and investors. Tenant placement, Matterport tours, trust account management, and clean monthly reporting.",
     url: "https://thegridre.com/manage",
   },
@@ -88,9 +88,12 @@ export default async function ManagePage() {
           <div className="mx-auto w-full max-w-6xl px-4">
             <div className="max-w-2xl text-white">
               <div className="text-sm font-medium text-white/80">own it. don&apos;t manage it.</div>
-              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Property management in Oklahoma City, Norman &amp; Tulsa.</h1>
+              <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Property management in Norman, Oklahoma City &amp; Tulsa.</h1>
               <p className="mt-5 text-sm leading-7 text-white/90">
-                <GridWord /> handles the day-to-day so you can focus on the next acquisition. Professional management with clean books, reliable tenants, and zero surprises.
+                <GridWord /> handles the day-to-day so you can focus on the next acquisition. Professional management with clean books, consistent screening, and zero surprises.
+              </p>
+              <p className="mt-3 text-sm leading-7 text-white/90">
+                Based just up I-35 in Moore, with homes managed across <a href="/norman" className="underline underline-offset-2">Norman</a>, from <a href="/norman-near-ou" className="underline underline-offset-2">near OU</a> to the east side.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <a href="#analysis" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black hover:opacity-90">free rental analysis</a>
