@@ -302,7 +302,7 @@ export default async function HomePage() {
               </div>
             </div>
             <div>
-              <div className="text-xs font-semibold uppercase tracking-widest text-black/60 mb-3">Tulsa Metro</div>
+              <div className="text-xs font-semibold uppercase tracking-widest text-black/60 mb-3"><a href="/tulsa-metro" className="hover:text-black hover:underline underline-offset-4">Tulsa Metro</a></div>
               <div className="grid grid-cols-2 gap-2">
                 {[
                   { href: "/tulsa", label: "Tulsa" },

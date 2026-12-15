@@ -216,7 +216,7 @@ export default async function ManagePage() {
             </ul>
           </div>
           <div>
-            <div className="text-sm font-semibold">Tulsa metro</div>
+            <div className="text-sm font-semibold"><a href="/tulsa-metro" className="underline underline-offset-4 hover:text-black">Tulsa metro property management</a></div>
             <ul className="mt-3 grid grid-cols-2 gap-2 text-sm">
               {[["Tulsa", "/tulsa"], ["Broken Arrow", "/broken-arrow"], ["Bixby", "/bixby"], ["Jenks", "/jenks"], ["Owasso", "/owasso"], ["Sand Springs", "/sand-springs"]].map(([c, h]) => (
                 <li key={h}><a href={h} className="underline underline-offset-4 hover:text-black">{c} property management</a></li>
