@@ -152,7 +152,7 @@ export default async function OklahomaLandlordGuidePage() {
             <div key={r.t} className="rounded-2xl border border-black/10 bg-white p-5">
               <div className="flex items-baseline justify-between gap-3">
                 <div className="text-sm font-semibold tracking-tight">{r.t}</div>
-                <div className="shrink-0 text-xs text-black/50">{r.cite}</div>
+                <div className="shrink-0 text-xs text-black/60">{r.cite}</div>
               </div>
               <p className="mt-2 text-sm leading-6 text-black/70">{r.d}</p>
             </div>

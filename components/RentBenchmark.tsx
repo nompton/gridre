@@ -54,17 +54,17 @@ export default async function RentBenchmark({ city }: { city: string }) {
             <div>
               <div className="text-black/60">Typical {city} home sale, last 12 months</div>
               <div className="mt-1 text-xl font-semibold">{usd(sales.median)}</div>
-              <div className="text-xs text-black/50">Median of {sales.count.toLocaleString()} home sales in county deed records</div>
+              <div className="text-xs text-black/60">Median of {sales.count.toLocaleString()} home sales in county deed records</div>
             </div>
             <div>
               <div className="text-black/60">Middle 3-bedroom rent benchmark</div>
               <div className="mt-1 text-xl font-semibold">{usd(rent3)}/mo</div>
-              <div className="text-xs text-black/50">HUD {SAFMR_YEAR}, across the ZIPs above</div>
+              <div className="text-xs text-black/60">HUD {SAFMR_YEAR}, across the ZIPs above</div>
             </div>
             <div>
               <div className="text-black/60">A year of that rent vs. that price</div>
               <div className="mt-1 text-xl font-semibold">{(gross * 100).toFixed(1)}%</div>
-              <div className="text-xs text-black/50">Gross, before taxes, insurance, repairs and vacancy</div>
+              <div className="text-xs text-black/60">Gross, before taxes, insurance, repairs and vacancy</div>
             </div>
           </div>
         ) : null}
