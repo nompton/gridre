@@ -78,6 +78,9 @@ export default async function RentBenchmark({ city }: { city: string }) {
           <a href="/rent-estimate" className="font-medium text-black underline underline-offset-4">
             Get a rent estimate for your {city} home →
           </a>
+          <a href="/duplex-fourplex-management" className="font-medium text-black underline underline-offset-4">
+            Duplex or fourplex? How GRID manages them →
+          </a>
         </div>
       </div>
     </section>

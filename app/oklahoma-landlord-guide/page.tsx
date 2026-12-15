@@ -171,7 +171,9 @@ export default async function OklahomaLandlordGuidePage() {
           <a href="/norman" className="font-medium text-black underline underline-offset-4">Norman property management</a>,{" "}
           <a href="/oklahoma-city" className="font-medium text-black underline underline-offset-4">Oklahoma City</a>,{" "}
           <a href="/moore" className="font-medium text-black underline underline-offset-4">Moore</a> or{" "}
-          <a href="/edmond" className="font-medium text-black underline underline-offset-4">Edmond</a>.
+          <a href="/edmond" className="font-medium text-black underline underline-offset-4">Edmond</a>. Own a duplex,
+          triplex or fourplex? See{" "}
+          <a href="/duplex-fourplex-management" className="font-medium text-black underline underline-offset-4">duplex and fourplex management</a>.
         </p>
       </Section>
 
