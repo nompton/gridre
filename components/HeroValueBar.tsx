@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { AddressSuggest } from "@/components/AddressSuggest";
 
 // Hero address bar: hands the address to /home-value, which runs the instant
 // estimate on arrival and then asks for contact details.
@@ -16,11 +17,13 @@ export default function HeroValueBar() {
       }}
     >
       <label htmlFor="hero-addr" className="sr-only">Your home address</label>
-      <input
+      <AddressSuggest
         id="hero-addr"
         value={address}
-        onChange={(e) => setAddress(e.target.value)}
-        autoComplete="street-address"
+        onChange={setAddress}
+        onPick={(line, parcel) => {
+          window.location.href = `/home-value?address=${encodeURIComponent(line)}${parcel ? `&parcel=${encodeURIComponent(parcel)}` : ""}`;
+        }}
         placeholder="Your home address"
         className="w-full min-w-0 rounded-xl px-4 py-3 text-sm text-black outline-none"
       />

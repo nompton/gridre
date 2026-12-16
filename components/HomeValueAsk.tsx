@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Turnstile from "@/components/Turnstile";
+import { AddressSuggest } from "@/components/AddressSuggest";
 import { fetchEstimate, firstName, money, sendLead, type Estimate } from "@/lib/lead";
 
 // Seller ask: "What's your home worth?"
@@ -38,7 +39,8 @@ export default function HomeValueAsk({
     return `${t}, ${city}, OK`;
   }
 
-  async function lookUp(a: string) {
+  // parcel: the suggestion they picked ("site:account"), so the estimate values that exact house.
+  async function lookUp(a: string, parcel = "") {
     const addr = a.trim();
     if (addr.length < 5) {
       setError("Enter a street address to get an estimate.");
@@ -46,17 +48,18 @@ export default function HomeValueAsk({
     }
     setError("");
     setStep("looking");
-    setEstimate(await fetchEstimate(fullAddress(addr)));
+    setEstimate(await fetchEstimate(fullAddress(addr), parcel));
     setStep("details");
   }
 
   useEffect(() => {
     if (!autoFromQuery) return;
     try {
-      const q = new URLSearchParams(window.location.search).get("address");
+      const qs = new URLSearchParams(window.location.search);
+      const q = qs.get("address");
       if (q && q.trim().length >= 5) {
         setAddress(q.trim());
-        lookUp(q);
+        lookUp(q, qs.get("parcel") || "");
       }
     } catch {}
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -143,14 +146,14 @@ export default function HomeValueAsk({
         }}
       >
         <label htmlFor={`hv-addr-${city || "x"}`} className="sr-only">Your home address</label>
-        <input
+        <AddressSuggest
           id={`hv-addr-${city || "x"}`}
           value={address}
-          onChange={(e) => {
-            setAddress(e.target.value);
+          onChange={(v) => {
+            setAddress(v);
             if (step === "details") setStep("address");
           }}
-          autoComplete="street-address"
+          onPick={(line, parcel) => lookUp(line, parcel)}
           placeholder={city && !/metro/i.test(city) ? `123 Main St, ${city}` : "123 Main St, Moore, OK"}
           className={input}
         />

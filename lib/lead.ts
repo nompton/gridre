@@ -122,12 +122,14 @@ export type Estimate = {
 
 // Read-only instant estimate. Returns null when the address didn't match or
 // the service is busy; the form then goes straight to "we'll prepare it".
-export async function fetchEstimate(address: string): Promise<Estimate | null> {
+// parcel: the address suggestion they picked ("site:account"), so the estimate
+// values that exact house; sent only when one was picked.
+export async function fetchEstimate(address: string, parcel = ""): Promise<Estimate | null> {
   try {
     const res = await fetch(ESTIMATE_ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ address }),
+      body: JSON.stringify(parcel ? { address, parcel } : { address }),
     });
     if (!res.ok) return null;
     const d = await res.json();

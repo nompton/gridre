@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { leadSentRecently } from "@/lib/lead";
+import { AddressSuggest } from "@/components/AddressSuggest";
 
 // The one gentle slide-in: after the visitor scrolls past half the page, at most
 // once every 7 days, never on load, never on pages that already are the ask,
@@ -74,11 +75,13 @@ export default function LeadNudge() {
         }}
       >
         <label htmlFor="nudge-addr" className="sr-only">Your home address</label>
-        <input
+        <AddressSuggest
           id="nudge-addr"
           value={address}
-          onChange={(e) => setAddress(e.target.value)}
-          autoComplete="street-address"
+          onChange={setAddress}
+          onPick={(line, parcel) => {
+            window.location.href = `/home-value?address=${encodeURIComponent(line)}${parcel ? `&parcel=${encodeURIComponent(parcel)}` : ""}`;
+          }}
           placeholder="Your address"
           className="w-full min-w-0 rounded-xl border border-black/15 px-3 py-2.5 text-sm outline-none focus:border-black/40"
         />
